@@ -56,11 +56,13 @@
 
 - Synthesize narration in as few calls as you can while keeping each call reliable and keep one voice and one speed and add short crossfades between segments.
 
-- Measure silence and flag any gap longer than 1.2 seconds and check that no segment is truncated and anchor every sound effect to its naming word and keep music under the voice at minus 14 LUFS.
+- Measure silence and flag any gap longer than 1.2 seconds and check that no segment is truncated and anchor every sound effect to its naming word.
+
+- No background music (user 2026-12-13): narration only, no music bed, no sine pad, no ambient drone under the voice. The user heard the pad and rejected it. Keep narration pauses short so the film never feels dead, but do not fill them with music.
 
 - Pre-limit hot peaks before loudnorm. When the raw mix peaks are hot, two-pass loudnorm alone can land off the loudness target, put a limiter before loudnorm so the target is hit; verify the integrated loudness and true peak after.
 
-- Background sound must be present but must not sound like noise. The film needs an audible background bed so no second is silent, per-second background must stay above minus 45 dBFS, but the bed must not read as a hiss or rustle. Do not use any noise as the bed, pink noise and brown noise both fail. Use a soft sine-chord pad instead, pure sine tones, slow swell, about minus 46 dBFS RMS. Verify the pad by measuring its spectrum: the energy above 4 kHz must be far below the energy below 500 Hz.
+- Telemetry HUD in the SpaceX webcast style (user 2026-12-13): when a film shows live flight parameters such as speed and distance, present them like a SpaceX launch broadcast, a clean bottom telemetry bar with thin lines, arc gauges for speed, large plain numerals for distance and velocity, small labels, no boxy panel of stacked text lines. The user rejected the stacked-text HUD as ugly.
 
 - Denoise by measurement, not by habit. Measure the quietest 0.2 s window of a narration chunk first. CosyVoice zero-shot output has a broadband hiss floor, about minus 42 to minus 47 dBFS in quiet moments: denoise it with anlmdn plus a gentle highshelf cut above 6 kHz (afftdn and noise gates do NOT remove it), and verify per chunk that level and LF-HF gap both improve while speech-band energy stays the same. Local TTS (MAI_03) measures near digital silence in quiet moments, about minus 76 dBFS, with no hiss: skip denoise there, it only damages quality. Decide from the measurement every time and fall back if denoise makes any measure worse.
 
@@ -105,6 +107,8 @@
 - Show each graphic element on its naming word 0.1 to 0.2 seconds early and keep it fully invisible before that word and ease entrances with a spring and stagger them by 3 to 6 frames and make exits faster than entrances.
 
 - Use real footage or a real photo for every real object and use code only for exact annotation such as subtitle, magnifier ring, leader line, chalk arc, map circle, counter and title card. On the blackboard, a real object such as the Earth uses a realistic chalk asset (autocrop plus screen blend onto the board), large and clearly visible as the shot subject; never substitute an abstract code-drawn polygon for it, the user rejected that on 2026-12-12 because the Earth was not recognisable. Extract frames and check the object reads clearly before delivery.
+
+- Everything real, no procedural stand-ins (user 2026-12-13): planets, moons and galaxies must be rendered from real imagery, NASA/JPL/ESA mission photos and surface textures, real telescope photographs for galaxies and nebulae. A procedurally generated texture with invented continents or craters fails, however realistic it looks; the user rejected a procedural Earth on sight. Code may shade, light and move real imagery, and draw annotation, HUD and labelled scientific-model structures where no photograph exists, but it must never invent the surface of a real body. Verify each asset source and licence before use and keep attribution where the licence requires it.
 
 - Score each chapter on the explainer video quality rubric and do not ship any chapter with a score below 2 out of 5 in any dimension and build a contact sheet from one frame near the end of each scene and look at it beside the reference.
 
