@@ -1,0 +1,265 @@
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Vectors
+Show Markers
+Show Labels
+Set LabelsSize 1.3
+Set MarkersSize 1.2
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons false
+Set ShowLabelsSuns true
+Set ShowLabelsStars false
+Set ShowLabelsDwarfPlanets false
+Set ShowLabelsDwarfMoons false
+Set ShowLabelsAsteroids false
+Set ShowLabelsComets false
+Set ShowLabelsBarycenters false
+Set ShowLabelsClusters false
+Set ShowLabelsNebulae false
+Set ShowLabelsGalaxies false
+Set ShowConstelLabels false
+Set ShowOrbitsPlanets true
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Waypoint "app150" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-2542877, 0, -1468131) }
+Waypoint "app120" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-1048665, 0, -1816341) }
+Waypoint "app90" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (0, 0, -1398220) }
+Waypoint "app60" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (454422, 0, -787081) }
+Waypoint "app40" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (455217, 0, -381972) }
+Waypoint "orb0" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (268501, 0, -155019) }
+Waypoint "orb15" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (292715, 0, -78433) }
+Waypoint "orb30" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (300726, 0, 0) }
+Waypoint "orb45" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (292715, 0, 78433) }
+Waypoint "orb60" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (268501, 0, 155019) }
+Waypoint "orb75" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (227591, 0, 227591) }
+Waypoint "orb90" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (169347, 0, 293318) }
+Waypoint "orb105" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (93345, 0, 348369) }
+Waypoint "orb120" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (0, 0, 387635) }
+Waypoint "orb135" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-108438, 0, 404698) }
+Waypoint "orb150" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-226555, 0, 392405) }
+Waypoint "orb165" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-344499, 0, 344499) }
+Waypoint "orb180" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-447771, 0, 258521) }
+Waypoint "orb195" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-519426, 0, 139180) }
+Waypoint "orb210" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-545197, 0, 0) }
+Waypoint "orb225" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-519426, 0, -139180) }
+Waypoint "orb240" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-447771, 0, -258521) }
+Waypoint "orb255" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-344499, 0, -344499) }
+Waypoint "orb270" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-226555, 0, -392405) }
+Waypoint "orb285" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-108438, 0, -404698) }
+Waypoint "orb300" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-0, 0, -387635) }
+Waypoint "orb315" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (93345, 0, -348369) }
+Waypoint "orb330" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (169347, 0, -293318) }
+Waypoint "orb345" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (227591, 0, -227591) }
+Waypoint "orb360" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (268501, 0, -155019) }
+Waypoint "orb375" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (292715, 0, -78433) }
+Waypoint "orb390" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (300726, 0, 0) }
+Waypoint "orb405" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (292715, 0, 78433) }
+Waypoint "orb420" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (268501, 0, 155019) }
+Waypoint "orb435" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (227591, 0, 227591) }
+Waypoint "orb450" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (169347, 0, 293318) }
+Waypoint "orb465" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (93345, 0, 348369) }
+Waypoint "orb480" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (0, 0, 387635) }
+Waypoint "orb495" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-108438, 0, 404698) }
+Waypoint "orb510" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-226555, 0, 392405) }
+Waypoint "orb525" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-344499, 0, 344499) }
+Waypoint "orb540" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-447771, 0, 258521) }
+Waypoint "orb555" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-519426, 0, 139180) }
+Waypoint "orb570" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-545197, 0, 0) }
+Waypoint "orb585" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-519426, 0, -139180) }
+Waypoint "orb600" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-447771, 0, -258521) }
+Waypoint "orb615" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-344499, 0, -344499) }
+Waypoint "orb630" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-226555, 0, -392405) }
+Waypoint "orb645" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-108438, 0, -404698) }
+Waypoint "orb660" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (-0, 0, -387635) }
+Waypoint "orb675" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (93345, 0, -348369) }
+Waypoint "orb690" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (169347, 0, -293318) }
+Waypoint "orb705" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (227591, 0, -227591) }
+Waypoint "orb720" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (268501, 0, -155019) }
+Waypoint "orb735" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (292715, 0, -78433) }
+Waypoint "orb750" { Parent "Jupiter" Visible false Label false StaticPosXYZKm (300726, 0, 0) }
+Select Jupiter
+Goto { Time 0 DistRad 45 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Select "app90"
+Goto { Time 0 DistKm 1000 Center false }
+Select Jupiter
+Track
+Select "app60"
+Goto { Time 1.50 AccelTime 0.01 DriftTime 1.48 DecelTime 0.01 DistKm 500 Center false }
+Wait 1.38
+Select "app40"
+Goto { Time 0.92 AccelTime 0.01 DriftTime 0.90 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.85
+Select "orb0"
+Goto { Time 0.76 AccelTime 0.01 DriftTime 0.74 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.70
+Select "orb15"
+Goto { Time 0.35 AccelTime 0.01 DriftTime 0.33 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.21
+Select "orb30"
+Goto { Time 0.31 AccelTime 0.01 DriftTime 0.29 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.18
+Select "orb45"
+Goto { Time 0.34 AccelTime 0.01 DriftTime 0.32 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.20
+Select "orb60"
+Goto { Time 0.35 AccelTime 0.01 DriftTime 0.33 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.21
+Select "orb75"
+Goto { Time 0.37 AccelTime 0.01 DriftTime 0.35 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.22
+Select "orb90"
+Goto { Time 0.41 AccelTime 0.01 DriftTime 0.39 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.24
+Select "orb105"
+Goto { Time 0.45 AccelTime 0.01 DriftTime 0.43 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.27
+Select "orb120"
+Goto { Time 0.52 AccelTime 0.01 DriftTime 0.50 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.31
+Select "orb135"
+Goto { Time 0.60 AccelTime 0.01 DriftTime 0.58 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.36
+Select "orb150"
+Goto { Time 0.71 AccelTime 0.01 DriftTime 0.69 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.42
+Select "orb165"
+Goto { Time 0.82 AccelTime 0.01 DriftTime 0.80 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.48
+Select "orb180"
+Goto { Time 0.94 AccelTime 0.01 DriftTime 0.92 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.55
+Select "orb195"
+Goto { Time 1.04 AccelTime 0.01 DriftTime 1.02 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.61
+Select "orb210"
+Goto { Time 1.10 AccelTime 0.01 DriftTime 1.08 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.64
+Select "orb225"
+Goto { Time 1.10 AccelTime 0.01 DriftTime 1.08 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.64
+Select "orb240"
+Goto { Time 1.04 AccelTime 0.01 DriftTime 1.02 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.61
+Select "orb255"
+Goto { Time 0.94 AccelTime 0.01 DriftTime 0.92 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.55
+Select "orb270"
+Goto { Time 0.82 AccelTime 0.01 DriftTime 0.80 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.48
+Select "orb285"
+Goto { Time 0.71 AccelTime 0.01 DriftTime 0.69 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.42
+Select "orb300"
+Goto { Time 0.60 AccelTime 0.01 DriftTime 0.58 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.36
+Select "orb315"
+Goto { Time 0.52 AccelTime 0.01 DriftTime 0.50 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.31
+Select "orb330"
+Goto { Time 0.45 AccelTime 0.01 DriftTime 0.43 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.27
+Select "orb345"
+Goto { Time 0.41 AccelTime 0.01 DriftTime 0.39 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.24
+Select "orb360"
+Goto { Time 0.37 AccelTime 0.01 DriftTime 0.35 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.22
+Select "orb375"
+Goto { Time 0.35 AccelTime 0.01 DriftTime 0.33 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.21
+Select "orb390"
+Goto { Time 0.34 AccelTime 0.01 DriftTime 0.32 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.20
+Select "orb405"
+Goto { Time 0.34 AccelTime 0.01 DriftTime 0.32 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.20
+Select "orb420"
+Goto { Time 0.35 AccelTime 0.01 DriftTime 0.33 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.21
+Select "orb435"
+Goto { Time 0.37 AccelTime 0.01 DriftTime 0.35 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.22
+Select "orb450"
+Goto { Time 0.41 AccelTime 0.01 DriftTime 0.39 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.24
+Select "orb465"
+Goto { Time 0.45 AccelTime 0.01 DriftTime 0.43 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.27
+Select "orb480"
+Goto { Time 0.52 AccelTime 0.01 DriftTime 0.50 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.31
+Select "orb495"
+Goto { Time 0.60 AccelTime 0.01 DriftTime 0.58 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.36
+Select "orb510"
+Goto { Time 0.71 AccelTime 0.01 DriftTime 0.69 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.42
+Select "orb525"
+Goto { Time 0.82 AccelTime 0.01 DriftTime 0.80 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.48
+Select "orb540"
+Goto { Time 0.94 AccelTime 0.01 DriftTime 0.92 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.55
+Select "orb555"
+Goto { Time 1.04 AccelTime 0.01 DriftTime 1.02 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.61
+Select "orb570"
+Goto { Time 1.10 AccelTime 0.01 DriftTime 1.08 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.64
+Select "orb585"
+Goto { Time 1.10 AccelTime 0.01 DriftTime 1.08 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.64
+Select "orb600"
+Goto { Time 1.04 AccelTime 0.01 DriftTime 1.02 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.61
+Select "orb615"
+Goto { Time 0.94 AccelTime 0.01 DriftTime 0.92 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.55
+Select "orb630"
+Goto { Time 0.82 AccelTime 0.01 DriftTime 0.80 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.48
+Select "orb645"
+Goto { Time 0.71 AccelTime 0.01 DriftTime 0.69 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.42
+Select "orb660"
+Goto { Time 0.60 AccelTime 0.01 DriftTime 0.58 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.36
+Select "orb675"
+Goto { Time 0.52 AccelTime 0.01 DriftTime 0.50 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.31
+Select "orb690"
+Goto { Time 0.45 AccelTime 0.01 DriftTime 0.43 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.27
+Select "orb705"
+Goto { Time 0.41 AccelTime 0.01 DriftTime 0.39 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.24
+Select "orb720"
+Goto { Time 0.37 AccelTime 0.01 DriftTime 0.35 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.22
+Select "orb735"
+Goto { Time 0.35 AccelTime 0.01 DriftTime 0.33 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.21
+Select "orb750"
+Goto { Time 0.34 AccelTime 0.01 DriftTime 0.32 DecelTime 0.01 DistKm 500 Center false }
+Wait 0.20
+Select Jupiter
+Track
+Select Saturn
+Goto { Time 30 AccelTime 2 DriftTime 26 DecelTime 2 DistRad 5 Center false }
+Wait 14
+Untrack
+Select Saturn
+Center { Time 4 }
+Wait 6

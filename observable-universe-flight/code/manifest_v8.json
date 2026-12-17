@@ -1,0 +1,674 @@
+[
+ {
+  "key": "earth",
+  "file": "earth.se",
+  "duration": 36.0,
+  "record_dur": 40.0,
+  "start": 0.0,
+  "end": 36.0,
+  "nav": "solar",
+  "target": "地球",
+  "phases": [
+   "earth_flyby",
+   "earth_cruise"
+  ],
+  "body": "Earth",
+  "parent": "Sol",
+  "waypoints": [
+   "太阳",
+   "地球",
+   "火星",
+   "木星",
+   "土星",
+   "天王星",
+   "海王星",
+   "冥王星"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "mars",
+  "file": "mars.se",
+  "duration": 48.0,
+  "record_dur": 52.0,
+  "start": 36.0,
+  "end": 84.0,
+  "nav": "solar",
+  "target": "火星",
+  "phases": [
+   "mars_approach",
+   "mars_flyby",
+   "mars_cruise"
+  ],
+  "body": "Mars",
+  "parent": "Sol",
+  "waypoints": [
+   "太阳",
+   "地球",
+   "火星",
+   "木星",
+   "土星",
+   "天王星",
+   "海王星",
+   "冥王星"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "jupiter",
+  "file": "jupiter.se",
+  "duration": 48.0,
+  "record_dur": 52.0,
+  "start": 84.0,
+  "end": 132.0,
+  "nav": "solar",
+  "target": "木星",
+  "phases": [
+   "jupiter_approach",
+   "jupiter_flyby",
+   "jupiter_cruise"
+  ],
+  "body": "Jupiter",
+  "parent": "Sol",
+  "waypoints": [
+   "太阳",
+   "地球",
+   "火星",
+   "木星",
+   "土星",
+   "天王星",
+   "海王星",
+   "冥王星"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "saturn",
+  "file": "saturn.se",
+  "duration": 48.0,
+  "record_dur": 52.0,
+  "start": 132.0,
+  "end": 180.0,
+  "nav": "solar",
+  "target": "土星",
+  "phases": [
+   "saturn_approach",
+   "saturn_flyby",
+   "saturn_cruise"
+  ],
+  "body": "Saturn",
+  "parent": "Sol",
+  "waypoints": [
+   "太阳",
+   "地球",
+   "火星",
+   "木星",
+   "土星",
+   "天王星",
+   "海王星",
+   "冥王星"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "uranus",
+  "file": "uranus.se",
+  "duration": 48.0,
+  "record_dur": 52.0,
+  "start": 180.0,
+  "end": 228.0,
+  "nav": "solar",
+  "target": "天王星",
+  "phases": [
+   "uranus_approach",
+   "uranus_flyby",
+   "uranus_cruise"
+  ],
+  "body": "Uranus",
+  "parent": "Sol",
+  "waypoints": [
+   "太阳",
+   "地球",
+   "火星",
+   "木星",
+   "土星",
+   "天王星",
+   "海王星",
+   "冥王星"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "neptune",
+  "file": "neptune.se",
+  "duration": 48.0,
+  "record_dur": 52.0,
+  "start": 228.0,
+  "end": 276.0,
+  "nav": "solar",
+  "target": "海王星",
+  "phases": [
+   "neptune_approach",
+   "neptune_flyby",
+   "neptune_cruise"
+  ],
+  "body": "Neptune",
+  "parent": "Sol",
+  "waypoints": [
+   "太阳",
+   "地球",
+   "火星",
+   "木星",
+   "土星",
+   "天王星",
+   "海王星",
+   "冥王星"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "pluto",
+  "file": "pluto.se",
+  "duration": 26.0,
+  "record_dur": 30.0,
+  "start": 276.0,
+  "end": 302.0,
+  "nav": "solar",
+  "target": "冥王星",
+  "phases": [
+   "pluto_approach",
+   "pluto_flyby"
+  ],
+  "body": "Pluto",
+  "parent": "Sol",
+  "waypoints": [
+   "太阳",
+   "地球",
+   "火星",
+   "木星",
+   "土星",
+   "天王星",
+   "海王星",
+   "冥王星"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.5
+ },
+ {
+  "key": "solar_a",
+  "file": "solar_a.se",
+  "duration": 16.125,
+  "record_dur": 20.125,
+  "start": 302.0,
+  "end": 318.125,
+  "nav": "solar",
+  "target": "太阳系",
+  "phases": [
+   "pluto_recede"
+  ],
+  "body": "Earth",
+  "parent": "Sol",
+  "waypoints": [
+   "太阳",
+   "木星",
+   "土星",
+   "天王星",
+   "海王星",
+   "冥王星"
+  ],
+  "extras": {},
+  "labels_size": 1.1,
+  "dissolve_next_s": 0.5
+ },
+ {
+  "key": "solar_b",
+  "file": "solar_b.se",
+  "duration": 8.375,
+  "record_dur": 12.375,
+  "start": 318.125,
+  "end": 326.5,
+  "nav": "solar",
+  "target": "太阳系",
+  "phases": [
+   "pluto_recede",
+   "solar_recede"
+  ],
+  "body": "Earth",
+  "parent": "Sol",
+  "waypoints": [
+   "太阳",
+   "地球",
+   "火星",
+   "木星",
+   "土星",
+   "天王星",
+   "海王星",
+   "冥王星"
+  ],
+  "extras": {},
+  "labels_size": 1.1,
+  "dissolve_next_s": 0.5
+ },
+ {
+  "key": "solar_c",
+  "file": "solar_c.se",
+  "duration": 19.5,
+  "record_dur": 23.5,
+  "start": 326.5,
+  "end": 346.0,
+  "nav": "solar",
+  "target": "太阳系",
+  "phases": [
+   "solar_recede"
+  ],
+  "body": "Earth",
+  "parent": "Sol",
+  "waypoints": [
+   "太阳系"
+  ],
+  "extras": {},
+  "labels_size": 1.1,
+  "dissolve_next_s": 0.5
+ },
+ {
+  "key": "proxima",
+  "file": "proxima.se",
+  "duration": 49.0,
+  "record_dur": 53.0,
+  "start": 346.0,
+  "end": 395.0,
+  "nav": "galaxy",
+  "target": "比邻星",
+  "phases": [
+   "proxima_cruise",
+   "proxima_approach",
+   "proxima_flyby"
+  ],
+  "body": "Proxima",
+  "parent": "Milky Way",
+  "waypoints": [
+   "太阳系",
+   "比邻星",
+   "猎户座大星云",
+   "马头星云",
+   "礁湖星云",
+   "鹰状星云",
+   "欧米伽星团",
+   "银河系中心",
+   "银河系",
+   "仙女座星系",
+   "大麦哲伦云",
+   "小麦哲伦云"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "orion",
+  "file": "orion.se",
+  "duration": 49.0,
+  "record_dur": 53.0,
+  "start": 395.0,
+  "end": 444.0,
+  "nav": "galaxy",
+  "target": "猎户座大星云",
+  "phases": [
+   "orion_cruise",
+   "orion_approach",
+   "orion_flyby"
+  ],
+  "body": "M 42",
+  "parent": "Milky Way",
+  "waypoints": [
+   "太阳系",
+   "比邻星",
+   "猎户座大星云",
+   "马头星云",
+   "礁湖星云",
+   "鹰状星云",
+   "欧米伽星团",
+   "银河系中心",
+   "银河系",
+   "仙女座星系",
+   "大麦哲伦云",
+   "小麦哲伦云"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "horsehead",
+  "file": "horsehead.se",
+  "duration": 57.0,
+  "record_dur": 61.0,
+  "start": 444.0,
+  "end": 501.0,
+  "nav": "galaxy",
+  "target": "马头星云",
+  "phases": [
+   "horsehead_cruise",
+   "horsehead_approach",
+   "horsehead_flyby"
+  ],
+  "body": "Horsehead Nebula",
+  "parent": "Milky Way",
+  "waypoints": [
+   "太阳系",
+   "比邻星",
+   "猎户座大星云",
+   "马头星云",
+   "礁湖星云",
+   "鹰状星云",
+   "欧米伽星团",
+   "银河系中心",
+   "银河系",
+   "仙女座星系",
+   "大麦哲伦云",
+   "小麦哲伦云"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "lagoon",
+  "file": "lagoon.se",
+  "duration": 49.0,
+  "record_dur": 53.0,
+  "start": 501.0,
+  "end": 550.0,
+  "nav": "galaxy",
+  "target": "礁湖星云",
+  "phases": [
+   "lagoon_cruise",
+   "lagoon_approach",
+   "lagoon_flyby"
+  ],
+  "body": "M 8",
+  "parent": "Milky Way",
+  "waypoints": [
+   "太阳系",
+   "比邻星",
+   "猎户座大星云",
+   "马头星云",
+   "礁湖星云",
+   "鹰状星云",
+   "欧米伽星团",
+   "银河系中心",
+   "银河系",
+   "仙女座星系",
+   "大麦哲伦云",
+   "小麦哲伦云"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "eagle",
+  "file": "eagle.se",
+  "duration": 49.0,
+  "record_dur": 53.0,
+  "start": 550.0,
+  "end": 599.0,
+  "nav": "galaxy",
+  "target": "鹰状星云",
+  "phases": [
+   "eagle_cruise",
+   "eagle_approach",
+   "eagle_flyby"
+  ],
+  "body": "M 16",
+  "parent": "Milky Way",
+  "waypoints": [
+   "太阳系",
+   "比邻星",
+   "猎户座大星云",
+   "马头星云",
+   "礁湖星云",
+   "鹰状星云",
+   "欧米伽星团",
+   "银河系中心",
+   "银河系",
+   "仙女座星系",
+   "大麦哲伦云",
+   "小麦哲伦云"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "omega",
+  "file": "omega.se",
+  "duration": 49.0,
+  "record_dur": 53.0,
+  "start": 599.0,
+  "end": 648.0,
+  "nav": "galaxy",
+  "target": "欧米伽星团",
+  "phases": [
+   "omega_cruise",
+   "omega_approach",
+   "omega_flyby"
+  ],
+  "body": "NGC 5139",
+  "parent": "Milky Way",
+  "waypoints": [
+   "太阳系",
+   "比邻星",
+   "猎户座大星云",
+   "马头星云",
+   "礁湖星云",
+   "鹰状星云",
+   "欧米伽星团",
+   "银河系中心",
+   "银河系",
+   "仙女座星系",
+   "大麦哲伦云",
+   "小麦哲伦云"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.5
+ },
+ {
+  "key": "galcenter",
+  "file": "galcenter.se",
+  "duration": 49.0,
+  "record_dur": 53.0,
+  "start": 648.0,
+  "end": 697.0,
+  "nav": "galaxy",
+  "target": "银河系中心",
+  "phases": [
+   "galcenter_cruise",
+   "galcenter_approach",
+   "galcenter_flyby"
+  ],
+  "body": "Milky Way Central Black Hole",
+  "parent": "Milky Way",
+  "waypoints": [
+   "欧米伽星团",
+   "银河系中心"
+  ],
+  "extras": {},
+  "labels_size": null,
+  "dissolve_next_s": 0.5
+ },
+ {
+  "key": "mw_a",
+  "file": "mw_a.se",
+  "duration": 51.4167,
+  "record_dur": 55.4167,
+  "start": 697.0,
+  "end": 748.4167,
+  "nav": "galaxy",
+  "target": "银河系",
+  "phases": [
+   "mw_recede"
+  ],
+  "body": "Milky Way",
+  "parent": "Milky Way",
+  "waypoints": [
+   "银河系",
+   "银河系中心",
+   "仙女座星系",
+   "大麦哲伦云",
+   "小麦哲伦云"
+  ],
+  "extras": {
+   "BloomBright": 0.3,
+   "ClusterMagnLimit": 8,
+   "DSOBrightness": 1.0,
+   "ExposureComp": -0.4,
+   "GalaxyMagnLimit": 8,
+   "NebulaMagnLimit": 7,
+   "PointOverbright": 0.9,
+   "StarMagnLimit": 7
+  },
+  "labels_size": 1.15,
+  "dissolve_next_s": 0.5
+ },
+ {
+  "key": "mw_b",
+  "file": "mw_b.se",
+  "duration": 18.5833,
+  "record_dur": 22.5833,
+  "start": 748.4167,
+  "end": 767.0,
+  "nav": "galaxy",
+  "target": "银河系",
+  "phases": [
+   "mw_recede"
+  ],
+  "body": "Milky Way",
+  "parent": "Milky Way",
+  "waypoints": [
+   "银河系",
+   "仙女座星系",
+   "大麦哲伦云",
+   "小麦哲伦云"
+  ],
+  "extras": {
+   "BloomBright": 0.3,
+   "ClusterMagnLimit": 9,
+   "DSOBrightness": 1.0,
+   "ExposureComp": -0.4,
+   "GalaxyMagnLimit": 9.5,
+   "NebulaMagnLimit": 7,
+   "PointOverbright": 0.9,
+   "StarMagnLimit": 7
+  },
+  "labels_size": 1.15,
+  "dissolve_next_s": 0.0
+ },
+ {
+  "key": "uni_a",
+  "file": "uni_a.se",
+  "duration": 20.0,
+  "record_dur": 24.0,
+  "start": 767.0,
+  "end": 787.0,
+  "nav": "off",
+  "target": "可观测宇宙",
+  "phases": [
+   "universe_recede"
+  ],
+  "body": "Milky Way",
+  "parent": "Milky Way",
+  "waypoints": [
+   "银河系",
+   "仙女座星系",
+   "大麦哲伦云",
+   "小麦哲伦云"
+  ],
+  "extras": {
+   "BloomBright": 0.3,
+   "ClusterMagnLimit": 9,
+   "DSOBrightness": 1.0,
+   "ExposureComp": -0.4,
+   "GalaxyMagnLimit": 9.5,
+   "NebulaMagnLimit": 7,
+   "PointOverbright": 0.9,
+   "StarMagnLimit": 7
+  },
+  "labels_size": 1.15,
+  "dissolve_next_s": 0.5
+ },
+ {
+  "key": "uni_b",
+  "file": "uni_b.se",
+  "duration": 69.0,
+  "record_dur": 73.0,
+  "start": 787.0,
+  "end": 856.0,
+  "nav": "off",
+  "target": "可观测宇宙",
+  "phases": [
+   "universe_recede"
+  ],
+  "body": "Milky Way",
+  "parent": "Milky Way",
+  "waypoints": [
+   "银河系"
+  ],
+  "extras": {
+   "BloomBright": 0.3,
+   "ClusterMagnLimit": 9,
+   "DSOBrightness": 1.6,
+   "ExposureComp": 0.5,
+   "GalaxyMagnLimit": 11,
+   "NebulaMagnLimit": 7,
+   "PointOverbright": 1.5,
+   "StarMagnLimit": 7
+  },
+  "labels_size": 1.15,
+  "dissolve_next_s": 0.5
+ },
+ {
+  "key": "uni_c",
+  "file": "uni_c.se",
+  "duration": 51.0,
+  "record_dur": 55.0,
+  "start": 856.0,
+  "end": 907.0,
+  "nav": "off",
+  "target": "可观测宇宙",
+  "phases": [
+   "universe_recede"
+  ],
+  "body": "Milky Way",
+  "parent": "Milky Way",
+  "waypoints": [
+   "银河系"
+  ],
+  "extras": {
+   "BloomBright": 0.3,
+   "ClusterMagnLimit": 9,
+   "DSOBrightness": 2.0,
+   "ExposureComp": 0.8,
+   "GalaxyMagnLimit": 12,
+   "NebulaMagnLimit": 7,
+   "PointOverbright": 1.8,
+   "StarMagnLimit": 7
+  },
+  "labels_size": 1.15,
+  "dissolve_next_s": 0.0
+ }
+]

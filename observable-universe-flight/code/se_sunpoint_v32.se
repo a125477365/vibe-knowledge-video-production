@@ -1,0 +1,69 @@
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Vectors
+Show Markers
+Show Labels
+Set LabelsSize 1.3
+Set MarkersSize 1.2
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Set ShowLabelsSuns true
+Set ShowLabelsStars false
+Set ShowLabelsDwarfPlanets false
+Set ShowLabelsDwarfMoons false
+Set ShowLabelsAsteroids false
+Set ShowLabelsComets false
+Set ShowLabelsBarycenters false
+Set ShowLabelsClusters false
+Set ShowLabelsNebulae false
+Set ShowLabelsGalaxies false
+Set ShowConstelLabels false
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons true
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Set LensFlareBright 1.0
+Set PseudoFlareBright 1.0
+Set PointFlareBright 1.0
+Set BloomBright 0.3
+Set ExposureComp 0.0
+ClearWaypoints
+Set ShowLabelsWaypoints true
+Waypoint "太阳" { Parent "Sol" Pos (0, 0, 0) Label true Visible true LabelColor (1.0, 0.9, 0.4, 1.0) }
+DeleteSplinePath "sunpoint29"
+DeleteSplinePath "sunpoint30"
+DeleteSplinePath "sunpoint31"
+ClearSplinePaths
+SplinePath "sunpoint32" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 6.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.80562424, -0.54767120, -0.12699534, 0.18681013)
+SplineData {
+(0.000, 6.915652271267e-09, 9.914691524010e-08, 4.132483644970e-08, 0.80562424, -0.54767120, -0.12699534, 0.18681013, 0.0)
+(3.000, 6.915652271267e-09, 9.914691524010e-08, 4.132483644970e-08, 0.80562424, -0.54767120, -0.12699534, 0.18681013, 0.0)
+(6.000, 6.915652271267e-09, 9.914691524010e-08, 4.132483644970e-08, 0.80562424, -0.54767120, -0.12699534, 0.18681013, 0.0)
+}
+}
+Select "sunpoint32"
+Goto { Time 0 }
+PlaySplinePath "sunpoint32"
+Wait 6.00
+Untrack
+Hide SelPointer
+Select Sol
+Center { Time 2 }
+Wait 5
+Hide SelPointer

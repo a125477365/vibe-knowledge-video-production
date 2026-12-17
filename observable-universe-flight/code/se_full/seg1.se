@@ -1,0 +1,62 @@
+Set QualityPreset 1
+StartTime
+TimeScale 1
+PauseMusic
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Markers
+Hide Vectors
+Set OrbitTrailsLength 0
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Select Earth
+Goto { Time 0 DistRad 3.5 }
+Wait 2
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Select Earth
+Track
+Select Moon
+Goto { Time 55 AccelTime 2 DecelTime 0 DriftTime 53 DistRad 5 Center false }
+Wait 6
+Untrack
+Select Moon
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 39
+Select Moon
+Track
+Select Mars
+Goto { Time 55 AccelTime 2 DecelTime 0 DriftTime 53 DistRad 6 Center false }
+Wait 6
+Untrack
+Select Mars
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 39
+Select Mars
+Track
+Select Jupiter
+Goto { Time 55 AccelTime 2 DecelTime 0 DriftTime 53 DistRad 7 Center false }
+Wait 6
+Untrack
+Select Jupiter
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 39

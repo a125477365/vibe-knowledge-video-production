@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""Build one-take .se: 18 v9 splines back-to-back in ONE script, one
+continuous capture, zero post stitching. Segment splines trimmed of
+preroll/tail overlap (first keeps 8s preroll, last keeps 4s tail),
+header Set/waypoint switches between splines."""
+import json, re, os, sys
+
+BASE = '.'
+MF = json.load(open(f'{BASE}/manifest_v9.json'))['units']
+ORDER = [m['key'] for m in MF]
+DUR = {m['key']: m['duration'] for m in MF}
+
+def parse(key):
+    txt = open(f'{BASE}/se_v9/{key}.se').read().splitlines()
+    i = txt.index('ClearSplinePaths')
+    header = txt[:i]
+    # spline block lines from ClearSplinePaths to Select line
+    j = next(n for n, l in enumerate(txt) if l.startswith('Select '))
+    block = txt[i:j]
+    knots = [l for l in block if l.startswith('(')]
+    meta = [l for l in block if not l.startswith('(') and l not in ('}', 'SplineData {')]
+    return header, meta, knots
+
+def knot_t(l):
+    return float(l[1:].split(',')[0])
+
+def retime(l, dt):
+    t = knot_t(l) - dt
+    return re.sub(r'^\(\d+\.\d+', f'({t:.3f}', l)
+
+def seg_block(key, first=False, last=False):
+    header, meta, knots = parse(key)
+    T = DUR[key]
+    lo = 0.0 if first else 8.0
+    hi = 8.0 + T + (4.0 if last else 0.0)
+    ks = [retime(l, lo) for l in knots if lo - 1e-9 <= knot_t(l) <= hi + 1e-9]
+    dur = hi - lo
+    out = []
+    # Orbit policy (user 2026-12-16): no orbit lines inside solar system;
+    # planet orbits only during solar_lookback; off afterwards.
+    orbit_planets = (key == 'solar_lookback')
+    def orbit_filter(lines):
+        res=[]
+        for l in lines:
+            if l.startswith('Set ShowOrbitsPlanets'):
+                res.append(f"Set ShowOrbitsPlanets {'true' if orbit_planets else 'false'}")
+            elif l.startswith('Set ShowOrbitsMoons'):
+                res.append('Set ShowOrbitsMoons false')
+            elif l.strip() in ('Show Orbits','Hide Orbits'):
+                res.append('Show Orbits' if orbit_planets else 'Hide Orbits')
+            else:
+                res.append(l)
+        return res
+    if first:
+        out += orbit_filter([l for l in header if not l.startswith('//')])
+    else:
+        # only Set/Clear/Waypoint/Show/Hide lines; no Date/StartTime reset
+        out += orbit_filter([l for l in header if re.match(
+            r'^(Set |ClearWaypoints|Waypoint |Show |Hide )', l)])
+    for l in meta:
+        if l.startswith('Duration '):
+            out.append(f'Duration {dur:.4f}')
+        elif l.startswith('SplinePath '):
+            out.append(f'SplinePath "v9x_{key}" {{')
+        else:
+            out.append(l)
+    out.append('SplineData {')
+    out += ks
+    out += ['}', '}', f'Select "v9x_{key}"', 'Goto { Time 0 }',
+            f'PlaySplinePath "v9x_{key}"', f'Wait {dur:.4f}']
+    return out, dur
+
+def build(keys, path):
+    lines = [f'// one-take v9x segments={",".join(keys)}']
+    total = 0.0
+    for n, key in enumerate(keys):
+        blk, dur = seg_block(key, first=(n == 0), last=(n == len(keys) - 1))
+        lines += blk
+        total += dur
+        print(key, round(dur, 3), 'cum', round(total, 3))
+    open(path, 'w').write('\n'.join(lines) + '\n')
+    print('TOTAL', round(total, 4), '->', path)
+    return total
+
+if __name__ == '__main__':
+    os.makedirs(f'{BASE}/se_v9x', exist_ok=True)
+    if len(sys.argv) > 1 and sys.argv[1] == 'probe':
+        build(['mars', 'jupiter'], f'{BASE}/se_v9x/probe_mars_jupiter.se')
+    else:
+        build(ORDER, f'{BASE}/se_v9x/onetake_v9x.se')

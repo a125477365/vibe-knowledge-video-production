@@ -1,0 +1,73 @@
+// Continuous flyby v2: Earth look-back -> Moon pass (no stop) -> Mars pass (no stop) -> toward Jupiter.
+// Each Goto is retargeted before arrival; Accel/Decel are 1 s, Drift is the bulk of every leg.
+StartTime
+TimeScale 1
+PauseMusic
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Markers
+Hide Vectors
+Set ShowOrbitsPlanets true
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Set ShowLabelsDwarfPlanets false
+Set ShowLabelsDwarfMoons false
+Set ShowLabelsAsteroids false
+Set ShowLabelsComets false
+Set ShowLabelsBarycenters false
+Set ShowLabelsShips false
+Set ShowLabelsWaypoints false
+Set OrbitTrailsLength 0.25
+Set OrbitMajorThickness 2
+Set OrbitMinorThickness 2
+Select Earth
+Goto { Time 0 DistRad 2.4 }
+Wait 1
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+// Depart toward the Moon while still looking back at Earth (Center false keeps Earth in frame as it recedes).
+Select Earth
+Track
+Select Moon
+Goto { Time 18 AccelTime 1 DecelTime 4 DriftTime 13 DistRad 2.2 Center false }
+Wait 0.5
+Unselect
+Wait 5.5
+Untrack
+// Turn forward to the Moon without stopping the flight.
+Select Moon
+Center { Time 2 }
+Wait 2
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+// Retarget to Mars before the Moon leg can decelerate/stop: Moon is flown past, never parked at.
+Wait 9.5
+Select Mars
+Goto { Time 32 AccelTime 1 DecelTime 8 DriftTime 23 DistRad 2.4 }
+Wait 0.5
+Unselect
+Wait 1.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 27.5
+// Retarget to Jupiter before Mars arrival: Mars is flown past, ship keeps accelerating outward.
+Select Jupiter
+Goto { Time 26 AccelTime 1 DecelTime 6 DriftTime 19 DistRad 3 }
+Wait 0.5
+Unselect
+Wait 1.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 14

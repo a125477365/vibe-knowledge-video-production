@@ -1,0 +1,128 @@
+[
+ {
+  "t": 0,
+  "speed_km_s": 540189.3,
+  "speed_km_h": 1944681311,
+  "c_multiple": 1.802,
+  "dist_jupiter_km": 1808270
+ },
+ {
+  "t": 1,
+  "speed_km_s": 540189.3,
+  "speed_km_h": 1944681311,
+  "c_multiple": 1.802,
+  "dist_jupiter_km": 1316969
+ },
+ {
+  "t": 2,
+  "speed_km_s": 376865.8,
+  "speed_km_h": 1356716915,
+  "c_multiple": 1.257,
+  "dist_jupiter_km": 908211
+ },
+ {
+  "t": 3,
+  "speed_km_s": 376865.8,
+  "speed_km_h": 1356716915,
+  "c_multiple": 1.257,
+  "dist_jupiter_km": 593806
+ },
+ {
+  "t": 4,
+  "speed_km_s": 254393.1,
+  "speed_km_h": 915815267,
+  "c_multiple": 0.849,
+  "dist_jupiter_km": 387635
+ },
+ {
+  "t": 5,
+  "speed_km_s": 94276.9,
+  "speed_km_h": 339396935,
+  "c_multiple": 0.314,
+  "dist_jupiter_km": 361416
+ },
+ {
+  "t": 6,
+  "speed_km_s": 105321.4,
+  "speed_km_h": 379157212,
+  "c_multiple": 0.351,
+  "dist_jupiter_km": 338001
+ },
+ {
+  "t": 7,
+  "speed_km_s": 109359.1,
+  "speed_km_h": 393692637,
+  "c_multiple": 0.365,
+  "dist_jupiter_km": 315996
+ },
+ {
+  "t": 8,
+  "speed_km_s": 112150.0,
+  "speed_km_h": 403739895,
+  "c_multiple": 0.374,
+  "dist_jupiter_km": 301431
+ },
+ {
+  "t": 9,
+  "speed_km_s": 113575.3,
+  "speed_km_h": 408870947,
+  "c_multiple": 0.379,
+  "dist_jupiter_km": 298401
+ },
+ {
+  "t": 10,
+  "speed_km_s": 112150.0,
+  "speed_km_h": 403739895,
+  "c_multiple": 0.374,
+  "dist_jupiter_km": 301431
+ },
+ {
+  "t": 11,
+  "speed_km_s": 109359.1,
+  "speed_km_h": 393692637,
+  "c_multiple": 0.365,
+  "dist_jupiter_km": 315996
+ },
+ {
+  "t": 12,
+  "speed_km_s": 105321.4,
+  "speed_km_h": 379157212,
+  "c_multiple": 0.351,
+  "dist_jupiter_km": 338001
+ },
+ {
+  "t": 13,
+  "speed_km_s": 94276.9,
+  "speed_km_h": 339396935,
+  "c_multiple": 0.314,
+  "dist_jupiter_km": 361416
+ },
+ {
+  "t": 14,
+  "speed_km_s": 94276.9,
+  "speed_km_h": 339396935,
+  "c_multiple": 0.314,
+  "dist_jupiter_km": 387635
+ },
+ {
+  "t": 15,
+  "speed_km_s": 698484.4,
+  "speed_km_h": 2514543858,
+  "c_multiple": 2.33,
+  "dist_jupiter_km": 1047591
+ },
+ {
+  "t": 16,
+  "speed_km_s": 1619318.1,
+  "speed_km_h": 5829545241,
+  "c_multiple": 5.401,
+  "dist_jupiter_km": 2128228
+ },
+ {
+  "t": 17,
+  "speed_km_s": 2477702.5,
+  "speed_km_h": 8919728909,
+  "c_multiple": 8.265,
+  "dist_jupiter_km": 4261404
+ }
+]

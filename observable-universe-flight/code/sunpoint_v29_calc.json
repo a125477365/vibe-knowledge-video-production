@@ -1,0 +1,28 @@
+{
+ "sun_vector_jupiter_to_sol": [
+  0.409912,
+  0.846818,
+  0.338927
+ ],
+ "azimuth_deg_from_plus_x_toward_plus_y": 64.17,
+ "elevation_deg_above_xy": 19.812,
+ "camera_offset_Rj": [
+  -29.3605,
+  -30.8175,
+  -11.4125
+ ],
+ "camera_distance_Rj": 44.068,
+ "jupiter_sun_angular_separation_deg": 17.623,
+ "predicted_sun_screen_pct": [
+  50.0,
+  50.0
+ ],
+ "predicted_jupiter_screen_pct": [
+  28.98,
+  41.38
+ ],
+ "jupiter_frame_height_pct": 5.78,
+ "moons": "labels+markers+orbits retained",
+ "phase_a": "0-6s spline camera forward exactly along calculated Sun azimuth/elevation",
+ "phase_b": "after spline: Select Sol + Center 2s, hold 5s, same-centre check"
+}

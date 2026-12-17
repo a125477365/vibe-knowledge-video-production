@@ -1,0 +1,116 @@
+Set QualityPreset 1
+StartTime
+TimeScale 1
+PauseMusic
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Markers
+Hide Vectors
+Set OrbitTrailsLength 0
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Select Sun
+Track
+Select Proxima
+Goto { Time 33 AccelTime 2 DecelTime 0 DriftTime 31 DistRad 6 Center false }
+Wait 6
+Untrack
+Select Proxima
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 17
+Select Proxima
+Track
+Select "M 42"
+Goto { Time 40 AccelTime 2 DecelTime 0 DriftTime 38 DistRad 3.5 Center false }
+Wait 6
+Untrack
+Select "M 42"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 24
+Select "M 42"
+Track
+Select "Horsehead Nebula"
+Goto { Time 34 AccelTime 2 DecelTime 0 DriftTime 32 DistRad 3.5 Center false }
+Wait 6
+Untrack
+Select "Horsehead Nebula"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 18
+Select "Horsehead Nebula"
+Track
+Select "M 8"
+Goto { Time 36 AccelTime 2 DecelTime 0 DriftTime 34 DistRad 3.5 Center false }
+Wait 6
+Untrack
+Select "M 8"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 20
+Select "M 8"
+Track
+Select "M 16"
+Goto { Time 38 AccelTime 2 DecelTime 0 DriftTime 36 DistRad 3.5 Center false }
+Wait 6
+Untrack
+Select "M 16"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 22
+Select "M 16"
+Track
+Select "NGC 5139"
+Goto { Time 31 AccelTime 2 DecelTime 0 DriftTime 29 DistRad 4 Center false }
+Wait 6
+Untrack
+Select "NGC 5139"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 15
+Select "NGC 5139"
+Track
+Select "Milky Way Central Black Hole"
+Goto { Time 30 AccelTime 2 DecelTime 0 DriftTime 28 DistRad 4 Center false }
+Wait 6
+Untrack
+Select "Milky Way Central Black Hole"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 14
+Select "Milky Way Central Black Hole"
+Track
+Select "Milky Way"
+Goto { Time 26 AccelTime 2 DecelTime 0 DriftTime 24 DistRad 2.2 Center false }
+Wait 6
+Untrack
+Select "Milky Way"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 10

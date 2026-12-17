@@ -1,0 +1,100 @@
+Set QualityPreset 1
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+MoveMode 2
+Set HideCursor true
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Markers
+Hide Vectors
+Set OrbitTrailsLength 0
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Set ShowLabelsSuns true
+Set ShowLabelsNebulae true
+Set ShowLabelsGalaxies true
+Set ShowLabelsClusters true
+Set ShowLabelsStars true
+Select Jupiter
+Goto { Time 0 DistRad 6 }
+Wait 0.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+
+// leg Jupiter -> Saturn arrive 158.4s dur 22.4s
+Select Jupiter
+Track
+Select Saturn
+Goto { Time 23.35 AccelTime 1.0 DriftTime 17.35 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select Saturn
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 15.85
+// leg Saturn -> Uranus arrive 181.7s dur 23.3s
+Select Saturn
+Track
+Select Uranus
+Goto { Time 24.34 AccelTime 1.0 DriftTime 18.34 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select Uranus
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 16.84
+// leg Uranus -> Neptune arrive 202.8s dur 21.1s
+Select Uranus
+Track
+Select Neptune
+Goto { Time 22.11 AccelTime 1.0 DriftTime 16.11 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select Neptune
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 14.61
+// leg Neptune -> Pluto arrive 223.8s dur 21.0s
+Select Neptune
+Track
+Select Pluto
+Goto { Time 22.0 AccelTime 1.0 DriftTime 16.00 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select Pluto
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 14.50

@@ -1,0 +1,585 @@
+{
+ "total_s": 1135.0,
+ "knots": 11351,
+ "turn_offset_monotonic": false,
+ "turn_offset_worst_increase_deg": 0.058,
+ "solar_lookback_dist_AU": {
+  "0": 30.0,
+  "10": 30.0,
+  "20": 30.0,
+  "30": 31.0,
+  "40": 106.3,
+  "52": 2392.5,
+  "65": 31072.6,
+  "80": 187736.8,
+  "90": 266080.0
+ },
+ "min_adjacent_quat_dot": 0.999834,
+ "max_quat_rate_deg_s": 20.9,
+ "max_cruise_offset_end_deg": 0.0,
+ "opening_earth_dist_R": 8.72,
+ "opening_earth_illum_pct": 81.0,
+ "e_out": [
+  -0.09889745540120837,
+  -0.758280489693997,
+  -0.6443834202278935
+ ],
+ "solar": [
+  {
+   "planet": "earth",
+   "arc_deg": 80.4,
+   "turn_deg": 80.4,
+   "entry_illum_pct": 99.7,
+   "exit_sun_dot": 0.053,
+   "flyby_T": 6.6
+  },
+  {
+   "planet": "mars",
+   "arc_deg": 32.4,
+   "turn_deg": 32.4,
+   "entry_illum_pct": 49.8,
+   "exit_sun_dot": -0.539,
+   "flyby_T": 2.7
+  },
+  {
+   "planet": "jupiter",
+   "arc_deg": 42.0,
+   "turn_deg": 42.0,
+   "entry_illum_pct": 58.1,
+   "exit_sun_dot": -0.539,
+   "flyby_T": 3.5
+  },
+  {
+   "planet": "saturn",
+   "arc_deg": 90.4,
+   "turn_deg": 90.4,
+   "entry_illum_pct": 65.2,
+   "exit_sun_dot": -0.955,
+   "flyby_T": 7.5
+  },
+  {
+   "planet": "uranus",
+   "arc_deg": 24.3,
+   "turn_deg": 24.3,
+   "entry_illum_pct": 26.1,
+   "exit_sun_dot": -0.794,
+   "flyby_T": 2.0
+  },
+  {
+   "planet": "neptune",
+   "arc_deg": 147.5,
+   "turn_deg": 147.5,
+   "entry_illum_pct": 70.2,
+   "exit_sun_dot": -0.807,
+   "flyby_T": 12.2
+  },
+  {
+   "planet": "pluto",
+   "arc_deg": 105.2,
+   "turn_deg": 105.2,
+   "entry_illum_pct": 75.4,
+   "exit_sun_dot": -0.615,
+   "flyby_T": 8.7
+  }
+ ],
+ "galactic": [
+  {
+   "target": "proxima",
+   "leg_ly": 4.2,
+   "turn_deg": 103.6,
+   "flyby_offset_ly": 0.0,
+   "r_min_ly": 0.0,
+   "approach_T": 18.0
+  },
+  {
+   "target": "orion",
+   "leg_ly": 1300.7,
+   "turn_deg": 98.3,
+   "flyby_offset_ly": 5.993,
+   "r_min_ly": 12.342,
+   "approach_T": 18.0
+  },
+  {
+   "target": "horsehead",
+   "leg_ly": 74.9,
+   "turn_deg": 106.0,
+   "flyby_offset_ly": 5.993,
+   "r_min_ly": 7.023,
+   "approach_T": 6.4
+  },
+  {
+   "target": "lagoon",
+   "leg_ly": 5502.4,
+   "turn_deg": 33.7,
+   "flyby_offset_ly": 99.0,
+   "r_min_ly": 122.408,
+   "approach_T": 10.5
+  },
+  {
+   "target": "eagle",
+   "leg_ly": 1645.9,
+   "turn_deg": 109.3,
+   "flyby_offset_ly": 63.0,
+   "r_min_ly": 141.709,
+   "approach_T": 18.0
+  },
+  {
+   "target": "omega",
+   "leg_ly": 16091.5,
+   "turn_deg": 108.3,
+   "flyby_offset_ly": 154.8,
+   "r_min_ly": 347.692,
+   "approach_T": 18.0
+  },
+  {
+   "target": "galcenter",
+   "leg_ly": 22204.3,
+   "turn_deg": 98.3,
+   "flyby_offset_ly": 90.0,
+   "r_min_ly": 195.391,
+   "approach_T": 18.0
+  }
+ ],
+ "phases": [
+  {
+   "name": "earth_approach",
+   "t0": 0.0,
+   "T": 4.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 16.6,
+   "min_speed_km_s": 7119.0,
+   "max_speed_km_s": 18150.0
+  },
+  {
+   "name": "earth_flyby",
+   "t0": 4.0,
+   "T": 6.6,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 17.26,
+   "min_speed_km_s": 4690.0,
+   "max_speed_km_s": 8828.0
+  },
+  {
+   "name": "earth_cruise",
+   "t0": 10.6,
+   "T": 34.0,
+   "max_offset_deg": 155.25,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 20.76,
+   "min_speed_km_s": 9079.0,
+   "max_speed_km_s": 5162000.0
+  },
+  {
+   "name": "mars_approach",
+   "t0": 44.6,
+   "T": 24.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 16.59,
+   "min_speed_km_s": 3752.0,
+   "max_speed_km_s": 1159000.0
+  },
+  {
+   "name": "mars_flyby",
+   "t0": 68.6,
+   "T": 2.7,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 17.35,
+   "min_speed_km_s": 2499.0,
+   "max_speed_km_s": 4722.0
+  },
+  {
+   "name": "mars_cruise",
+   "t0": 71.3,
+   "T": 34.0,
+   "max_offset_deg": 155.27,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 20.69,
+   "min_speed_km_s": 4870.0,
+   "max_speed_km_s": 39570000.0
+  },
+  {
+   "name": "jupiter_approach",
+   "t0": 105.3,
+   "T": 24.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 16.6,
+   "min_speed_km_s": 77180.0,
+   "max_speed_km_s": 23760000.0
+  },
+  {
+   "name": "jupiter_flyby",
+   "t0": 129.3,
+   "T": 3.5,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 17.16,
+   "min_speed_km_s": 51480.0,
+   "max_speed_km_s": 96320.0
+  },
+  {
+   "name": "jupiter_cruise",
+   "t0": 132.8,
+   "T": 34.0,
+   "max_offset_deg": 155.37,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 20.9,
+   "min_speed_km_s": 98240.0,
+   "max_speed_km_s": 32970000.0
+  },
+  {
+   "name": "saturn_approach",
+   "t0": 166.8,
+   "T": 24.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 16.6,
+   "min_speed_km_s": 64970.0,
+   "max_speed_km_s": 20130000.0
+  },
+  {
+   "name": "saturn_flyby",
+   "t0": 190.8,
+   "T": 7.5,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 17.22,
+   "min_speed_km_s": 42870.0,
+   "max_speed_km_s": 80520.0
+  },
+  {
+   "name": "saturn_cruise",
+   "t0": 198.3,
+   "T": 34.0,
+   "max_offset_deg": 154.87,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 20.69,
+   "min_speed_km_s": 82580.0,
+   "max_speed_km_s": 206700000.0
+  },
+  {
+   "name": "uranus_approach",
+   "t0": 232.3,
+   "T": 24.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 16.6,
+   "min_speed_km_s": 28130.0,
+   "max_speed_km_s": 8705000.0
+  },
+  {
+   "name": "uranus_flyby",
+   "t0": 256.3,
+   "T": 2.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 17.18,
+   "min_speed_km_s": 18690.0,
+   "max_speed_km_s": 34970.0
+  },
+  {
+   "name": "uranus_cruise",
+   "t0": 258.3,
+   "T": 34.0,
+   "max_offset_deg": 154.74,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 20.67,
+   "min_speed_km_s": 35890.0,
+   "max_speed_km_s": 279200000.0
+  },
+  {
+   "name": "neptune_approach",
+   "t0": 292.3,
+   "T": 24.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 16.6,
+   "min_speed_km_s": 27350.0,
+   "max_speed_km_s": 8464000.0
+  },
+  {
+   "name": "neptune_flyby",
+   "t0": 316.3,
+   "T": 12.2,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 17.22,
+   "min_speed_km_s": 18120.0,
+   "max_speed_km_s": 34050.0
+  },
+  {
+   "name": "neptune_cruise",
+   "t0": 328.5,
+   "T": 34.0,
+   "max_offset_deg": 154.97,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 20.72,
+   "min_speed_km_s": 34920.0,
+   "max_speed_km_s": 1185000000.0
+  },
+  {
+   "name": "pluto_approach",
+   "t0": 362.5,
+   "T": 24.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 16.6,
+   "min_speed_km_s": 1318.0,
+   "max_speed_km_s": 407700.0
+  },
+  {
+   "name": "pluto_flyby",
+   "t0": 386.5,
+   "T": 8.7,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 17.61,
+   "min_speed_km_s": 874.6,
+   "max_speed_km_s": 1679.0
+  },
+  {
+   "name": "solar_lookback",
+   "t0": 395.2,
+   "T": 90.0,
+   "max_offset_deg": 178.71,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 20.84,
+   "min_speed_km_s": 1772.0,
+   "max_speed_km_s": 2024000000000.0
+  },
+  {
+   "name": "proxima_approach",
+   "t0": 485.2,
+   "T": 18.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 2.31,
+   "min_speed_km_s": 959800.0,
+   "max_speed_km_s": 51830000.0
+  },
+  {
+   "name": "proxima_flyby",
+   "t0": 503.2,
+   "T": 16.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 5.19,
+   "min_speed_km_s": 674100.0,
+   "max_speed_km_s": 957400.0
+  },
+  {
+   "name": "orion_cruise",
+   "t0": 519.2,
+   "T": 36.0,
+   "max_offset_deg": 164.86,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 6.0,
+   "min_speed_km_s": 982700.0,
+   "max_speed_km_s": 3298000000000000.0
+  },
+  {
+   "name": "orion_approach",
+   "t0": 555.2,
+   "T": 18.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 1.64,
+   "min_speed_km_s": 8972000000000.0,
+   "max_speed_km_s": 151300000000000.0
+  },
+  {
+   "name": "orion_flyby",
+   "t0": 573.2,
+   "T": 16.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 3.4,
+   "min_speed_km_s": 6308000000000.0,
+   "max_speed_km_s": 8968000000000.0
+  },
+  {
+   "name": "horsehead_cruise",
+   "t0": 589.2,
+   "T": 36.0,
+   "max_offset_deg": 165.56,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 6.0,
+   "min_speed_km_s": 4273000000000.0,
+   "max_speed_km_s": 66660000000000.0
+  },
+  {
+   "name": "horsehead_approach",
+   "t0": 625.2,
+   "T": 6.4,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 2.47,
+   "min_speed_km_s": 13530000000000.0,
+   "max_speed_km_s": 60520000000000.0
+  },
+  {
+   "name": "horsehead_flyby",
+   "t0": 631.5,
+   "T": 20.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 8.22,
+   "min_speed_km_s": 9530000000000.0,
+   "max_speed_km_s": 13610000000000.0
+  },
+  {
+   "name": "lagoon_cruise",
+   "t0": 651.5,
+   "T": 36.0,
+   "max_offset_deg": 167.04,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 6.0,
+   "min_speed_km_s": 14020000000000.0,
+   "max_speed_km_s": 7869000000000000.0
+  },
+  {
+   "name": "lagoon_approach",
+   "t0": 687.5,
+   "T": 10.5,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 3.18,
+   "min_speed_km_s": 287400000000000.0,
+   "max_speed_km_s": 6905000000000000.0
+  },
+  {
+   "name": "lagoon_flyby",
+   "t0": 698.0,
+   "T": 16.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 10.0,
+   "min_speed_km_s": 202100000000000.0,
+   "max_speed_km_s": 288500000000000.0
+  },
+  {
+   "name": "eagle_cruise",
+   "t0": 714.0,
+   "T": 36.0,
+   "max_offset_deg": 166.09,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 6.0,
+   "min_speed_km_s": 236500000000000.0,
+   "max_speed_km_s": 327700000000000.0
+  },
+  {
+   "name": "eagle_approach",
+   "t0": 750.0,
+   "T": 18.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 1.01,
+   "min_speed_km_s": 56930000000000.0,
+   "max_speed_km_s": 314800000000000.0
+  },
+  {
+   "name": "eagle_flyby",
+   "t0": 768.0,
+   "T": 16.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 2.07,
+   "min_speed_km_s": 40140000000000.0,
+   "max_speed_km_s": 57250000000000.0
+  },
+  {
+   "name": "omega_cruise",
+   "t0": 784.0,
+   "T": 36.0,
+   "max_offset_deg": 160.89,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 6.0,
+   "min_speed_km_s": 58860000000000.0,
+   "max_speed_km_s": 1.45e+16
+  },
+  {
+   "name": "omega_approach",
+   "t0": 820.0,
+   "T": 18.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 1.03,
+   "min_speed_km_s": 141200000000000.0,
+   "max_speed_km_s": 793700000000000.0
+  },
+  {
+   "name": "omega_flyby",
+   "t0": 838.0,
+   "T": 16.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 2.09,
+   "min_speed_km_s": 99570000000000.0,
+   "max_speed_km_s": 142000000000000.0
+  },
+  {
+   "name": "galcenter_cruise",
+   "t0": 854.0,
+   "T": 36.0,
+   "max_offset_deg": 160.67,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 6.0,
+   "min_speed_km_s": 146000000000000.0,
+   "max_speed_km_s": 2.057e+16
+  },
+  {
+   "name": "galcenter_approach",
+   "t0": 890.0,
+   "T": 18.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 1.29,
+   "min_speed_km_s": 105900000000000.0,
+   "max_speed_km_s": 979200000000000.0
+  },
+  {
+   "name": "galcenter_flyby",
+   "t0": 908.0,
+   "T": 16.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 2.68,
+   "min_speed_km_s": 74610000000000.0,
+   "max_speed_km_s": 121600000000000.0
+  },
+  {
+   "name": "mw_recede",
+   "t0": 924.0,
+   "T": 55.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 2.18,
+   "min_speed_km_s": 135400000000000.0,
+   "max_speed_km_s": 1.807e+18
+  },
+  {
+   "name": "universe_recede",
+   "t0": 979.0,
+   "T": 150.0,
+   "max_offset_deg": 179.4,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 6.0,
+   "min_speed_km_s": 1.197e+18,
+   "max_speed_km_s": 9.427e+21
+  },
+  {
+   "name": "universe_hold",
+   "t0": 1129.0,
+   "T": 6.0,
+   "max_offset_deg": 0.0,
+   "end_offset_deg": 0.0,
+   "max_quat_rate": 0.0,
+   "min_speed_km_s": 0.0,
+   "max_speed_km_s": 0.0
+  }
+ ]
+}

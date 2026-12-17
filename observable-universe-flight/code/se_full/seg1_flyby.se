@@ -1,0 +1,85 @@
+Set QualityPreset 1
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+MoveMode 2
+Set HideCursor true
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Markers
+Hide Vectors
+Set OrbitTrailsLength 0
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Set ShowLabelsSuns true
+Set ShowLabelsNebulae true
+Set ShowLabelsGalaxies true
+Set ShowLabelsClusters true
+Set ShowLabelsStars true
+
+Select Earth
+Goto { Time 0 DistRad 5.5 }
+Wait 0.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+
+// leg Earth -> Moon arrive 58.1s dur 57.6s
+Select Earth
+Track
+Select Moon
+Goto { Time 58.62 AccelTime 1.0 DriftTime 52.62 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 10
+Untrack
+Select Moon
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 45.12
+// leg Moon -> Mars arrive 108.6s dur 50.5s
+Select Moon
+Track
+Select Mars
+Goto { Time 51.46 AccelTime 1.0 DriftTime 45.46 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select Mars
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 43.96
+// leg Mars -> Jupiter arrive 135.5s dur 26.9s
+Select Mars
+Track
+Select Jupiter
+Goto { Time 27.92 AccelTime 1.0 DriftTime 21.92 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select Jupiter
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 20.42

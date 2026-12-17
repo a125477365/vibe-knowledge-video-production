@@ -1,0 +1,46 @@
+// Jupiter four-beat validation v2 (2026-12-14)
+// Beat1 approach: labelled point grows. Beat2 decel + Orbit 2 laps.
+// Beat3 Track look-back receding. Beat4 turn to Saturn.
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Vectors
+Set LabelsSize 1.4
+Set MarkersSize 1.4
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Set ShowLabelsSuns true
+Set ShowOrbitsPlanets true
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Select Jupiter
+Goto { Time 0 DistRad 80 }
+Wait 1
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Select Jupiter
+Goto { Time 14 AccelTime 2 DriftTime 8 DecelTime 4 DistRad 6 Center true }
+Wait 13
+Orbit { AngularSpeed 45 FadeTime 2 Func "Cubic" }
+Wait 16
+StopOrbit { FadeTime 1.5 Func "Cubic" }
+Select Jupiter
+Track
+Select Saturn
+Goto { Time 20 AccelTime 3 DriftTime 15 DecelTime 2 DistRad 6 Center false }
+Wait 8
+Untrack
+Select Saturn
+Center { Time 2.5 }
+Wait 7

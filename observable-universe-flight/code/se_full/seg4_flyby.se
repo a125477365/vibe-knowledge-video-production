@@ -1,0 +1,176 @@
+Set QualityPreset 1
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+MoveMode 2
+Set HideCursor true
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Markers
+Hide Vectors
+Set OrbitTrailsLength 0
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Set ShowLabelsSuns true
+Set ShowLabelsNebulae true
+Set ShowLabelsGalaxies true
+Set ShowLabelsClusters true
+Set ShowLabelsStars true
+Select Jupiter
+Goto { Time 0 DistRad 6 }
+Wait 0.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Select Pluto
+Goto { Time 0 DistRad 6 }
+Wait 0.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Select "Milky Way Central Black Hole"
+Goto { Time 0 DistRad 6 }
+Wait 0.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+
+// leg Milky Way Central Black Hole -> LMC arrive 449.7s dur 20.8s
+Select "Milky Way Central Black Hole"
+Track
+Select LMC
+Goto { Time 21.8 AccelTime 1.0 DriftTime 15.80 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 8
+Untrack
+Select LMC
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 10.30
+// leg LMC -> SMC arrive 463.0s dur 13.2s
+Select LMC
+Track
+Select SMC
+Goto { Time 14.23 AccelTime 1.0 DriftTime 8.23 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select SMC
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 6.73
+// leg SMC -> M 31 arrive 486.4s dur 23.4s
+Select SMC
+Track
+Select "M 31"
+Goto { Time 24.44 AccelTime 1.0 DriftTime 18.44 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "M 31"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 16.94
+// leg M 31 -> M 33 arrive 505.6s dur 19.1s
+Select "M 31"
+Track
+Select "M 33"
+Goto { Time 20.15 AccelTime 1.0 DriftTime 14.15 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "M 33"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 12.65
+// leg M 33 -> M 31 arrive 526.7s dur 21.1s
+Select "M 33"
+Track
+Select "M 31"
+Goto { Time 22.13 AccelTime 1.0 DriftTime 16.13 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "M 31"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 14.63
+// leg M 31 -> M 87 arrive 546.3s dur 19.6s
+Select "M 31"
+Track
+Select "M 87"
+Goto { Time 20.63 AccelTime 1.0 DriftTime 14.63 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "M 87"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 13.13
+// leg M 87 -> Milky Way arrive 570.2s dur 23.9s
+Select "M 87"
+Track
+Select "Milky Way"
+Goto { Time 24.86 AccelTime 1.0 DriftTime 18.86 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "Milky Way"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 17.36
+// leg Milky Way -> Milky Way arrive 613.9s dur 43.7s
+Select "Milky Way"
+Track
+Select "Milky Way"
+Goto { Time 44.73 AccelTime 1.0 DriftTime 38.73 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "Milky Way"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 37.23

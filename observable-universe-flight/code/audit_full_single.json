@@ -1,0 +1,532 @@
+{
+ "measured_centres": {
+  "earth": {
+   "rel_sol_pc": [
+    -7.87555794336123e-07,
+    -3.4149131823090657e-07,
+    -4.766389424040056e-06
+   ],
+   "dist_sol_ly": 1.579598220970524e-05
+  },
+  "mars": {
+   "rel_sol_pc": [
+    -1.3825068794132932e-06,
+    -4.228627415428717e-07,
+    -7.800962556627452e-06
+   ],
+   "dist_sol_ly": 2.5876589050865588e-05
+  },
+  "jupiter": {
+   "rel_sol_pc": [
+    -1.3651842597974285e-05,
+    -5.31745167230236e-06,
+    -2.1926486167528852e-05
+   ],
+   "dist_sol_ly": 8.60100337871414e-05
+  },
+  "saturn": {
+   "rel_sol_pc": [
+    -1.4668610027409894e-05,
+    -4.154801390469855e-06,
+    -4.426059530832667e-05
+   ],
+   "dist_sol_ly": 0.00015268267318574848
+  },
+  "uranus": {
+   "rel_sol_pc": [
+    -7.432856798221508e-05,
+    -3.195034081092622e-05,
+    -4.261332423774078e-05
+   ],
+   "dist_sol_ly": 0.00029824063939822763
+  },
+  "neptune": {
+   "rel_sol_pc": [
+    -0.0001354772031518373,
+    -5.516323875972792e-05,
+    -1.1598640951934156e-05
+   ],
+   "dist_sol_ly": 0.0004785902700792479
+  },
+  "pluto": {
+   "rel_sol_pc": [
+    -7.219238744356626e-05,
+    1.5185188436261501e-05,
+    -0.0001251761903958165
+   ],
+   "dist_sol_ly": 0.00047389757795241486
+  },
+  "proxima": {
+   "rel_sol_pc": [
+    -0.3598456061065029,
+    -1.14610422707077,
+    -0.47016597417407385
+   ],
+   "dist_sol_ly": 4.207417023269849
+  },
+  "orion": {
+   "rel_sol_pc": [
+    394.42929756006544,
+    -36.941321578727674,
+    43.16231252365376
+   ],
+   "dist_sol_ly": 1299.7326218912856
+  },
+  "horsehead": {
+   "rel_sol_pc": [
+    391.49284754861384,
+    -16.807156756760865,
+    32.507604473002154
+   ],
+   "dist_sol_ly": 1282.445361485462
+  },
+  "lagoon": {
+   "rel_sol_pc": [
+    -1210.5092702718468,
+    -545.5472694556834,
+    24.002255580596263
+   ],
+   "dist_sol_ly": 4331.291151041518
+  },
+  "eagle": {
+   "rel_sol_pc": [
+    -1684.2116790807313,
+    -414.55801043484604,
+    138.4681334690749
+   ],
+   "dist_sol_ly": 5675.12167327699
+  },
+  "omega": {
+   "rel_sol_pc": [
+    -1323.9991176662263,
+    -3906.1287127143796,
+    -3328.540749801625
+   ],
+   "dist_sol_ly": 17286.28762112666
+  },
+  "galcenter": {
+   "rel_sol_pc": [
+    -7498.228515652437,
+    -4153.589355479245,
+    -471.199432409082
+   ],
+   "dist_sol_ly": 27999.677674707822
+  },
+  "milkyway": {
+   "rel_sol_pc": [
+    -7498.228027371186,
+    -4153.589355479245,
+    -471.20065311220696
+   ],
+   "dist_sol_ly": 27999.67650223838
+  },
+  "m31": {
+   "rel_sol_pc": [
+    108507.60156247257,
+    513671.8437499895,
+    575195.6249999639
+   ],
+   "dist_sol_ly": 2540007.9322345876
+  },
+  "lmc": {
+   "rel_sol_pc": [
+    17461.708984347566,
+    -46685.85156251049,
+    3538.477539026465
+   ],
+   "dist_sol_ly": 162980.33998906502
+  },
+  "smc": {
+   "rel_sol_pc": [
+    4486.082031222564,
+    -61495.17578126049,
+    18539.792968713966
+   ],
+   "dist_sol_ly": 209997.7410432817
+  }
+ },
+ "solar": [
+  {
+   "planet": "earth",
+   "dist_sol_AU": 0.999,
+   "design_err_km": 1679,
+   "flyby_radius_km": 29307,
+   "entry_illum_dot": 0.994,
+   "exit_sun_dot": 0.053,
+   "arc_deg": null
+  },
+  {
+   "planet": "mars",
+   "dist_sol_AU": 1.636,
+   "design_err_km": 25083,
+   "flyby_radius_km": 15594,
+   "entry_illum_dot": -0.005,
+   "exit_sun_dot": -0.539,
+   "arc_deg": null
+  },
+  {
+   "planet": "jupiter",
+   "dist_sol_AU": 5.439,
+   "design_err_km": 810788,
+   "flyby_radius_km": 321591,
+   "entry_illum_dot": 0.162,
+   "exit_sun_dot": -0.539,
+   "arc_deg": null
+  },
+  {
+   "planet": "saturn",
+   "dist_sol_AU": 9.656,
+   "design_err_km": 805470,
+   "flyby_radius_km": 267867,
+   "entry_illum_dot": 0.304,
+   "exit_sun_dot": -0.955,
+   "arc_deg": null
+  },
+  {
+   "planet": "uranus",
+   "dist_sol_AU": 18.861,
+   "design_err_km": 264586,
+   "flyby_radius_km": 116665,
+   "entry_illum_dot": -0.477,
+   "exit_sun_dot": -0.794,
+   "arc_deg": null
+  },
+  {
+   "planet": "neptune",
+   "dist_sol_AU": 30.267,
+   "design_err_km": 285788,
+   "flyby_radius_km": 113261,
+   "entry_illum_dot": 0.405,
+   "exit_sun_dot": -0.807,
+   "arc_deg": null
+  },
+  {
+   "planet": "pluto",
+   "dist_sol_AU": 29.97,
+   "design_err_km": 1074755,
+   "flyby_radius_km": 5465,
+   "entry_illum_dot": 0.481,
+   "exit_sun_dot": -0.26,
+   "arc_deg": null
+  }
+ ],
+ "galactic": [
+  {
+   "target": "proxima",
+   "dist_sol_ly": 4.2,
+   "leg_ly": 4.2,
+   "turn_deg": null,
+   "flyby_offset_km": 4291000.0,
+   "offset_frac_leg": 0.0
+  },
+  {
+   "target": "orion",
+   "dist_sol_ly": 1299.7,
+   "leg_ly": 1300.7,
+   "turn_deg": 103.7,
+   "flyby_offset_km": 204400000000000.0,
+   "offset_frac_leg": 0.01661
+  },
+  {
+   "target": "horsehead",
+   "dist_sol_ly": 1282.4,
+   "leg_ly": 74.9,
+   "turn_deg": 104.8,
+   "flyby_offset_km": 56700000000000.0,
+   "offset_frac_leg": 0.08
+  },
+  {
+   "target": "lagoon",
+   "dist_sol_ly": 4331.3,
+   "leg_ly": 5502.3,
+   "turn_deg": 98.7,
+   "flyby_offset_km": 936600000000000.0,
+   "offset_frac_leg": 0.01799
+  },
+  {
+   "target": "eagle",
+   "dist_sol_ly": 5675.1,
+   "leg_ly": 1645.9,
+   "turn_deg": 36.0,
+   "flyby_offset_km": 596000000000000.0,
+   "offset_frac_leg": 0.03828
+  },
+  {
+   "target": "omega",
+   "dist_sol_ly": 17286.3,
+   "leg_ly": 16091.4,
+   "turn_deg": 114.3,
+   "flyby_offset_km": 1465000000000000.0,
+   "offset_frac_leg": 0.00962
+  },
+  {
+   "target": "galcenter",
+   "dist_sol_ly": 27999.7,
+   "leg_ly": 22204.2,
+   "turn_deg": 109.6,
+   "flyby_offset_km": 851500000000000.0,
+   "offset_frac_leg": 0.00405
+  }
+ ],
+ "galaxies": {
+  "m31": {
+   "dist_from_mw_ly": 2553604,
+   "dist_from_sol_ly": 2540008
+  },
+  "lmc": {
+   "dist_from_mw_ly": 161376,
+   "dist_from_sol_ly": 162980
+  },
+  "smc": {
+   "dist_from_mw_ly": 200874,
+   "dist_from_sol_ly": 209998
+  }
+ },
+ "mw_centre_vs_galcenter_km": 40568560354,
+ "e_out_location_frame": [
+  -0.9185854888839284,
+  -0.18340792690687674,
+  0.35008889151127887
+ ],
+ "total_old_design_s": 977.8,
+ "phase_table": [
+  {
+   "t0": 0.0,
+   "T": 12.0,
+   "name": "earth_approach"
+  },
+  {
+   "t0": 12.0,
+   "T": 6.6,
+   "name": "earth_flyby"
+  },
+  {
+   "t0": 18.6,
+   "T": 34.0,
+   "name": "earth_cruise"
+  },
+  {
+   "t0": 52.6,
+   "T": 24.0,
+   "name": "mars_approach"
+  },
+  {
+   "t0": 76.6,
+   "T": 2.7,
+   "name": "mars_flyby"
+  },
+  {
+   "t0": 79.3,
+   "T": 34.0,
+   "name": "mars_cruise"
+  },
+  {
+   "t0": 113.3,
+   "T": 24.0,
+   "name": "jupiter_approach"
+  },
+  {
+   "t0": 137.3,
+   "T": 3.5,
+   "name": "jupiter_flyby"
+  },
+  {
+   "t0": 140.8,
+   "T": 34.0,
+   "name": "jupiter_cruise"
+  },
+  {
+   "t0": 174.8,
+   "T": 24.0,
+   "name": "saturn_approach"
+  },
+  {
+   "t0": 198.8,
+   "T": 7.5,
+   "name": "saturn_flyby"
+  },
+  {
+   "t0": 206.3,
+   "T": 34.0,
+   "name": "saturn_cruise"
+  },
+  {
+   "t0": 240.3,
+   "T": 24.0,
+   "name": "uranus_approach"
+  },
+  {
+   "t0": 264.3,
+   "T": 2.0,
+   "name": "uranus_flyby"
+  },
+  {
+   "t0": 266.3,
+   "T": 34.0,
+   "name": "uranus_cruise"
+  },
+  {
+   "t0": 300.3,
+   "T": 24.0,
+   "name": "neptune_approach"
+  },
+  {
+   "t0": 324.3,
+   "T": 12.2,
+   "name": "neptune_flyby"
+  },
+  {
+   "t0": 336.5,
+   "T": 34.0,
+   "name": "neptune_cruise"
+  },
+  {
+   "t0": 370.5,
+   "T": 24.0,
+   "name": "pluto_approach"
+  },
+  {
+   "t0": 394.5,
+   "T": 5.4,
+   "name": "pluto_flyby"
+  },
+  {
+   "t0": 399.9,
+   "T": 90.0,
+   "name": "solar_lookback"
+  },
+  {
+   "t0": 489.9,
+   "T": 14.0,
+   "name": "proxima_cruise"
+  },
+  {
+   "t0": 503.9,
+   "T": 18.0,
+   "name": "proxima_approach"
+  },
+  {
+   "t0": 521.9,
+   "T": 16.0,
+   "name": "proxima_flyby"
+  },
+  {
+   "t0": 537.9,
+   "T": 14.0,
+   "name": "orion_cruise"
+  },
+  {
+   "t0": 551.9,
+   "T": 16.7,
+   "name": "orion_approach"
+  },
+  {
+   "t0": 568.6,
+   "T": 16.0,
+   "name": "orion_flyby"
+  },
+  {
+   "t0": 584.6,
+   "T": 14.0,
+   "name": "horsehead_cruise"
+  },
+  {
+   "t0": 598.6,
+   "T": 5.4,
+   "name": "horsehead_approach"
+  },
+  {
+   "t0": 604.0,
+   "T": 20.0,
+   "name": "horsehead_flyby"
+  },
+  {
+   "t0": 624.0,
+   "T": 14.0,
+   "name": "lagoon_cruise"
+  },
+  {
+   "t0": 638.0,
+   "T": 8.3,
+   "name": "lagoon_approach"
+  },
+  {
+   "t0": 646.3,
+   "T": 16.0,
+   "name": "lagoon_flyby"
+  },
+  {
+   "t0": 662.3,
+   "T": 14.0,
+   "name": "eagle_cruise"
+  },
+  {
+   "t0": 676.3,
+   "T": 9.6,
+   "name": "eagle_approach"
+  },
+  {
+   "t0": 685.9,
+   "T": 16.0,
+   "name": "eagle_flyby"
+  },
+  {
+   "t0": 701.9,
+   "T": 14.0,
+   "name": "omega_cruise"
+  },
+  {
+   "t0": 715.9,
+   "T": 11.1,
+   "name": "omega_approach"
+  },
+  {
+   "t0": 727.0,
+   "T": 16.0,
+   "name": "omega_flyby"
+  },
+  {
+   "t0": 743.0,
+   "T": 14.0,
+   "name": "galcenter_cruise"
+  },
+  {
+   "t0": 757.0,
+   "T": 10.9,
+   "name": "galcenter_approach"
+  },
+  {
+   "t0": 767.8,
+   "T": 16.0,
+   "name": "galcenter_flyby"
+  },
+  {
+   "t0": 783.8,
+   "T": 55.0,
+   "name": "mw_recede"
+  },
+  {
+   "t0": 838.8,
+   "T": 139.0,
+   "name": "universe_recede"
+  }
+ ],
+ "spline": {
+  "body": "Sol",
+  "parent": "Milky Way",
+  "follow_quat": "identity",
+  "pos_unit": "pc rel Sol centre, location frame",
+  "knot_dt_s": 0.1,
+  "knots_full": 9779,
+  "max_pos_pc_universe_end": 39210000000.0,
+  "note": "pos written 17 significant digits; Catmull-Rom across 15 orders of magnitude needs a short far-scale probe before full record"
+ },
+ "risks": [
+  "galactic legs/turns from measured centres differ completely from fake design chain: route timing/speeds must be recomputed, turns 36-114deg at flybys",
+  "solar lookback aim to measured Proxima, not design P",
+  "universe end: old design 2.75R_obs flies out; user wants stop at boundary look back - redesign to ~1.0-1.2R_obs with early decel",
+  "labels/orbits cannot switch mid-spline: post overlays projected from same timeline",
+  "waypoint label text unreadable in probe: post overlay labels",
+  "flyby camera tracking up to ~21deg/s in EMJ probe; cruise turn limit 6deg/s"
+ ]
+}

@@ -1,0 +1,267 @@
+[
+ {
+  "key": "earth",
+  "T": 42.0,
+  "aim_rate_max": 9.96,
+  "aim_rate_p99": 9.96,
+  "v_min": 2735.0,
+  "v_max": 4141000.0,
+  "v_start": 2728.0,
+  "v_end": 1018000.0,
+  "cruise_m0_m1": [
+   0.001,
+   0.333
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 0.981,
+  "pos_jump_km": 0.0
+ },
+ {
+  "key": "mars",
+  "T": 57.0,
+  "aim_rate_max": 11.91,
+  "aim_rate_p99": 11.81,
+  "v_min": 1837.0,
+  "v_max": 37380000.0,
+  "v_start": 998600.0,
+  "v_end": 20980000.0,
+  "cruise_m0_m1": [
+   0.0,
+   0.716
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 0.981,
+  "pos_jump_km": 0.0
+ },
+ {
+  "key": "jupiter",
+  "T": 57.0,
+  "aim_rate_max": 11.91,
+  "aim_rate_p99": 11.81,
+  "v_min": 37880.0,
+  "v_max": 92740000.0,
+  "v_start": 20590000.0,
+  "v_end": 17490000.0,
+  "cruise_m0_m1": [
+   0.001,
+   0.259
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 0.981,
+  "pos_jump_km": 5.96e-08
+ },
+ {
+  "key": "saturn",
+  "T": 57.0,
+  "aim_rate_max": 11.91,
+  "aim_rate_p99": 11.81,
+  "v_min": 31550.0,
+  "v_max": 148700000.0,
+  "v_start": 17150000.0,
+  "v_end": 7633000.0,
+  "cruise_m0_m1": [
+   0.0,
+   0.072
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 0.979,
+  "pos_jump_km": 0.0
+ },
+ {
+  "key": "uranus",
+  "T": 57.0,
+  "aim_rate_max": 13.41,
+  "aim_rate_p99": 13.22,
+  "v_min": 13740.0,
+  "v_max": 214100000.0,
+  "v_start": 7471000.0,
+  "v_end": 7421000.0,
+  "cruise_m0_m1": [
+   0.0,
+   0.049
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 0.977,
+  "pos_jump_km": 8.941e-08
+ },
+ {
+  "key": "neptune",
+  "T": 57.0,
+  "aim_rate_max": 11.91,
+  "aim_rate_p99": 11.81,
+  "v_min": 13340.0,
+  "v_max": 470900000.0,
+  "v_start": 7253000.0,
+  "v_end": 429800.0,
+  "cruise_m0_m1": [
+   0.0,
+   0.001
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 0.814,
+  "pos_jump_km": 2.384e-07
+ },
+ {
+  "key": "pluto",
+  "T": 57.0,
+  "aim_rate_max": 11.91,
+  "aim_rate_p99": 11.81,
+  "v_min": 643.7,
+  "v_max": 165300000.0,
+  "v_start": 349900.0,
+  "v_end": 166100000.0,
+  "cruise_m0_m1": [
+   0.0,
+   2.142
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 1.003,
+  "pos_jump_km": 0.0
+ },
+ {
+  "key": "solar_lookback",
+  "T": 45,
+  "aim_rate_max": 0.0,
+  "aim_rate_p99": 0.0,
+  "v_min": 170400000.0,
+  "v_max": 3220000000000.0,
+  "v_start": 166600000.0,
+  "v_end": 3327000000000.0,
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 0.981
+ },
+ {
+  "key": "proxima",
+  "T": 40,
+  "aim_rate_max": 9.47,
+  "aim_rate_p99": 9.47,
+  "v_min": 706000.0,
+  "v_max": 2773000000000.0,
+  "v_start": 3265000000000.0,
+  "v_end": 3187000.0,
+  "cruise_m0_m1": [
+   0.796,
+   0.417
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 17640.537
+ },
+ {
+  "key": "orion",
+  "T": 40,
+  "aim_rate_max": 10.09,
+  "aim_rate_p99": 10.09,
+  "v_min": 3381000000000.0,
+  "v_max": 1014000000000000.0,
+  "v_start": 56220000000.0,
+  "v_end": 210800000000000.0,
+  "cruise_m0_m1": [
+   0.0,
+   1.993
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 1.011
+ },
+ {
+  "key": "horsehead",
+  "T": 40,
+  "aim_rate_max": 9.61,
+  "aim_rate_p99": 9.61,
+  "v_min": 1246000000000.0,
+  "v_max": 199900000000000.0,
+  "v_start": 213100000000000.0,
+  "v_end": 61480000000000.0,
+  "cruise_m0_m1": [
+   11.111,
+   7.068
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 1.011
+ },
+ {
+  "key": "lagoon",
+  "T": 40,
+  "aim_rate_max": 10.07,
+  "aim_rate_p99": 10.07,
+  "v_min": 15170000000000.0,
+  "v_max": 2417000000000000.0,
+  "v_start": 62160000000000.0,
+  "v_end": 966100000000000.0,
+  "cruise_m0_m1": [
+   0.023,
+   2.716
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 1.01
+ },
+ {
+  "key": "eagle",
+  "T": 40,
+  "aim_rate_max": 10.08,
+  "aim_rate_p99": 10.08,
+  "v_min": 136200000000000.0,
+  "v_max": 1811000000000000.0,
+  "v_start": 976000000000000.0,
+  "v_end": 614800000000000.0,
+  "cruise_m0_m1": [
+   0.289,
+   2.214
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 1.012
+ },
+ {
+  "key": "omega",
+  "T": 40,
+  "aim_rate_max": 10.09,
+  "aim_rate_p99": 10.09,
+  "v_min": 334700000000000.0,
+  "v_max": 6331000000000000.0,
+  "v_start": 622200000000000.0,
+  "v_end": 1511000000000000.0,
+  "cruise_m0_m1": [
+   0.057,
+   2.053
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 1.012
+ },
+ {
+  "key": "galcenter",
+  "T": 40,
+  "aim_rate_max": 10.1,
+  "aim_rate_p99": 10.1,
+  "v_min": 194600000000000.0,
+  "v_max": 7691000000000000.0,
+  "v_start": 1528000000000000.0,
+  "v_end": 878300000000000.0,
+  "cruise_m0_m1": [
+   0.101,
+   1.65
+  ],
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 1.013
+ },
+ {
+  "key": "mw_recede",
+  "T": 70,
+  "aim_rate_max": 2.0,
+  "aim_rate_p99": 2.0,
+  "v_min": 898300000000000.0,
+  "v_max": 2.128e+17,
+  "v_start": 889300000000000.0,
+  "v_end": 1.099e+17,
+  "aim_jump_next_deg": 0.0,
+  "speed_ratio_next": 1.002
+ },
+ {
+  "key": "universe_recede",
+  "T": 110,
+  "aim_rate_max": 14.12,
+  "aim_rate_p99": 14.12,
+  "v_min": 1.11e+17,
+  "v_max": 1.575e+22,
+  "v_start": 1.101e+17,
+  "v_end": 5.361e+21
+ }
+]

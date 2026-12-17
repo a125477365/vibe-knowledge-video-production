@@ -1,0 +1,36 @@
+// Jupiter flyby diagnostic v2b: Goto early-retarget structure from the
+// verified test2.se (no Unselect during Goto - that cancels the flight),
+// retarget at T-1s so Jupiter reaches near DistRad 6 (~43% screen height).
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Markers
+Hide Vectors
+Set OrbitTrailsLength 0
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Select Jupiter
+Goto { Time 0 DistRad 30 }
+Wait 1
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Select Jupiter
+Goto { Time 30 AccelTime 2 DriftTime 27 DecelTime 1 DistRad 6 Center true }
+Wait 29
+Select Saturn
+Goto { Time 30 AccelTime 1 DriftTime 28 DecelTime 1 DistRad 6 Center true }
+Wait 20

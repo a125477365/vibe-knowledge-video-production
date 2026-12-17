@@ -1,0 +1,80 @@
+Set QualityPreset 1
+StartTime
+TimeScale 1
+PauseMusic
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Markers
+Hide Vectors
+Set OrbitTrailsLength 0
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Select Jupiter
+Track
+Select Saturn
+Goto { Time 36 AccelTime 2 DecelTime 0 DriftTime 34 DistRad 7 Center false }
+Wait 6
+Untrack
+Select Saturn
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 20
+Select Saturn
+Track
+Select Uranus
+Goto { Time 32 AccelTime 2 DecelTime 0 DriftTime 30 DistRad 6 Center false }
+Wait 6
+Untrack
+Select Uranus
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 16
+Select Uranus
+Track
+Select Neptune
+Goto { Time 30 AccelTime 2 DecelTime 0 DriftTime 28 DistRad 6 Center false }
+Wait 6
+Untrack
+Select Neptune
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 14
+Select Neptune
+Track
+Select Pluto
+Goto { Time 30 AccelTime 2 DecelTime 0 DriftTime 28 DistRad 5 Center false }
+Wait 6
+Untrack
+Select Pluto
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 14
+Select Pluto
+Track
+Select Sun
+Goto { Time 27 AccelTime 2 DecelTime 0 DriftTime 25 DistRad 80 Center false }
+Wait 6
+Untrack
+Select Sun
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 11

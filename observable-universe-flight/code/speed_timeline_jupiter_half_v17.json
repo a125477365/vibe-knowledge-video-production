@@ -1,0 +1,200 @@
+[
+ {
+  "t": 0,
+  "speed_km_s": 244695.4,
+  "speed_km_h": 880903458,
+  "c_multiple": 0.816,
+  "dist_jupiter_km": 1258398,
+  "dist_Rj": 18.0,
+  "phase_deg": 45.0,
+  "bright_pct": 85.4,
+  "sun_off_view_deg": 135.0
+ },
+ {
+  "t": 1,
+  "speed_km_s": 360240.0,
+  "speed_km_h": 1296864099,
+  "c_multiple": 1.202,
+  "dist_jupiter_km": 972215,
+  "dist_Rj": 13.91,
+  "phase_deg": 47.1,
+  "bright_pct": 84.0,
+  "sun_off_view_deg": 132.9
+ },
+ {
+  "t": 2,
+  "speed_km_s": 397303.0,
+  "speed_km_h": 1430290790,
+  "c_multiple": 1.325,
+  "dist_jupiter_km": 621115,
+  "dist_Rj": 8.88,
+  "phase_deg": 61.0,
+  "bright_pct": 74.2,
+  "sun_off_view_deg": 119.0
+ },
+ {
+  "t": 3,
+  "speed_km_s": 169947.8,
+  "speed_km_h": 611811987,
+  "c_multiple": 0.567,
+  "dist_jupiter_km": 431445,
+  "dist_Rj": 6.17,
+  "phase_deg": 86.8,
+  "bright_pct": 52.8,
+  "sun_off_view_deg": 93.2
+ },
+ {
+  "t": 4,
+  "speed_km_s": 92061.8,
+  "speed_km_h": 331422602,
+  "c_multiple": 0.307,
+  "dist_jupiter_km": 387635,
+  "dist_Rj": 5.54,
+  "phase_deg": 90.0,
+  "bright_pct": 50.0,
+  "sun_off_view_deg": 90.0
+ },
+ {
+  "t": 5,
+  "speed_km_s": 97822.9,
+  "speed_km_h": 352162400,
+  "c_multiple": 0.326,
+  "dist_jupiter_km": 362319,
+  "dist_Rj": 5.18,
+  "phase_deg": 81.1,
+  "bright_pct": 57.8,
+  "sun_off_view_deg": 98.9
+ },
+ {
+  "t": 6,
+  "speed_km_s": 103625.8,
+  "speed_km_h": 373052702,
+  "c_multiple": 0.346,
+  "dist_jupiter_km": 338668,
+  "dist_Rj": 4.84,
+  "phase_deg": 71.2,
+  "bright_pct": 66.1,
+  "sun_off_view_deg": 108.8
+ },
+ {
+  "t": 7,
+  "speed_km_s": 108857.1,
+  "speed_km_h": 391885440,
+  "c_multiple": 0.363,
+  "dist_jupiter_km": 318874,
+  "dist_Rj": 4.56,
+  "phase_deg": 61.3,
+  "bright_pct": 74.0,
+  "sun_off_view_deg": 118.7
+ },
+ {
+  "t": 8,
+  "speed_km_s": 112619.8,
+  "speed_km_h": 405431271,
+  "c_multiple": 0.376,
+  "dist_jupiter_km": 305489,
+  "dist_Rj": 4.37,
+  "phase_deg": 53.3,
+  "bright_pct": 79.9,
+  "sun_off_view_deg": 126.7
+ },
+ {
+  "t": 9,
+  "speed_km_s": 114007.2,
+  "speed_km_h": 410426067,
+  "c_multiple": 0.38,
+  "dist_jupiter_km": 300726,
+  "dist_Rj": 4.3,
+  "phase_deg": 50.0,
+  "bright_pct": 82.1,
+  "sun_off_view_deg": 130.0
+ },
+ {
+  "t": 10,
+  "speed_km_s": 112619.8,
+  "speed_km_h": 405431271,
+  "c_multiple": 0.376,
+  "dist_jupiter_km": 305489,
+  "dist_Rj": 4.37,
+  "phase_deg": 53.3,
+  "bright_pct": 79.9,
+  "sun_off_view_deg": 126.7
+ },
+ {
+  "t": 11,
+  "speed_km_s": 108857.1,
+  "speed_km_h": 391885440,
+  "c_multiple": 0.363,
+  "dist_jupiter_km": 318874,
+  "dist_Rj": 4.56,
+  "phase_deg": 61.3,
+  "bright_pct": 74.0,
+  "sun_off_view_deg": 118.7
+ },
+ {
+  "t": 12,
+  "speed_km_s": 103625.8,
+  "speed_km_h": 373052702,
+  "c_multiple": 0.346,
+  "dist_jupiter_km": 338668,
+  "dist_Rj": 4.84,
+  "phase_deg": 71.2,
+  "bright_pct": 66.1,
+  "sun_off_view_deg": 108.8
+ },
+ {
+  "t": 13,
+  "speed_km_s": 97822.9,
+  "speed_km_h": 352162400,
+  "c_multiple": 0.326,
+  "dist_jupiter_km": 362319,
+  "dist_Rj": 5.18,
+  "phase_deg": 81.1,
+  "bright_pct": 57.8,
+  "sun_off_view_deg": 98.9
+ },
+ {
+  "t": 14,
+  "speed_km_s": 88937.0,
+  "speed_km_h": 320173026,
+  "c_multiple": 0.297,
+  "dist_jupiter_km": 387635,
+  "dist_Rj": 5.54,
+  "phase_deg": 90.0,
+  "bright_pct": 50.0,
+  "sun_off_view_deg": 90.0
+ },
+ {
+  "t": 15,
+  "speed_km_s": 608653.3,
+  "speed_km_h": 2191151980,
+  "c_multiple": 2.03,
+  "dist_jupiter_km": 568345,
+  "dist_Rj": 8.13,
+  "phase_deg": 112.2,
+  "bright_pct": 31.1,
+  "sun_off_view_deg": 67.8
+ },
+ {
+  "t": 16,
+  "speed_km_s": 1579763.1,
+  "speed_km_h": 5687147319,
+  "c_multiple": 5.27,
+  "dist_jupiter_km": 1408379,
+  "dist_Rj": 20.15,
+  "phase_deg": 158.9,
+  "bright_pct": 3.4,
+  "sun_off_view_deg": 21.1
+ },
+ {
+  "t": 17,
+  "speed_km_s": 1673693.0,
+  "speed_km_h": 6025294688,
+  "c_multiple": 5.583,
+  "dist_jupiter_km": 2910238,
+  "dist_Rj": 41.63,
+  "phase_deg": 178.0,
+  "bright_pct": 0.0,
+  "sun_off_view_deg": 2.0
+ }
+]

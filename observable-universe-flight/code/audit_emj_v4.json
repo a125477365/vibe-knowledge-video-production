@@ -1,0 +1,122 @@
+{
+ "duration_s": 128.2,
+ "knots": 1283,
+ "min_adjacent_quat_dot": 0.999399,
+ "max_quat_rate_deg_s": 39.73,
+ "max_turn_rate_deg_s": 17.54,
+ "peak_speed_km_s": 70482583,
+ "peak_speed_c": 235.1,
+ "earth_lookback_end_s": 32.5,
+ "mars_lookback_end_s": 80.1,
+ "samples": {
+  "0": {
+   "target": "earthmoon",
+   "offset_deg": 11.66,
+   "ang_earth": 11.66,
+   "ang_moon": 11.66,
+   "ang_sun": 123.16,
+   "dist_earth_km": 452244.40295043844
+  },
+  "7": {
+   "target": "earthmoon",
+   "offset_deg": 29.44,
+   "ang_earth": 29.44,
+   "ang_moon": 29.44,
+   "ang_sun": 144.1,
+   "dist_earth_km": 399714.93826348777
+  },
+  "14": {
+   "target": "earth",
+   "offset_deg": 0.0,
+   "ang_earth": 0.0,
+   "ang_moon": 126.78,
+   "ang_sun": 136.99,
+   "dist_earth_km": 128872.4962883174
+  },
+  "21": {
+   "target": "earth",
+   "offset_deg": 0.0,
+   "ang_earth": 0.0,
+   "ang_moon": 95.83,
+   "ang_sun": 160.14,
+   "dist_earth_km": 29306.599999996335
+  },
+  "28": {
+   "target": "earth",
+   "offset_deg": 0.0,
+   "ang_earth": 0.0,
+   "ang_moon": 66.67,
+   "ang_sun": 66.4,
+   "dist_earth_km": 32783.91650891913
+  },
+  "35": {
+   "target": "mars",
+   "offset_deg": 173.6,
+   "ang_earth": 6.21,
+   "ang_moon": 6.17,
+   "ang_sun": 9.26,
+   "dist_earth_km": 8784140.353413185
+  },
+  "50": {
+   "target": "mars",
+   "offset_deg": 0.0,
+   "ang_earth": 179.57,
+   "ang_moon": 179.79,
+   "ang_sun": 178.03,
+   "dist_earth_km": 93368142.0255343
+  },
+  "65": {
+   "target": "mars",
+   "offset_deg": 0.0,
+   "ang_earth": 159.54,
+   "ang_moon": 159.75,
+   "ang_sun": 159.2,
+   "dist_earth_km": 95411046.43880424
+  },
+  "80": {
+   "target": "mars",
+   "offset_deg": 0.0,
+   "ang_earth": 30.72,
+   "ang_moon": 30.51,
+   "ang_sun": 31.16,
+   "dist_earth_km": 95990125.35211818
+  },
+  "95": {
+   "target": "jupiter",
+   "offset_deg": 0.27,
+   "ang_earth": 175.3,
+   "ang_moon": 175.32,
+   "ang_sun": 169.94,
+   "dist_earth_km": 618433639.830246
+  },
+  "110": {
+   "target": "jupiter",
+   "offset_deg": 0.0,
+   "ang_earth": 170.98,
+   "ang_moon": 170.96,
+   "ang_sun": 175.95,
+   "dist_earth_km": 677976412.6034085
+  },
+  "125": {
+   "target": "jupiter",
+   "offset_deg": 0.0,
+   "ang_earth": 19.49,
+   "ang_moon": 19.51,
+   "ang_sun": 14.5,
+   "dist_earth_km": 680330438.0458174
+  }
+ },
+ "frame": "measured centres incl Moon rel Sol; FollowQuat identity; LabelsSize 1.6",
+ "opening_dist_earth_km": 452244,
+ "opening_dist_moon_km": 92703,
+ "opening_ang_earth_deg": 11.66,
+ "opening_ang_moon_deg": 11.66,
+ "opening_earth_px720": 26,
+ "opening_moon_px720": 34,
+ "jupiter_max_offset_deg": 0.0,
+ "earth_lookback_max_ang_deg": {
+  "earth": 17.1,
+  "moon": 66.3,
+  "sun": 64.4
+ }
+}

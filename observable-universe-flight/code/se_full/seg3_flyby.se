@@ -1,0 +1,154 @@
+Set QualityPreset 1
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+MoveMode 2
+Set HideCursor true
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Markers
+Hide Vectors
+Set OrbitTrailsLength 0
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Set ShowLabelsSuns true
+Set ShowLabelsNebulae true
+Set ShowLabelsGalaxies true
+Set ShowLabelsClusters true
+Set ShowLabelsStars true
+Select Jupiter
+Goto { Time 0 DistRad 6 }
+Wait 0.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Select Pluto
+Goto { Time 0 DistRad 6 }
+Wait 0.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+
+// leg Pluto -> Proxima arrive 263.0s dur 38.7s
+Select Sun
+Track
+Select Proxima
+Goto { Time 39.7 AccelTime 1.0 DriftTime 33.70 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 14
+Untrack
+Select Proxima
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 22.20
+// leg Proxima -> M 42 arrive 294.2s dur 31.2s
+Select Proxima
+Track
+Select "M 42"
+Goto { Time 32.17 AccelTime 1.0 DriftTime 26.17 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "M 42"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 24.67
+// leg M 42 -> Horsehead Nebula arrive 318.6s dur 24.4s
+Select "M 42"
+Track
+Select "Horsehead Nebula"
+Goto { Time 25.41 AccelTime 1.0 DriftTime 19.41 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "Horsehead Nebula"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 17.91
+// leg Horsehead Nebula -> M 8 arrive 345.5s dur 27.0s
+Select "Horsehead Nebula"
+Track
+Select "M 8"
+Goto { Time 27.96 AccelTime 1.0 DriftTime 21.96 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "M 8"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 20.46
+// leg M 8 -> M 16 arrive 374.6s dur 29.0s
+Select "M 8"
+Track
+Select "M 16"
+Goto { Time 30.02 AccelTime 1.0 DriftTime 24.02 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "M 16"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 22.52
+// leg M 16 -> NGC 5139 arrive 396.1s dur 21.5s
+Select "M 16"
+Track
+Select "NGC 5139"
+Goto { Time 22.55 AccelTime 1.0 DriftTime 16.55 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "NGC 5139"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 15.05
+// leg NGC 5139 -> Milky Way Central Black Hole arrive 428.4s dur 32.3s
+Select "NGC 5139"
+Track
+Select "Milky Way Central Black Hole"
+Goto { Time 33.33 AccelTime 1.0 DriftTime 27.33 DecelTime 5 DistRad 5 Center false }
+Unselect
+Wait 4
+Untrack
+Select "Milky Way Central Black Hole"
+Center { Time 2.5 }
+Wait 2.5
+Unselect
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 25.83

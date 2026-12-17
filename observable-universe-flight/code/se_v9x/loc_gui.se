@@ -1,0 +1,3 @@
+Set GUIScaleDPI false
+Set GUIScale 150
+ShowDialog "Locations" { Tab "user" }

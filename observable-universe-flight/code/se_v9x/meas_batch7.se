@@ -1,0 +1,65 @@
+Date "1982.03.31 00:00:00"
+StartTime
+TimeScale 0
+PauseMusic
+FOV 45
+Hide SelPointer
+Hide Vectors
+Show Markers
+Show Labels
+Set LabelsSize 1.2
+Set ShowLabelsPlanets false
+Set ShowLabelsMoons false
+Set ShowLabelsSuns false
+Set ShowLabelsStars false
+Set ShowLabelsNebulae false
+Set ShowLabelsGalaxies false
+Set ShowLabelsClusters false
+Set ShowLabelsDwarfPlanets false
+Set ShowLabelsAsteroids false
+Set ShowLabelsComets false
+Set ShowLabelsBarycenters false
+Set ShowLabelsDwarfMoons false
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsShips false
+Set ExposureComp 0
+Set DSOBrightness 1
+Hide Orbits
+Set ShowLabelsWaypoints true
+ClearWaypoints
+Waypoint "太阳" { Parent "Sol" Pos (0, 0, 0) Label true Visible true LabelColor (1.0, 0.9, 0.4, 1.0) }
+Waypoint "地球" { Parent "Earth" Pos (0, 0, 0) Label true Visible true LabelColor (0.6, 1.0, 0.6, 1.0) }
+Waypoint "火星" { Parent "Mars" Pos (0, 0, 0) Label true Visible true LabelColor (0.6, 1.0, 0.6, 1.0) }
+Waypoint "木星" { Parent "Jupiter" Pos (0, 0, 0) Label true Visible true LabelColor (0.6, 1.0, 0.6, 1.0) }
+Wait 4
+ClearSplinePaths
+SplinePath "b7_earth_marsdes" {
+Body "Earth"
+Parent "Sol"
+SyncRot false
+Duration 12.0000
+PosSpline "Catmull-Rom"
+RotSpline "Slerp"
+StereoSpline "Catmull-Rom"
+FollowQuat (0.70710678, 0.00000000, 0.70710678, 0.00000000)
+SplineData {
+(0.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(3.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(6.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(9.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(12.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+}
+}
+Select "b7_earth_marsdes"
+Goto { Time 0 }
+PlaySplinePath "b7_earth_marsdes"
+Wait 12
+Select "Mars"
+Wait 180

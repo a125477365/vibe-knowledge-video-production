@@ -1,0 +1,2 @@
+ShowDialog "Locations" { Tab "user" }
+Wait 120

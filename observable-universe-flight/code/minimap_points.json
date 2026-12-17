@@ -1,0 +1,470 @@
+{
+ "note": "红点按段 start/duration 在 from→to 间插值；坐标为面板内分数(0-1)及面板像素；位置为示意非严格比例；map=null 段无小地图（银河系内段起常驻，宇宙网段淡出，视界段无）",
+ "sun_on_milkyway_panel": {
+  "x": 0.6176,
+  "y": 0.6496,
+  "px": 518.8,
+  "py": 623.6
+ },
+ "segments": [
+  {
+   "segment": "earth_depart",
+   "name": "地球起飞",
+   "start": 0.5,
+   "duration": 23.595,
+   "map": null
+  },
+  {
+   "segment": "earth_moon",
+   "name": "地球到月球",
+   "start": 24.995,
+   "duration": 20.227,
+   "map": null
+  },
+  {
+   "segment": "moon_flyby",
+   "name": "掠过月球",
+   "start": 46.122,
+   "duration": 11.992,
+   "map": null
+  },
+  {
+   "segment": "moon_mars",
+   "name": "月球到火星",
+   "start": 59.015,
+   "duration": 26.29,
+   "map": null
+  },
+  {
+   "segment": "mars_belt",
+   "name": "掠过火星到小行星带",
+   "start": 86.205,
+   "duration": 22.374,
+   "map": null
+  },
+  {
+   "segment": "jupiter",
+   "name": "木星",
+   "start": 109.479,
+   "duration": 26.019,
+   "map": null
+  },
+  {
+   "segment": "saturn",
+   "name": "土星",
+   "start": 136.398,
+   "duration": 21.953,
+   "map": null
+  },
+  {
+   "segment": "uranus",
+   "name": "天王星",
+   "start": 159.252,
+   "duration": 22.44,
+   "map": null
+  },
+  {
+   "segment": "neptune",
+   "name": "海王星",
+   "start": 182.592,
+   "duration": 20.209,
+   "map": null
+  },
+  {
+   "segment": "kuiper_heliopause",
+   "name": "柯伊伯带到日球层顶",
+   "start": 203.701,
+   "duration": 20.101,
+   "map": null
+  },
+  {
+   "segment": "oort_lookback",
+   "name": "奥尔特云回眸太阳系",
+   "start": 224.701,
+   "duration": 14.477,
+   "map": null
+  },
+  {
+   "segment": "proxima",
+   "name": "比邻星",
+   "start": 240.078,
+   "duration": 22.922,
+   "map": "milkyway",
+   "panel_file": "assets/minimap_milkyway_panel.png",
+   "panel_size": [
+    840,
+    960
+   ],
+   "region": "太阳附近",
+   "from": {
+    "x": 0.6176,
+    "y": 0.6496,
+    "px": 518.8,
+    "py": 623.6
+   },
+   "to": {
+    "x": 0.6249,
+    "y": 0.6559,
+    "px": 524.9,
+    "py": 629.7
+   }
+  },
+  {
+   "segment": "orion_nebula",
+   "name": "猎户座大星云",
+   "start": 263.9,
+   "duration": 30.272,
+   "map": "milkyway",
+   "panel_file": "assets/minimap_milkyway_panel.png",
+   "panel_size": [
+    840,
+    960
+   ],
+   "region": "猎户旋臂",
+   "from": {
+    "x": 0.6249,
+    "y": 0.6559,
+    "px": 524.9,
+    "py": 629.7
+   },
+   "to": {
+    "x": 0.6448,
+    "y": 0.6797,
+    "px": 541.6,
+    "py": 652.5
+   }
+  },
+  {
+   "segment": "horsehead",
+   "name": "马头星云",
+   "start": 295.071,
+   "duration": 23.511,
+   "map": "milkyway",
+   "panel_file": "assets/minimap_milkyway_panel.png",
+   "panel_size": [
+    840,
+    960
+   ],
+   "region": "猎户座恒星诞生区",
+   "from": {
+    "x": 0.6448,
+    "y": 0.6797,
+    "px": 541.6,
+    "py": 652.5
+   },
+   "to": {
+    "x": 0.6556,
+    "y": 0.6907,
+    "px": 550.7,
+    "py": 663.1
+   }
+  },
+  {
+   "segment": "lagoon",
+   "name": "礁湖星云",
+   "start": 319.483,
+   "duration": 26.061,
+   "map": "milkyway",
+   "panel_file": "assets/minimap_milkyway_panel.png",
+   "panel_size": [
+    840,
+    960
+   ],
+   "region": "人马座方向 向银心",
+   "from": {
+    "x": 0.6556,
+    "y": 0.6907,
+    "px": 550.7,
+    "py": 663.1
+   },
+   "to": {
+    "x": 0.586,
+    "y": 0.614,
+    "px": 492.2,
+    "py": 589.4
+   }
+  },
+  {
+   "segment": "eagle_pillars",
+   "name": "鹰状星云创生之柱",
+   "start": 346.444,
+   "duration": 28.124,
+   "map": "milkyway",
+   "panel_file": "assets/minimap_milkyway_panel.png",
+   "panel_size": [
+    840,
+    960
+   ],
+   "region": "向银心深入",
+   "from": {
+    "x": 0.586,
+    "y": 0.614,
+    "px": 492.2,
+    "py": 589.4
+   },
+   "to": {
+    "x": 0.5706,
+    "y": 0.5958,
+    "px": 479.3,
+    "py": 571.9
+   }
+  },
+  {
+   "segment": "omega_centauri",
+   "name": "半人马座欧米伽星团",
+   "start": 375.468,
+   "duration": 20.648,
+   "map": "milkyway",
+   "panel_file": "assets/minimap_milkyway_panel.png",
+   "panel_size": [
+    840,
+    960
+   ],
+   "region": "银晕",
+   "from": {
+    "x": 0.5706,
+    "y": 0.5958,
+    "px": 479.3,
+    "py": 571.9
+   },
+   "to": {
+    "x": 0.5561,
+    "y": 0.5609,
+    "px": 467.1,
+    "py": 538.5
+   }
+  },
+  {
+   "segment": "galactic_center",
+   "name": "银心回眸银河系",
+   "start": 397.016,
+   "duration": 31.427,
+   "map": "milkyway",
+   "panel_file": "assets/minimap_milkyway_panel.png",
+   "panel_size": [
+    840,
+    960
+   ],
+   "region": "银心 冲出盘面回眸",
+   "from": {
+    "x": 0.5561,
+    "y": 0.5609,
+    "px": 467.1,
+    "py": 538.5
+   },
+   "to": {
+    "x": 0.5,
+    "y": 0.4833,
+    "px": 420.0,
+    "py": 464.0
+   }
+  },
+  {
+   "segment": "lmc",
+   "name": "大麦哲伦星系",
+   "start": 429.343,
+   "duration": 20.395,
+   "map": "localgroup",
+   "panel_file": "assets/minimap_localgroup_panel.png",
+   "panel_size": [
+    840,
+    700
+   ],
+   "region": "大麦哲伦星系",
+   "from": {
+    "x": 0.319,
+    "y": 0.5443,
+    "px": 268.0,
+    "py": 381.0
+   },
+   "to": {
+    "x": 0.3824,
+    "y": 0.66,
+    "px": 321.2,
+    "py": 462.0
+   }
+  },
+  {
+   "segment": "smc",
+   "name": "小麦哲伦星系",
+   "start": 450.639,
+   "duration": 12.329,
+   "map": "localgroup",
+   "panel_file": "assets/minimap_localgroup_panel.png",
+   "panel_size": [
+    840,
+    700
+   ],
+   "region": "小麦哲伦星系",
+   "from": {
+    "x": 0.3824,
+    "y": 0.66,
+    "px": 321.2,
+    "py": 462.0
+   },
+   "to": {
+    "x": 0.4276,
+    "y": 0.7217,
+    "px": 359.2,
+    "py": 505.2
+   }
+  },
+  {
+   "segment": "andromeda",
+   "name": "仙女座星系",
+   "start": 463.868,
+   "duration": 22.543,
+   "map": "localgroup",
+   "panel_file": "assets/minimap_localgroup_panel.png",
+   "panel_size": [
+    840,
+    700
+   ],
+   "region": "仙女座星系",
+   "from": {
+    "x": 0.4276,
+    "y": 0.7217,
+    "px": 359.2,
+    "py": 505.2
+   },
+   "to": {
+    "x": 0.699,
+    "y": 0.3746,
+    "px": 587.2,
+    "py": 262.2
+   }
+  },
+  {
+   "segment": "triangulum",
+   "name": "三角座星系",
+   "start": 487.311,
+   "duration": 18.248,
+   "map": "localgroup",
+   "panel_file": "assets/minimap_localgroup_panel.png",
+   "panel_size": [
+    840,
+    700
+   ],
+   "region": "三角座星系",
+   "from": {
+    "x": 0.699,
+    "y": 0.3746,
+    "px": 587.2,
+    "py": 262.2
+   },
+   "to": {
+    "x": 0.7895,
+    "y": 0.5057,
+    "px": 663.2,
+    "py": 354.0
+   }
+  },
+  {
+   "segment": "local_group",
+   "name": "本星系群全貌",
+   "start": 506.459,
+   "duration": 20.227,
+   "map": "localgroup",
+   "panel_file": "assets/minimap_localgroup_panel.png",
+   "panel_size": [
+    840,
+    700
+   ],
+   "region": "本星系群全貌",
+   "from": {
+    "x": 0.7895,
+    "y": 0.5057,
+    "px": 663.2,
+    "py": 354.0
+   },
+   "to": {
+    "x": 0.5543,
+    "y": 0.5057,
+    "px": 465.6,
+    "py": 354.0
+   }
+  },
+  {
+   "segment": "virgo_m87",
+   "name": "室女座星系团",
+   "start": 527.586,
+   "duration": 18.729,
+   "map": "laniakea",
+   "panel_file": "assets/minimap_laniakea_panel.png",
+   "panel_size": [
+    960,
+    800
+   ],
+   "region": "室女座星系团",
+   "from": {
+    "x": 0.4297,
+    "y": 0.4139,
+    "px": 412.5,
+    "py": 331.1
+   },
+   "to": {
+    "x": 0.7109,
+    "y": 0.4057,
+    "px": 682.5,
+    "py": 324.5
+   }
+  },
+  {
+   "segment": "laniakea",
+   "name": "拉尼亚凯亚",
+   "start": 547.215,
+   "duration": 22.964,
+   "map": "laniakea",
+   "panel_file": "assets/minimap_laniakea_panel.png",
+   "panel_size": [
+    960,
+    800
+   ],
+   "region": "拉尼亚凯亚",
+   "from": {
+    "x": 0.7109,
+    "y": 0.4057,
+    "px": 682.5,
+    "py": 324.5
+   },
+   "to": {
+    "x": 0.5938,
+    "y": 0.451,
+    "px": 570.0,
+    "py": 360.8
+   }
+  },
+  {
+   "segment": "cosmic_web",
+   "name": "宇宙网",
+   "start": 571.079,
+   "duration": 15.571,
+   "map": "laniakea",
+   "panel_file": "assets/minimap_laniakea_panel.png",
+   "panel_size": [
+    960,
+    800
+   ],
+   "region": "宇宙网 面板淡出",
+   "from": {
+    "x": 0.5938,
+    "y": 0.451,
+    "px": 570.0,
+    "py": 360.8
+   },
+   "to": {
+    "x": 0.5375,
+    "y": 0.4757,
+    "px": 516.0,
+    "py": 380.6
+   }
+  },
+  {
+   "segment": "horizon_end",
+   "name": "可观测宇宙视界结尾",
+   "start": 587.55,
+   "duration": 24.859,
+   "map": null
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+Date "1982.03.31 00:00:00"
+StartTime
+TimeScale 0
+PauseMusic
+FOV 45
+Show Markers
+Show Labels
+Set LabelsSize 1.2
+Set ExposureComp 0
+Wait 8
+Select Earth
+Goto { Time 4 Dist 0.000001 }
+Wait 6
+Select Mars
+Wait 5
+Select Jupiter
+Wait 5
+Select Sol
+Wait 5
+Select Mars
+Goto { Time 4 Dist 0.000001 }
+Wait 6
+Select Earth
+Wait 5
+Select Jupiter
+Wait 5
+Select Sol
+Wait 5
+Select Jupiter
+Goto { Time 4 Dist 0.000002 }
+Wait 6
+Select Earth
+Wait 5
+Select Mars
+Wait 5
+Select Sol
+Wait 5

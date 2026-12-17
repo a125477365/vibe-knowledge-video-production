@@ -1,0 +1,133 @@
+// seg1 Fly (manual-flight equivalent) version: Earth -> Moon -> Mars -> Jupiter
+// WASD equivalent: Fly = hold W, Center/Track = mouse look, Turn = mouse drag,
+// SpeedKm / Interpolate FlySpeed = mouse wheel, MoveMode 2 = spacecraft mode
+// (flight direction independent of look direction, so lookback does not
+//  reverse the trajectory). No Goto stop point anywhere: Fly never stops,
+// each leg is ended by WaitTrigger "Object|Approach" at RangeRad, then the
+// next Fly command retargets. Speeds below are EXAMPLES for the assumed
+// distances (Moon 0.384M km, Mars ~100M km, Jupiter ~700M km); recompute
+// per actual date/distance before recording. FlySpeed unit is pc/s
+// (km/s divided by 3.0857e13). Verify on a 30 s test first:
+//  1) Interpolate FlySpeed really changes ongoing Fly motion speed;
+//  2) MoveMode 2 + Track lookback does not bend the trajectory;
+//  3) WaitTrigger RangeRad fires at the expected apparent size.
+Set QualityPreset 1
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+MoveMode 2
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Markers
+Hide Vectors
+Set OrbitTrailsLength 0
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+
+// Position beside Earth once (teleport, not a flight leg), then unbind.
+Select Earth
+Goto { Time 0 DistRad 5.5 }
+Wait 0.5
+Free
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+
+// Leg 1: aim at Moon, Fly forward (= hold W), wheel speed down as it grows
+// (revexp: 30000 km/s cruise -> 4300 km/s at flyby, apparent growth speeds up)
+Select Moon
+Center { Time 2 }
+Wait 2
+Fly { Axis (0, 0, 1) SpeedKm 30000 FadeTime 2 Func "Cubic" }
+Interpolate FlySpeed { From 0.000000000972 To 0.000000000139 Time 30 Func "revexp" }
+// Look back at Earth for 5 s while still flying toward Moon (MoveMode 2)
+Select Earth
+Track
+Wait 5
+Untrack
+Select Moon
+Center { Time 2.5 }
+Wait 2.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+// Fly until Moon is 5 radii away (~49% screen height at FOV 45), then dodge:
+// strafe sideways (= hold D) at higher speed so Moon slides past, no stop.
+WaitTrigger "Object|Approach" { Object "Moon" RangeRad (0, 5) MaxWaitTime 45 }
+Select Moon
+Track
+Fly { Axis (1, 0, 0) SpeedKm 60000 FadeTime 1 Func "Cubic" }
+Wait 4
+Untrack
+
+// Leg 2: aim Mars, Fly, speed profile 15,000,000 -> 8,500 km/s (revexp 45 s)
+Select Mars
+Center { Time 2.5 }
+Wait 2.5
+Fly { Axis (0, 0, 1) SpeedKm 15000000 FadeTime 2 Func "Cubic" }
+Interpolate FlySpeed { From 0.000000486 To 0.000000000275 Time 45 Func "revexp" }
+Select Moon
+Track
+Wait 4
+Untrack
+Select Mars
+Center { Time 2.5 }
+Wait 2.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+WaitTrigger "Object|Approach" { Object "Mars" RangeRad (0, 5.5) MaxWaitTime 60 }
+Select Mars
+Track
+Fly { Axis (1, 0, 0) SpeedKm 200000 FadeTime 1 Func "Cubic" }
+Wait 4
+Untrack
+
+// Leg 3: aim Jupiter, Fly, speed profile 90,000,000 -> 175,000 km/s (revexp 45 s)
+Select Jupiter
+Center { Time 2.5 }
+Wait 2.5
+Fly { Axis (0, 0, 1) SpeedKm 90000000 FadeTime 2 Func "Cubic" }
+Interpolate FlySpeed { From 0.00000292 To 0.00000000567 Time 45 Func "revexp" }
+Select Mars
+Track
+Wait 4
+Untrack
+Select Jupiter
+Center { Time 2.5 }
+Wait 2.5
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+WaitTrigger "Object|Approach" { Object "Jupiter" RangeRad (0, 6) MaxWaitTime 60 }
+Select Jupiter
+Track
+Fly { Axis (1, 0, 0) SpeedKm 3000000 FadeTime 1 Func "Cubic" }
+Wait 4
+Untrack
+
+// Outro: aim Saturn and keep flying. Never end the script while a body is
+// the target; chain the next leg or merge all segments into one script.
+Select Saturn
+Center { Time 2.5 }
+Wait 2.5
+Fly { Axis (0, 0, 1) SpeedKm 300000000 FadeTime 2 Func "Cubic" }
+Select Jupiter
+Track
+Wait 4
+Untrack
+Select Saturn
+Center { Time 2.5 }
+Wait 2.5
+// Saturn approach leg continues here (Interpolate + WaitTrigger as above).

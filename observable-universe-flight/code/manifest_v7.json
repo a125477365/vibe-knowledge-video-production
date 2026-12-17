@@ -1,0 +1,155 @@
+[
+ {
+  "key": "earth",
+  "file": "earth.se",
+  "duration": 42.0,
+  "record_dur": 46.0,
+  "start": 0.0,
+  "nav": "solar",
+  "target": "地球"
+ },
+ {
+  "key": "mars",
+  "file": "mars.se",
+  "duration": 57.0,
+  "record_dur": 61.0,
+  "start": 42.0,
+  "nav": "solar",
+  "target": "火星"
+ },
+ {
+  "key": "jupiter",
+  "file": "jupiter.se",
+  "duration": 57.0,
+  "record_dur": 61.0,
+  "start": 99.0,
+  "nav": "solar",
+  "target": "木星"
+ },
+ {
+  "key": "saturn",
+  "file": "saturn.se",
+  "duration": 57.0,
+  "record_dur": 61.0,
+  "start": 156.0,
+  "nav": "solar",
+  "target": "土星"
+ },
+ {
+  "key": "uranus",
+  "file": "uranus.se",
+  "duration": 57.0,
+  "record_dur": 61.0,
+  "start": 213.0,
+  "nav": "solar",
+  "target": "天王星"
+ },
+ {
+  "key": "neptune",
+  "file": "neptune.se",
+  "duration": 57.0,
+  "record_dur": 61.0,
+  "start": 270.0,
+  "nav": "solar",
+  "target": "海王星"
+ },
+ {
+  "key": "pluto",
+  "file": "pluto.se",
+  "duration": 57.0,
+  "record_dur": 61.0,
+  "start": 327.0,
+  "nav": "solar",
+  "target": "冥王星"
+ },
+ {
+  "key": "solar_lookback",
+  "file": "solar_lookback.se",
+  "duration": 45,
+  "record_dur": 49,
+  "start": 384.0,
+  "nav": "solar",
+  "target": "太阳系"
+ },
+ {
+  "key": "proxima",
+  "file": "proxima.se",
+  "duration": 40,
+  "record_dur": 44,
+  "start": 429.0,
+  "nav": "galaxy",
+  "target": "比邻星"
+ },
+ {
+  "key": "orion",
+  "file": "orion.se",
+  "duration": 40,
+  "record_dur": 44,
+  "start": 469.0,
+  "nav": "galaxy",
+  "target": "猎户座大星云"
+ },
+ {
+  "key": "horsehead",
+  "file": "horsehead.se",
+  "duration": 40,
+  "record_dur": 44,
+  "start": 509.0,
+  "nav": "galaxy",
+  "target": "马头星云"
+ },
+ {
+  "key": "lagoon",
+  "file": "lagoon.se",
+  "duration": 40,
+  "record_dur": 44,
+  "start": 549.0,
+  "nav": "galaxy",
+  "target": "礁湖星云"
+ },
+ {
+  "key": "eagle",
+  "file": "eagle.se",
+  "duration": 40,
+  "record_dur": 44,
+  "start": 589.0,
+  "nav": "galaxy",
+  "target": "鹰状星云"
+ },
+ {
+  "key": "omega",
+  "file": "omega.se",
+  "duration": 40,
+  "record_dur": 44,
+  "start": 629.0,
+  "nav": "galaxy",
+  "target": "欧米伽星团"
+ },
+ {
+  "key": "galcenter",
+  "file": "galcenter.se",
+  "duration": 40,
+  "record_dur": 44,
+  "start": 669.0,
+  "nav": "galaxy",
+  "target": "银河系中心"
+ },
+ {
+  "key": "mw_recede",
+  "file": "mw_recede.se",
+  "duration": 70,
+  "record_dur": 74,
+  "start": 709.0,
+  "nav": "galaxy",
+  "target": "银河系"
+ },
+ {
+  "key": "universe_recede",
+  "file": "universe_recede.se",
+  "duration": 110,
+  "record_dur": 114,
+  "start": 779.0,
+  "nav": "off",
+  "target": "可观测宇宙"
+ }
+]

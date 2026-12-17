@@ -1,0 +1,187 @@
+Date "1982.03.31 00:00:00"
+StartTime
+TimeScale 0
+PauseMusic
+FOV 45
+Hide SelPointer
+Hide Vectors
+Show Markers
+Show Labels
+Set LabelsSize 1.2
+Set ShowLabelsPlanets false
+Set ShowLabelsMoons false
+Set ShowLabelsSuns false
+Set ShowLabelsStars false
+Set ShowLabelsNebulae false
+Set ShowLabelsGalaxies false
+Set ShowLabelsClusters false
+Set ShowLabelsDwarfPlanets false
+Set ShowLabelsAsteroids false
+Set ShowLabelsComets false
+Set ShowLabelsBarycenters false
+Set ShowLabelsDwarfMoons false
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsShips false
+Set ExposureComp 0
+Set DSOBrightness 1
+Hide Orbits
+Set ShowLabelsWaypoints true
+ClearWaypoints
+Waypoint "太阳" { Parent "Sol" Pos (0, 0, 0) Label true Visible true LabelColor (1.0, 0.9, 0.4, 1.0) }
+Waypoint "地球" { Parent "Earth" Pos (0, 0, 0) Label true Visible true LabelColor (0.6, 1.0, 0.6, 1.0) }
+Waypoint "火星" { Parent "Mars" Pos (0, 0, 0) Label true Visible true LabelColor (0.6, 1.0, 0.6, 1.0) }
+Waypoint "木星" { Parent "Jupiter" Pos (0, 0, 0) Label true Visible true LabelColor (0.6, 1.0, 0.6, 1.0) }
+Wait 4
+ClearSplinePaths
+SplinePath "b5_mars_x_ctrl" {
+Body "Mars"
+Parent "Sol"
+SyncRot false
+Duration 12.0000
+PosSpline "Catmull-Rom"
+RotSpline "Slerp"
+StereoSpline "Catmull-Rom"
+FollowQuat (0.70710678, 0.00000000, 0.70710678, 0.00000000)
+SplineData {
+(0.000, 1.944467573976e-09, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(3.000, 1.944467573976e-09, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(6.000, 1.944467573976e-09, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(9.000, 1.944467573976e-09, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(12.000, 1.944467573976e-09, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+}
+}
+Select "b5_mars_x_ctrl"
+Goto { Time 0 }
+PlaySplinePath "b5_mars_x_ctrl"
+Wait 12
+Select "Mars"
+Wait 2
+ClearSplinePaths
+SplinePath "b5_earth_marsdes60k_fqx" {
+Body "Earth"
+Parent "Sol"
+SyncRot false
+Duration 12.0000
+PosSpline "Catmull-Rom"
+RotSpline "Slerp"
+StereoSpline "Catmull-Rom"
+FollowQuat (0.70710678, 0.00000000, 0.70710678, 0.00000000)
+SplineData {
+(0.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(3.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(6.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(9.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(12.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+}
+}
+Select "b5_earth_marsdes60k_fqx"
+Goto { Time 0 }
+PlaySplinePath "b5_earth_marsdes60k_fqx"
+Wait 12
+Select "Mars"
+Wait 2
+ClearSplinePaths
+SplinePath "b5_earth_marsdes60k_fqid" {
+Body "Earth"
+Parent "Sol"
+SyncRot false
+Duration 12.0000
+PosSpline "Catmull-Rom"
+RotSpline "Slerp"
+StereoSpline "Catmull-Rom"
+FollowQuat (1.00000000, 0.00000000, 0.00000000, 0.00000000)
+SplineData {
+(0.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(3.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(6.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(9.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(12.000, -3.032777223142e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+}
+}
+Select "b5_earth_marsdes60k_fqid"
+Goto { Time 0 }
+PlaySplinePath "b5_earth_marsdes60k_fqid"
+Wait 12
+Select "Mars"
+Wait 2
+ClearSplinePaths
+SplinePath "b5_earth_marsdes600k_fqx" {
+Body "Earth"
+Parent "Sol"
+SyncRot false
+Duration 12.0000
+PosSpline "Catmull-Rom"
+RotSpline "Slerp"
+StereoSpline "Catmull-Rom"
+FollowQuat (0.70710678, 0.00000000, 0.70710678, 0.00000000)
+SplineData {
+(0.000, -3.015277014976e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(3.000, -3.015277014976e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(6.000, -3.015277014976e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(9.000, -3.015277014976e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(12.000, -3.015277014976e-06, 1.620025786652e-07, 5.774241960445e-07, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+}
+}
+Select "b5_earth_marsdes600k_fqx"
+Goto { Time 0 }
+PlaySplinePath "b5_earth_marsdes600k_fqx"
+Wait 12
+Select "Mars"
+Wait 2
+ClearSplinePaths
+SplinePath "b5_sol_marsdes60k_fqx" {
+Body "Sol"
+Parent "Sol"
+SyncRot false
+Duration 12.0000
+PosSpline "Catmull-Rom"
+RotSpline "Slerp"
+StereoSpline "Catmull-Rom"
+FollowQuat (0.70710678, 0.00000000, 0.70710678, 0.00000000)
+SplineData {
+(0.000, -7.799113037343e-06, 1.619683668438e-07, 1.435823149616e-06, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(3.000, -7.799113037343e-06, 1.619683668438e-07, 1.435823149616e-06, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(6.000, -7.799113037343e-06, 1.619683668438e-07, 1.435823149616e-06, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(9.000, -7.799113037343e-06, 1.619683668438e-07, 1.435823149616e-06, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(12.000, -7.799113037343e-06, 1.619683668438e-07, 1.435823149616e-06, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+}
+}
+Select "b5_sol_marsdes60k_fqx"
+Goto { Time 0 }
+PlaySplinePath "b5_sol_marsdes60k_fqx"
+Wait 12
+Select "Mars"
+Wait 2
+ClearSplinePaths
+SplinePath "b5_earth_jupdes600k_fqx" {
+Body "Earth"
+Parent "Sol"
+SyncRot false
+Duration 12.0000
+PosSpline "Catmull-Rom"
+RotSpline "Slerp"
+StereoSpline "Catmull-Rom"
+FollowQuat (0.70710678, 0.00000000, 0.70710678, 0.00000000)
+SplineData {
+(0.000, -1.715674054435e-05, 5.518425332966e-07, 1.376126688408e-05, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(3.000, -1.715674054435e-05, 5.518425332966e-07, 1.376126688408e-05, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(6.000, -1.715674054435e-05, 5.518425332966e-07, 1.376126688408e-05, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(9.000, -1.715674054435e-05, 5.518425332966e-07, 1.376126688408e-05, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(12.000, -1.715674054435e-05, 5.518425332966e-07, 1.376126688408e-05, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+}
+}
+Select "b5_earth_jupdes600k_fqx"
+Goto { Time 0 }
+PlaySplinePath "b5_earth_jupdes600k_fqx"
+Wait 12
+Select "Jupiter"
+Wait 2
+Select "Mars"
+Wait 30

@@ -1,0 +1,49 @@
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Vectors
+Show Markers
+Show Labels
+Set LabelsSize 1.6
+Set MarkersSize 1.6
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons false
+Set ShowLabelsSuns true
+Set ShowLabelsStars false
+Set ShowLabelsDwarfPlanets false
+Set ShowLabelsDwarfMoons false
+Set ShowLabelsAsteroids false
+Set ShowLabelsComets false
+Set ShowLabelsBarycenters false
+Set ShowLabelsClusters false
+Set ShowLabelsNebulae false
+Set ShowLabelsGalaxies false
+Set ShowConstelLabels false
+Set ShowOrbitsPlanets true
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Select Jupiter
+Goto { Time 0 DistRad 6 }
+Wait 2
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Select Jupiter
+Center { Time 1 }
+Wait 2
+Screenshot { GUI false Format "jpg" Name "labeltest_nogui" }
+Wait 2
+Screenshot { GUI true Format "jpg" Name "labeltest_gui" }
+Wait 2
+HideAllDialogs
+HideAllToolbars
+Screenshot { GUI true Format "jpg" Name "labeltest_gui_hidden" }
+Wait 2

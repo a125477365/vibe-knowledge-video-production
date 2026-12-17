@@ -1,0 +1,110 @@
+{
+ "duration_s": 126.2,
+ "knots": 1263,
+ "min_adjacent_quat_dot": 0.999762,
+ "max_quat_rate_deg_s": 25.0,
+ "max_turn_rate_deg_s": 25.0,
+ "peak_speed_km_s": 70482583,
+ "peak_speed_c": 235.1,
+ "earth_lookback_end_s": 30.5,
+ "mars_lookback_end_s": 78.1,
+ "samples": {
+  "0": {
+   "target": "earthmoon",
+   "offset_deg": 0.0,
+   "ang_earth": 10.36,
+   "ang_moon": 8.26,
+   "ang_sun": 127.59,
+   "dist_earth_km": 835463.9429682193
+  },
+  "7": {
+   "target": "earthmoon",
+   "offset_deg": 0.0,
+   "ang_earth": 14.21,
+   "ang_moon": 9.85,
+   "ang_sun": 120.61,
+   "dist_earth_km": 557229.0187040985
+  },
+  "14": {
+   "target": "earth",
+   "offset_deg": 21.34,
+   "ang_earth": 21.34,
+   "ang_moon": 84.68,
+   "ang_sun": 136.76,
+   "dist_earth_km": 55586.55931529955
+  },
+  "21": {
+   "target": "earth",
+   "offset_deg": 0.0,
+   "ang_earth": 0.0,
+   "ang_moon": 88.59,
+   "ang_sun": 138.76,
+   "dist_earth_km": 29306.600000004753
+  },
+  "28": {
+   "target": "earth",
+   "offset_deg": 0.0,
+   "ang_earth": 0.0,
+   "ang_moon": 60.91,
+   "ang_sun": 31.44,
+   "dist_earth_km": 61584.158356627486
+  },
+  "35": {
+   "target": "mars",
+   "offset_deg": 149.6,
+   "ang_earth": 30.34,
+   "ang_moon": 30.2,
+   "ang_sun": 32.94,
+   "dist_earth_km": 28281955.3179386
+  },
+  "50": {
+   "target": "mars",
+   "offset_deg": 0.0,
+   "ang_earth": 179.31,
+   "ang_moon": 179.52,
+   "ang_sun": 177.93,
+   "dist_earth_km": 94168808.29936925
+  },
+  "65": {
+   "target": "mars",
+   "offset_deg": 0.0,
+   "ang_earth": 141.94,
+   "ang_moon": 142.15,
+   "ang_sun": 141.64,
+   "dist_earth_km": 95432923.62188014
+  },
+  "80": {
+   "target": "jupiter",
+   "offset_deg": 156.0,
+   "ang_earth": 3.5,
+   "ang_moon": 3.32,
+   "ang_sun": 6.74,
+   "dist_earth_km": 110508731.45700452
+  },
+  "95": {
+   "target": "jupiter",
+   "offset_deg": 0.0,
+   "ang_earth": 175.92,
+   "ang_moon": 175.95,
+   "ang_sun": 170.69,
+   "dist_earth_km": 641765846.8678991
+  },
+  "110": {
+   "target": "jupiter",
+   "offset_deg": 0.0,
+   "ang_earth": 160.15,
+   "ang_moon": 160.13,
+   "ang_sun": 165.15,
+   "dist_earth_km": 678614225.0371201
+  },
+  "125": {
+   "target": "jupiter",
+   "offset_deg": 12.91,
+   "ang_earth": 16.18,
+   "ang_moon": 16.2,
+   "ang_sun": 11.22,
+   "dist_earth_km": 681273953.1475042
+  }
+ },
+ "frame": "measured centres incl Moon rel Sol; FollowQuat identity; LabelsSize 1.6"
+}

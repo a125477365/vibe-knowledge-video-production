@@ -1,0 +1,104 @@
+Set QualityPreset 1
+StartTime
+TimeScale 1
+PauseMusic
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Markers
+Hide Vectors
+Set OrbitTrailsLength 0
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Select "Milky Way"
+Track
+Select LMC
+Goto { Time 30 AccelTime 2 DecelTime 0 DriftTime 28 DistRad 2.5 Center false }
+Wait 6
+Untrack
+Select LMC
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 14
+Select LMC
+Track
+Select SMC
+Goto { Time 22 AccelTime 2 DecelTime 0 DriftTime 20 DistRad 2.5 Center false }
+Wait 6
+Untrack
+Select SMC
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 6
+Select SMC
+Track
+Select "M 31"
+Goto { Time 33 AccelTime 2 DecelTime 0 DriftTime 31 DistRad 2.2 Center false }
+Wait 6
+Untrack
+Select "M 31"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 17
+Select "M 31"
+Track
+Select "M 33"
+Goto { Time 28 AccelTime 2 DecelTime 0 DriftTime 26 DistRad 2.5 Center false }
+Wait 6
+Untrack
+Select "M 33"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 12
+Select "M 33"
+Track
+Select "M 87"
+Goto { Time 49 AccelTime 2 DecelTime 0 DriftTime 47 DistRad 3 Center false }
+Wait 6
+Untrack
+Select "M 87"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 33
+Select "M 87"
+Track
+Select "Milky Way"
+Goto { Time 47 AccelTime 2 DecelTime 0 DriftTime 45 DistRad 10 Center false }
+Wait 6
+Untrack
+Select "Milky Way"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 31
+Select "Milky Way"
+Track
+Select "Milky Way"
+Goto { Time 47 AccelTime 2 DecelTime 0 DriftTime 45 DistRad 40 Center false }
+Wait 6
+Untrack
+Select "Milky Way"
+Center { Time 3 }
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Wait 31

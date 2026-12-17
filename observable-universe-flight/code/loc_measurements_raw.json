@@ -1,0 +1,5 @@
+{
+ "loc_sol_x_fq": "Place\t\"恒星 G2 V\"\n{\n\tVer\t\t991\n\tBody\t\"Sun\"\n\tParent\t\"Solar System\"\n\tDate\t\"1982.03.31 00:00:00.00\"\n\tTime\t+254F0380000000000000000000\n\tPos\t\t(+75D638605DCAF2 +2D13896B0505D0 +51F15BCDB9E90DE8)\n\tRot\t\t(-1 0 0 0)\n\tVel\t\t3.2407795e-17\n\tStereobase\t1\n\tBindMode\t1\n\tPhotoMode\t0\n\tExposure\t0\n}",
+ "loc_sol_x_fqidq": "Place\t\"恒星 G2 V\"\n{\n\tVer\t\t991\n\tBody\t\"Sun\"\n\tParent\t\"Solar System\"\n\tDate\t\"1982.03.31 00:00:00.00\"\n\tTime\t+254F0380000000000000000000\n\tPos\t\t(+75D638605DCAF2 +2D13896B0505D0 +51F15BCDB9E90DE8)\n\tRot\t\t(-0.7071067811865476 0 0.7071067811865476 0)\n\tVel\t\t3.2407795e-17\n\tStereobase\t1\n\tBindMode\t1\n\tPhotoMode\t0\n\tExposure\t0\n}",
+ "loc_sol_x_idfqry": "Place\t\"恒星 G2 V\"\n{\n\tVer\t\t991\n\tBody\t\"Sun\"\n\tParent\t\"Solar System\"\n\tDate\t\"1982.03.31 00:00:00.00\"\n\tTime\t+254F0380000000000000000000\n\tPos\t\t(+51CC6CFFCA290870 +2D13896B0505D0 +9AC506501DD1E8)\n\tRot\t\t(-0.7071067811865476 0 -0.7071067811865476 0)\n\tVel\t\t3.2407795e-17\n\tStereobase\t1\n\tBindMode\t1\n\tPhotoMode\t0\n\tExposure\t0\n}"
+}

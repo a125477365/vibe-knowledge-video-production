@@ -1,0 +1,28 @@
+Date "1982.03.31 00:00:00"
+StopTime
+PauseMusic
+FOV 45
+Set GUIScaleDPI false
+Set GUIScale 150
+Set ExposureComp 0
+ClearSplinePaths
+SplinePath "loc_sol_x_idfqry" {
+Body "Sol"
+Parent "Milky Way"
+SyncRot false
+Duration 5
+PosSpline "Catmull-Rom"
+RotSpline "Slerp"
+StereoSpline "Catmull-Rom"
+FollowQuat (1, 0, 0, 0)
+SplineData {
+(0.0, 4.848136811095e-06, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0, 0.70710678, 0, 0.0)
+(2.5, 4.848136811095e-06, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0, 0.70710678, 0, 0.0)
+(5.0, 4.848136811095e-06, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0, 0.70710678, 0, 0.0)
+}
+}
+Select "loc_sol_x_idfqry"
+Goto { Time 0 }
+PlaySplinePath "loc_sol_x_idfqry"
+Wait 6
+ShowDialog "Locations" { Tab "user" Mode "save" }

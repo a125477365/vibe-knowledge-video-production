@@ -1,0 +1,227 @@
+[
+ {
+  "idx": 1,
+  "key": "earth",
+  "body": "Earth",
+  "file": "seg01_earth.se",
+  "duration": 20.4,
+  "start": 0.0,
+  "labels": "planet"
+ },
+ {
+  "idx": 2,
+  "key": "moon",
+  "body": "Moon",
+  "file": "seg02_moon.se",
+  "duration": 17.3,
+  "start": 20.4,
+  "labels": "planet"
+ },
+ {
+  "idx": 3,
+  "key": "mars",
+  "body": "Mars",
+  "file": "seg03_mars.se",
+  "duration": 29.0,
+  "start": 37.7,
+  "labels": "planet"
+ },
+ {
+  "idx": 4,
+  "key": "jupiter_cruise",
+  "body": "Jupiter",
+  "file": "seg04_jupiter_cruise.se",
+  "duration": 12.0,
+  "start": 66.7,
+  "labels": "planet"
+ },
+ {
+  "idx": 4,
+  "key": "jupiter_v43",
+  "body": "Jupiter",
+  "file": "REUSE_v43_frames",
+  "duration": 25.5,
+  "start": 78.7,
+  "labels": "planet"
+ },
+ {
+  "idx": 5,
+  "key": "saturn",
+  "body": "Saturn",
+  "file": "seg05_saturn.se",
+  "duration": 25.7,
+  "start": 104.2,
+  "labels": "planet"
+ },
+ {
+  "idx": 6,
+  "key": "uranus",
+  "body": "Uranus",
+  "file": "seg06_uranus.se",
+  "duration": 20.5,
+  "start": 129.9,
+  "labels": "planet"
+ },
+ {
+  "idx": 7,
+  "key": "neptune",
+  "body": "Neptune",
+  "file": "seg07_neptune.se",
+  "duration": 20.9,
+  "start": 150.4,
+  "labels": "planet"
+ },
+ {
+  "idx": 8,
+  "key": "pluto",
+  "body": "Pluto",
+  "file": "seg08_pluto.se",
+  "duration": 12.0,
+  "start": 171.3,
+  "labels": "planet"
+ },
+ {
+  "idx": 9,
+  "key": "solar",
+  "body": "Earth",
+  "file": "seg09_solar.se",
+  "duration": 29.7,
+  "start": 183.3,
+  "labels": "solar"
+ },
+ {
+  "idx": 10,
+  "key": "proxima",
+  "body": "Proxima",
+  "file": "seg10_proxima.se",
+  "duration": 27.1,
+  "start": 213.0,
+  "labels": "star"
+ },
+ {
+  "idx": 11,
+  "key": "orion",
+  "body": "M 42",
+  "file": "seg11_orion.se",
+  "duration": 23.5,
+  "start": 240.1,
+  "labels": "nebula"
+ },
+ {
+  "idx": 12,
+  "key": "horsehead",
+  "body": "Horsehead Nebula",
+  "file": "seg12_horsehead.se",
+  "duration": 10.8,
+  "start": 263.6,
+  "labels": "nebula"
+ },
+ {
+  "idx": 13,
+  "key": "lagoon",
+  "body": "M 8",
+  "file": "seg13_lagoon.se",
+  "duration": 10.5,
+  "start": 274.4,
+  "labels": "nebula"
+ },
+ {
+  "idx": 14,
+  "key": "eagle",
+  "body": "M 16",
+  "file": "seg14_eagle.se",
+  "duration": 11.3,
+  "start": 284.9,
+  "labels": "nebula"
+ },
+ {
+  "idx": 15,
+  "key": "omega",
+  "body": "NGC 5139",
+  "file": "seg15_omega.se",
+  "duration": 11.0,
+  "start": 296.2,
+  "labels": "nebula"
+ },
+ {
+  "idx": 16,
+  "key": "galcenter",
+  "body": "Milky Way Central Black Hole",
+  "file": "seg16_galcenter.se",
+  "duration": 15.6,
+  "start": 307.2,
+  "labels": "nebula"
+ },
+ {
+  "idx": 17,
+  "key": "mw_lookback",
+  "body": "Milky Way",
+  "file": "seg17_mw_lookback.se",
+  "duration": 17.3,
+  "start": 322.8,
+  "labels": "mw"
+ },
+ {
+  "idx": 18,
+  "key": "three_galaxies",
+  "body": "Milky Way",
+  "file": "seg18_three_galaxies.se",
+  "duration": 16,
+  "start": 340.1,
+  "labels": "galaxy"
+ },
+ {
+  "idx": 19,
+  "key": "andromeda",
+  "body": "M 31",
+  "file": "seg19_andromeda.se",
+  "duration": 46.0,
+  "start": 356.1,
+  "labels": "galaxy"
+ },
+ {
+  "idx": 20,
+  "key": "local_group",
+  "body": "M 31",
+  "file": "seg20_local_group.se",
+  "duration": 11.6,
+  "start": 402.1,
+  "labels": "galaxy"
+ },
+ {
+  "idx": 21,
+  "key": "m87",
+  "body": "M 87",
+  "file": "seg21_m87.se",
+  "duration": 10.2,
+  "start": 413.7,
+  "labels": "galaxy"
+ },
+ {
+  "idx": 22,
+  "key": "laniakea",
+  "body": "Milky Way",
+  "file": "seg22_laniakea.se",
+  "duration": 13.5,
+  "start": 423.9,
+  "labels": "galaxy"
+ },
+ {
+  "idx": 23,
+  "key": "cosmic_web",
+  "body": "Milky Way",
+  "file": "seg23_cosmic_web.se",
+  "duration": 11.6,
+  "start": 437.4,
+  "labels": "galaxy"
+ },
+ {
+  "idx": 24,
+  "key": "horizon",
+  "body": "Milky Way",
+  "file": "seg24_horizon.se",
+  "duration": 20.5,
+  "start": 449.0,
+  "labels": "galaxy"
+ }
+]

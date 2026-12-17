@@ -1,0 +1,48 @@
+// Jupiter four-beat validation v3: bigger, centred, labels master on, short look-back
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Vectors
+Show Markers
+Set LabelsSize 1.6
+Set MarkersSize 1.6
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons true
+Set ShowLabelsSuns true
+Set ShowOrbitsPlanets true
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsDwarfMoons false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+Set ShowOrbitsShips false
+Select Jupiter
+Goto { Time 0 DistRad 40 }
+Wait 1
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Select Jupiter
+Center { Time 1 }
+Goto { Time 12 AccelTime 2 DriftTime 6 DecelTime 4 DistRad 4.5 Center true }
+Wait 11
+Select Jupiter
+Center { Time 1 }
+Orbit { AngularSpeed 45 FadeTime 2 Func "Cubic" }
+Wait 16
+StopOrbit { FadeTime 1.5 Func "Cubic" }
+Select Jupiter
+Track
+Select Saturn
+Goto { Time 16 AccelTime 3 DriftTime 11 DecelTime 2 DistRad 4.5 Center false }
+Wait 4
+Untrack
+Select Saturn
+Center { Time 2.5 }
+Wait 8

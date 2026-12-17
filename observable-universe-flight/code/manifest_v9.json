@@ -1,0 +1,1065 @@
+{
+ "total_s": 976.7346,
+ "units": [
+  {
+   "key": "earth",
+   "file": "earth.se",
+   "duration": 52.4352,
+   "record_dur": 56.4352,
+   "start": 0.0,
+   "end": 52.4352,
+   "nav": "solar",
+   "target": "地球",
+   "phases": [
+    "earth_approach",
+    "earth_flyby",
+    "earth_cruise"
+   ],
+   "body": "Earth",
+   "parent": "Sol",
+   "waypoints": [
+    "太阳",
+    "地球",
+    "火星",
+    "木星",
+    "土星",
+    "天王星",
+    "海王星",
+    "冥王星"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "mars",
+   "file": "mars.se",
+   "duration": 60.7669,
+   "record_dur": 64.7669,
+   "start": 52.4352,
+   "end": 113.2021,
+   "nav": "solar",
+   "target": "火星",
+   "phases": [
+    "mars_approach",
+    "mars_flyby",
+    "mars_cruise"
+   ],
+   "body": "Mars",
+   "parent": "Sol",
+   "waypoints": [
+    "太阳",
+    "地球",
+    "火星",
+    "木星",
+    "土星",
+    "天王星",
+    "海王星",
+    "冥王星"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "jupiter",
+   "file": "jupiter.se",
+   "duration": 61.4405,
+   "record_dur": 65.4405,
+   "start": 113.2021,
+   "end": 174.6426,
+   "nav": "solar",
+   "target": "木星",
+   "phases": [
+    "jupiter_approach",
+    "jupiter_flyby",
+    "jupiter_cruise"
+   ],
+   "body": "Jupiter",
+   "parent": "Sol",
+   "waypoints": [
+    "太阳",
+    "地球",
+    "火星",
+    "木星",
+    "土星",
+    "天王星",
+    "海王星",
+    "冥王星"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "saturn",
+   "file": "saturn.se",
+   "duration": 65.4688,
+   "record_dur": 69.4688,
+   "start": 174.6426,
+   "end": 240.1114,
+   "nav": "solar",
+   "target": "土星",
+   "phases": [
+    "saturn_approach",
+    "saturn_flyby",
+    "saturn_cruise"
+   ],
+   "body": "Saturn",
+   "parent": "Sol",
+   "waypoints": [
+    "太阳",
+    "地球",
+    "火星",
+    "木星",
+    "土星",
+    "天王星",
+    "海王星",
+    "冥王星"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "uranus",
+   "file": "uranus.se",
+   "duration": 60.0042,
+   "record_dur": 64.0042,
+   "start": 240.1114,
+   "end": 300.1156,
+   "nav": "solar",
+   "target": "天王星",
+   "phases": [
+    "uranus_approach",
+    "uranus_flyby",
+    "uranus_cruise"
+   ],
+   "body": "Uranus",
+   "parent": "Sol",
+   "waypoints": [
+    "太阳",
+    "地球",
+    "火星",
+    "木星",
+    "土星",
+    "天王星",
+    "海王星",
+    "冥王星"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "neptune",
+   "file": "neptune.se",
+   "duration": 70.1904,
+   "record_dur": 74.1904,
+   "start": 300.1156,
+   "end": 370.306,
+   "nav": "solar",
+   "target": "海王星",
+   "phases": [
+    "neptune_approach",
+    "neptune_flyby",
+    "neptune_cruise"
+   ],
+   "body": "Neptune",
+   "parent": "Sol",
+   "waypoints": [
+    "太阳",
+    "地球",
+    "火星",
+    "木星",
+    "土星",
+    "天王星",
+    "海王星",
+    "冥王星"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "pluto",
+   "file": "pluto.se",
+   "duration": 29.467,
+   "record_dur": 33.467,
+   "start": 370.306,
+   "end": 399.7729,
+   "nav": "solar",
+   "target": "冥王星",
+   "phases": [
+    "pluto_approach",
+    "pluto_flyby"
+   ],
+   "body": "Pluto",
+   "parent": "Sol",
+   "waypoints": [
+    "太阳",
+    "地球",
+    "火星",
+    "木星",
+    "土星",
+    "天王星",
+    "海王星",
+    "冥王星"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "solar_lookback",
+   "file": "solar_lookback.se",
+   "duration": 90.0,
+   "record_dur": 94.0,
+   "start": 399.7729,
+   "end": 489.7729,
+   "nav": "solar",
+   "target": "太阳系",
+   "phases": [
+    "solar_lookback"
+   ],
+   "body": "Earth",
+   "parent": "Sol",
+   "waypoints": [
+    "太阳",
+    "地球",
+    "火星",
+    "木星",
+    "土星",
+    "天王星",
+    "海王星",
+    "冥王星"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 1.0
+  },
+  {
+   "key": "proxima",
+   "file": "proxima.se",
+   "duration": 48.0,
+   "record_dur": 52.0,
+   "start": 489.7729,
+   "end": 537.7729,
+   "nav": "galaxy",
+   "target": "比邻星",
+   "phases": [
+    "proxima_cruise",
+    "proxima_approach",
+    "proxima_flyby"
+   ],
+   "body": "Proxima",
+   "parent": "Milky Way",
+   "waypoints": [
+    "太阳系",
+    "比邻星",
+    "猎户座大星云",
+    "马头星云",
+    "礁湖星云",
+    "鹰状星云",
+    "欧米伽星团",
+    "银河系中心",
+    "银河系",
+    "仙女座星系",
+    "大麦哲伦云",
+    "小麦哲伦云"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "orion",
+   "file": "orion.se",
+   "duration": 45.7204,
+   "record_dur": 49.7204,
+   "start": 537.7729,
+   "end": 583.4934,
+   "nav": "galaxy",
+   "target": "猎户座大星云",
+   "phases": [
+    "orion_cruise",
+    "orion_approach",
+    "orion_flyby"
+   ],
+   "body": "M 42",
+   "parent": "Milky Way",
+   "waypoints": [
+    "太阳系",
+    "比邻星",
+    "猎户座大星云",
+    "马头星云",
+    "礁湖星云",
+    "鹰状星云",
+    "欧米伽星团",
+    "银河系中心",
+    "银河系",
+    "仙女座星系",
+    "大麦哲伦云",
+    "小麦哲伦云"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "horsehead",
+   "file": "horsehead.se",
+   "duration": 39.4257,
+   "record_dur": 43.4257,
+   "start": 583.4934,
+   "end": 622.9191,
+   "nav": "galaxy",
+   "target": "马头星云",
+   "phases": [
+    "horsehead_cruise",
+    "horsehead_approach",
+    "horsehead_flyby"
+   ],
+   "body": "Horsehead Nebula",
+   "parent": "Milky Way",
+   "waypoints": [
+    "太阳系",
+    "比邻星",
+    "猎户座大星云",
+    "马头星云",
+    "礁湖星云",
+    "鹰状星云",
+    "欧米伽星团",
+    "银河系中心",
+    "银河系",
+    "仙女座星系",
+    "大麦哲伦云",
+    "小麦哲伦云"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "lagoon",
+   "file": "lagoon.se",
+   "duration": 38.2398,
+   "record_dur": 42.2398,
+   "start": 622.9191,
+   "end": 661.1589,
+   "nav": "galaxy",
+   "target": "礁湖星云",
+   "phases": [
+    "lagoon_cruise",
+    "lagoon_approach",
+    "lagoon_flyby"
+   ],
+   "body": "M 8",
+   "parent": "Milky Way",
+   "waypoints": [
+    "太阳系",
+    "比邻星",
+    "猎户座大星云",
+    "马头星云",
+    "礁湖星云",
+    "鹰状星云",
+    "欧米伽星团",
+    "银河系中心",
+    "银河系",
+    "仙女座星系",
+    "大麦哲伦云",
+    "小麦哲伦云"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "eagle",
+   "file": "eagle.se",
+   "duration": 39.7189,
+   "record_dur": 43.7189,
+   "start": 661.1589,
+   "end": 700.8779,
+   "nav": "galaxy",
+   "target": "鹰状星云",
+   "phases": [
+    "eagle_cruise",
+    "eagle_approach",
+    "eagle_flyby"
+   ],
+   "body": "M 16",
+   "parent": "Milky Way",
+   "waypoints": [
+    "太阳系",
+    "比邻星",
+    "猎户座大星云",
+    "马头星云",
+    "礁湖星云",
+    "鹰状星云",
+    "欧米伽星团",
+    "银河系中心",
+    "银河系",
+    "仙女座星系",
+    "大麦哲伦云",
+    "小麦哲伦云"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "omega",
+   "file": "omega.se",
+   "duration": 40.8902,
+   "record_dur": 44.8902,
+   "start": 700.8779,
+   "end": 741.768,
+   "nav": "galaxy",
+   "target": "欧米伽星团",
+   "phases": [
+    "omega_cruise",
+    "omega_approach",
+    "omega_flyby"
+   ],
+   "body": "NGC 5139",
+   "parent": "Milky Way",
+   "waypoints": [
+    "太阳系",
+    "比邻星",
+    "猎户座大星云",
+    "马头星云",
+    "礁湖星云",
+    "鹰状星云",
+    "欧米伽星团",
+    "银河系中心",
+    "银河系",
+    "仙女座星系",
+    "大麦哲伦云",
+    "小麦哲伦云"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "galcenter",
+   "file": "galcenter.se",
+   "duration": 40.9665,
+   "record_dur": 44.9665,
+   "start": 741.768,
+   "end": 782.7346,
+   "nav": "galaxy",
+   "target": "银河系中心",
+   "phases": [
+    "galcenter_cruise",
+    "galcenter_approach",
+    "galcenter_flyby"
+   ],
+   "body": "Milky Way Central Black Hole",
+   "parent": "Milky Way",
+   "waypoints": [
+    "太阳系",
+    "比邻星",
+    "猎户座大星云",
+    "马头星云",
+    "礁湖星云",
+    "鹰状星云",
+    "欧米伽星团",
+    "银河系中心",
+    "银河系",
+    "仙女座星系",
+    "大麦哲伦云",
+    "小麦哲伦云"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 1.0
+  },
+  {
+   "key": "mw_recede",
+   "file": "mw_recede.se",
+   "duration": 55.0,
+   "record_dur": 59.0,
+   "start": 782.7346,
+   "end": 837.7346,
+   "nav": "galaxy",
+   "target": "银河系",
+   "phases": [
+    "mw_recede"
+   ],
+   "body": "Milky Way",
+   "parent": "Milky Way",
+   "waypoints": [
+    "银河系",
+    "仙女座星系",
+    "大麦哲伦云",
+    "小麦哲伦云"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  },
+  {
+   "key": "uni_a",
+   "file": "uni_a.se",
+   "duration": 45.0,
+   "record_dur": 49.0,
+   "start": 837.7346,
+   "end": 882.7346,
+   "nav": "off",
+   "target": "可观测宇宙",
+   "phases": [
+    "universe_recede"
+   ],
+   "body": "Milky Way",
+   "parent": "Milky Way",
+   "waypoints": [
+    "银河系",
+    "仙女座星系",
+    "大麦哲伦云",
+    "小麦哲伦云"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 1.0
+  },
+  {
+   "key": "uni_b",
+   "file": "uni_b.se",
+   "duration": 94.0,
+   "record_dur": 98.0,
+   "start": 882.7346,
+   "end": 976.7346,
+   "nav": "off",
+   "target": "可观测宇宙",
+   "phases": [
+    "universe_recede"
+   ],
+   "body": "Milky Way",
+   "parent": "Milky Way",
+   "waypoints": [
+    "银河系"
+   ],
+   "unified_extras": {
+    "LensFlareBright": 0.7,
+    "PseudoFlareBright": 0.7,
+    "PointFlareBright": 1.0,
+    "BloomBright": 0.3,
+    "ExposureComp": -0.45,
+    "DSOBrightness": 1.05,
+    "GalaxyMagnLimit": 8.5,
+    "NebulaMagnLimit": 7.5,
+    "ClusterMagnLimit": 8,
+    "StarMagnLimit": 7,
+    "PointOverbright": 1.0,
+    "LabelsSize": 1.2
+   },
+   "orbit_settings": {
+    "Planets": true,
+    "Moons": true,
+    "DwarfPlanets": false,
+    "Asteroids": false,
+    "Comets": false,
+    "Suns": false,
+    "Barycenters": false,
+    "DwarfMoons": false,
+    "Ships": false
+   },
+   "dissolve_next_s": 0.0
+  }
+ ],
+ "nav": {
+  "bodies": {
+   "solar": {
+    "地球": [
+     0.62885,
+     0.52624
+    ],
+    "火星": [
+     0.66273,
+     0.53847
+    ],
+    "木星": [
+     0.76198,
+     0.46069
+    ],
+    "土星": [
+     0.81243,
+     0.53538
+    ],
+    "天王星": [
+     0.79848,
+     0.27603
+    ],
+    "海王星": [
+     0.70769,
+     0.14051
+    ],
+    "冥王星": [
+     0.91194,
+     0.5
+    ]
+   },
+   "solar_sun": [
+    0.5,
+    0.5
+   ],
+   "galaxy": {
+    "比邻星": [
+     0.31766,
+     0.50001
+    ],
+    "猎户座大星云": [
+     0.32031,
+     0.50274
+    ],
+    "马头星云": [
+     0.32038,
+     0.50286
+    ],
+    "礁湖星云": [
+     0.32645,
+     0.50402
+    ],
+    "鹰状星云": [
+     0.33429,
+     0.50018
+    ],
+    "欧米伽星团": [
+     0.36655,
+     0.52299
+    ],
+    "银河系中心": [
+     0.5,
+     0.5
+    ]
+   },
+   "galaxy_sun": [
+    0.31765,
+    0.5
+   ],
+   "galaxy_centre": [
+    0.5,
+    0.5
+   ]
+  },
+  "note": "ship xy in timeline_v9 nav_ship_xy, same projection; HUD must not use hand NAV_XY"
+ },
+ "unified_extras": {
+  "LensFlareBright": 0.7,
+  "PseudoFlareBright": 0.7,
+  "PointFlareBright": 1.0,
+  "BloomBright": 0.3,
+  "ExposureComp": -0.45,
+  "DSOBrightness": 1.05,
+  "GalaxyMagnLimit": 8.5,
+  "NebulaMagnLimit": 7.5,
+  "ClusterMagnLimit": 8,
+  "StarMagnLimit": 7,
+  "PointOverbright": 1.0,
+  "LabelsSize": 1.2
+ },
+ "orbit_settings": {
+  "Planets": true,
+  "Moons": true,
+  "DwarfPlanets": false,
+  "Asteroids": false,
+  "Comets": false,
+  "Suns": false,
+  "Barycenters": false,
+  "DwarfMoons": false,
+  "Ships": false
+ }
+}

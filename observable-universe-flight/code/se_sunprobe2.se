@@ -1,0 +1,62 @@
+StartTime
+TimeScale 1
+PauseMusic
+FOV 45
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Vectors
+Show Markers
+Show Labels
+Set LabelsSize 1.3
+Set MarkersSize 1.2
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons false
+Set ShowLabelsSuns true
+Set ShowLabelsStars false
+Set ShowLabelsDwarfPlanets false
+Set ShowLabelsDwarfMoons false
+Set ShowLabelsAsteroids false
+Set ShowLabelsComets false
+Set ShowLabelsBarycenters false
+Set ShowLabelsClusters false
+Set ShowLabelsNebulae false
+Set ShowLabelsGalaxies false
+Set ShowConstelLabels false
+Set ShowOrbitsPlanets true
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+
+
+SplinePath "probe2" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 18
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (1, 0, 0, 0)
+SplineData {
+(0.00, 2.718793451285e-08, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(2.90, 2.718793451285e-08, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0.00000000, 0.70710678, 0.00000000, 0.0)
+(3.00, -2.718793451285e-08, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0.00000000, -0.70710678, -0.00000000, 0.0)
+(5.90, -2.718793451285e-08, 0.000000000000e+00, 0.000000000000e+00, 0.70710678, 0.00000000, -0.70710678, -0.00000000, 0.0)
+(6.00, 0.000000000000e+00, 2.718793451285e-08, 0.000000000000e+00, nan, nan, nan, nan, 0.0)
+(8.90, 0.000000000000e+00, 2.718793451285e-08, 0.000000000000e+00, nan, nan, nan, nan, 0.0)
+(9.00, 0.000000000000e+00, -2.718793451285e-08, 0.000000000000e+00, 0.70710678, 0.70710678, 0.00000000, 0.00000000, 0.0)
+(11.90, 0.000000000000e+00, -2.718793451285e-08, 0.000000000000e+00, 0.70710678, 0.70710678, 0.00000000, 0.00000000, 0.0)
+(12.00, 0.000000000000e+00, 0.000000000000e+00, 2.718793451285e-08, 1.00000000, 0.00000000, 0.00000000, 0.00000000, 0.0)
+(14.90, 0.000000000000e+00, 0.000000000000e+00, 2.718793451285e-08, 1.00000000, 0.00000000, 0.00000000, 0.00000000, 0.0)
+(15.00, 0.000000000000e+00, 0.000000000000e+00, -2.718793451285e-08, nan, nan, nan, nan, 0.0)
+(17.90, 0.000000000000e+00, 0.000000000000e+00, -2.718793451285e-08, nan, nan, nan, nan, 0.0)
+}
+}
+Select "probe2"
+Goto { Time 0 }
+PlaySplinePath "probe2"
+Wait 18

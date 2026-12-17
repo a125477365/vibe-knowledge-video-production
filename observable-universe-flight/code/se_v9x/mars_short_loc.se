@@ -1,0 +1,40 @@
+Date "1982.03.31 00:00:00"
+StopTime
+PauseMusic
+FOV 45
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Vectors
+Show Markers
+Show Labels
+Set LabelsSize 1.2
+Set ExposureComp 0
+Set DSOBrightness 1
+Hide Orbits
+Set ShowLabelsWaypoints true
+ClearWaypoints
+Waypoint "火星" { Parent "Mars" Pos (0, 0, 0) Label true Visible true LabelColor (0.6, 1.0, 0.6, 1.0) }
+Waypoint "太阳" { Parent "Sol" Pos (0, 0, 0) Label true Visible true LabelColor (1.0, 0.9, 0.4, 1.0) }
+Wait 4
+ClearSplinePaths
+SplinePath "mars_short_loc" {
+Body "Sol"
+Parent "Milky Way"
+SyncRot false
+Duration 12.0
+PosSpline "Catmull-Rom"
+RotSpline "Slerp"
+StereoSpline "Catmull-Rom"
+FollowQuat (1, 0, 0, 0)
+SplineData {
+(0.0, -1.382168045515e-06, -4.227591035550e-07, -7.799050645306e-06, 0.99580271, -0.02655647, 0.08755719, 0.00233501, 0.0)
+(4.0, -1.382168045515e-06, -4.227591035550e-07, -7.799050645306e-06, 0.99580271, -0.02655647, 0.08755719, 0.00233501, 0.0)
+(8.0, -1.382168045515e-06, -4.227591035550e-07, -7.799050645306e-06, 0.99580271, -0.02655647, 0.08755719, 0.00233501, 0.0)
+(12.0, -1.382168045515e-06, -4.227591035550e-07, -7.799050645306e-06, 0.99580271, -0.02655647, 0.08755719, 0.00233501, 0.0)
+}
+}
+Select "mars_short_loc"
+Goto { Time 0 }
+PlaySplinePath "mars_short_loc"
+Wait 12

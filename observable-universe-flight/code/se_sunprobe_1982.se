@@ -1,0 +1,655 @@
+StartTime
+Date "1982.03.31 00:00:00"
+TimeScale 1
+PauseMusic
+FOV 45
+HideAllDialogs
+HideAllToolbars
+Hide SelPointer
+Hide Vectors
+Show Markers
+Show Labels
+Set LabelsSize 1.3
+Set MarkersSize 1.2
+Set ShowLabelsPlanets true
+Set ShowLabelsMoons false
+Set ShowLabelsSuns true
+Set ShowLabelsStars false
+Set ShowLabelsDwarfPlanets false
+Set ShowLabelsDwarfMoons false
+Set ShowLabelsAsteroids false
+Set ShowLabelsComets false
+Set ShowLabelsBarycenters false
+Set ShowLabelsClusters false
+Set ShowLabelsNebulae true
+Set ShowLabelsGalaxies true
+Set ShowConstelLabels false
+Set ShowOrbitsPlanets true
+Set ShowOrbitsMoons false
+Set ShowOrbitsDwarfPlanets false
+Set ShowOrbitsAsteroids false
+Set ShowOrbitsComets false
+Set ShowOrbitsSuns false
+Set ShowOrbitsBarycenters false
+
+Set ShowLabelsMoons true
+Set ShowOrbitsMoons true
+Set LensFlareBright 1.2
+Set PseudoFlareBright 1.2
+Set PointFlareBright 1.5
+Set BloomBright 0.4
+Set ExposureComp 0.0
+ClearWaypoints
+Set ShowLabelsWaypoints true
+Waypoint "太阳" { Parent "Sol" Pos (0, 0, 0) Label true Visible true LabelColor (1.0, 0.9, 0.4, 1.0) }
+Waypoint "地球" { Parent "Earth" Pos (0, 0, 0) Label true Visible true LabelColor (0.6, 0.9, 1.0, 1.0) }
+
+
+SplinePath "probe82_00" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.00000000, 0.00000000, 0.70710678, 0.70710678)
+SplineData {
+(0.000, 0.000000000000e+00, 1.359396725643e-08, 0.000000000000e+00, 0.00000000, 0.00000000, 0.70710678, 0.70710678, 0.0)
+(0.500, 0.000000000000e+00, 1.359396725643e-08, 0.000000000000e+00, 0.00000000, 0.00000000, 0.70710678, 0.70710678, 0.0)
+(1.000, 0.000000000000e+00, 1.359396725643e-08, 0.000000000000e+00, 0.00000000, 0.00000000, 0.70710678, 0.70710678, 0.0)
+}
+}
+Select "probe82_00"
+Goto { Time 0 }
+PlaySplinePath "probe82_00"
+Wait 1.05
+SplinePath "probe82_01" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (-0.10656350, -0.08354192, 0.61128713, 0.77973907)
+SplineData {
+(0.000, -3.542092938968e-09, 1.271693711085e-08, 3.244847284415e-09, -0.10656350, -0.08354192, 0.61128713, 0.77973907, 0.0)
+(0.500, -3.542092938968e-09, 1.271693711085e-08, 3.244847284415e-09, -0.10656350, -0.08354192, 0.61128713, 0.77973907, 0.0)
+(1.000, -3.542092938968e-09, 1.271693711085e-08, 3.244847284415e-09, -0.10656350, -0.08354192, 0.61128713, 0.77973907, 0.0)
+}
+}
+Select "probe82_01"
+Goto { Time 0 }
+PlaySplinePath "probe82_01"
+Wait 1.05
+SplinePath "probe82_02" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.01244784, 0.02126146, 0.86271513, 0.50508971)
+SplineData {
+(0.000, 5.839393730047e-10, 1.183990696527e-08, -6.653687972176e-09, 0.01244784, 0.02126146, 0.86271513, 0.50508971, 0.0)
+(0.500, 5.839393730047e-10, 1.183990696527e-08, -6.653687972176e-09, 0.01244784, 0.02126146, 0.86271513, 0.50508971, 0.0)
+(1.000, 5.839393730047e-10, 1.183990696527e-08, -6.653687972176e-09, 0.01244784, 0.02126146, 0.86271513, 0.50508971, 0.0)
+}
+}
+Select "probe82_02"
+Goto { Time 0 }
+PlaySplinePath "probe82_02"
+Wait 1.05
+SplinePath "probe82_03" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.17851191, 0.10729041, 0.50384588, 0.83830877)
+SplineData {
+(0.000, 4.890700961697e-09, 1.096287681970e-08, 6.379053355174e-09, 0.17851191, 0.10729041, 0.50384588, 0.83830877, 0.0)
+(0.500, 4.890700961697e-09, 1.096287681970e-08, 6.379053355174e-09, 0.17851191, 0.10729041, 0.50384588, 0.83830877, 0.0)
+(1.000, 4.890700961697e-09, 1.096287681970e-08, 6.379053355174e-09, 0.17851191, 0.10729041, 0.50384588, 0.83830877, 0.0)
+}
+}
+Select "probe82_03"
+Goto { Time 0 }
+PlaySplinePath "probe82_03"
+Wait 1.05
+SplinePath "probe82_04" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (-0.23633234, -0.26575061, 0.69840433, 0.62109180)
+SplineData {
+(0.000, -8.975037762662e-09, 1.008584667412e-08, -1.587557807973e-09, -0.23633234, -0.26575061, 0.69840433, 0.62109180, 0.0)
+(0.500, -8.975037762662e-09, 1.008584667412e-08, -1.587557807973e-09, -0.23633234, -0.26575061, 0.69840433, 0.62109180, 0.0)
+(1.000, -8.975037762662e-09, 1.008584667412e-08, -1.587557807973e-09, -0.23633234, -0.26575061, 0.69840433, 0.62109180, 0.0)
+}
+}
+Select "probe82_04"
+Goto { Time 0 }
+PlaySplinePath "probe82_04"
+Wait 1.05
+SplinePath "probe82_05" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.19935555, 0.30265152, 0.77833787, 0.51268858)
+SplineData {
+(0.000, 8.437284794732e-09, 9.208816528546e-09, -5.367109949025e-09, 0.19935555, 0.30265152, 0.77833787, 0.51268858, 0.0)
+(0.500, 8.437284794732e-09, 9.208816528546e-09, -5.367109949025e-09, 0.19935555, 0.30265152, 0.77833787, 0.51268858, 0.0)
+(1.000, 8.437284794732e-09, 9.208816528546e-09, -5.367109949025e-09, 0.19935555, 0.30265152, 0.77833787, 0.51268858, 0.0)
+}
+}
+Select "probe82_05"
+Goto { Time 0 }
+PlaySplinePath "probe82_05"
+Wait 1.05
+SplinePath "probe82_06" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (-0.15095786, -0.05533929, 0.33971139, 0.92668520)
+SplineData {
+(0.000, -2.788508937308e-09, 8.331786382970e-09, 1.037311425484e-08, -0.15095786, -0.05533929, 0.33971139, 0.92668520, 0.0)
+(0.500, -2.788508937308e-09, 8.331786382970e-09, 1.037311425484e-08, -0.15095786, -0.05533929, 0.33971139, 0.92668520, 0.0)
+(1.000, -2.788508937308e-09, 8.331786382970e-09, 1.037311425484e-08, -0.15095786, -0.05533929, 0.33971139, 0.92668520, 0.0)
+}
+}
+Select "probe82_06"
+Goto { Time 0 }
+PlaySplinePath "probe82_06"
+Wait 1.05
+SplinePath "probe82_07" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (-0.10828165, -0.28143089, 0.88985941, 0.34237695)
+SplineData {
+(0.000, -5.239411264637e-09, 7.454756237395e-09, -1.008816756452e-08, -0.10828165, -0.28143089, 0.88985941, 0.34237695, 0.0)
+(0.500, -5.239411264637e-09, 7.454756237395e-09, -1.008816756452e-08, -0.10828165, -0.28143089, 0.88985941, 0.34237695, 0.0)
+(1.000, -5.239411264637e-09, 7.454756237395e-09, -1.008816756452e-08, -0.10828165, -0.28143089, 0.88985941, 0.34237695, 0.0)
+}
+}
+Select "probe82_07"
+Goto { Time 0 }
+PlaySplinePath "probe82_07"
+Wait 1.05
+SplinePath "probe82_08" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.40020366, 0.29360253, 0.51351169, 0.69995738)
+SplineData {
+(0.000, 1.117474448578e-08, 6.577726091819e-09, 4.080998763440e-09, 0.40020366, 0.29360253, 0.51351169, 0.69995738, 0.0)
+(0.500, 1.117474448578e-08, 6.577726091819e-09, 4.080998763440e-09, 0.40020366, 0.29360253, 0.51351169, 0.69995738, 0.0)
+(1.000, 1.117474448578e-08, 6.577726091819e-09, 4.080998763440e-09, 0.40020366, 0.29360253, 0.51351169, 0.69995738, 0.0)
+}
+}
+Select "probe82_08"
+Goto { Time 0 }
+PlaySplinePath "probe82_08"
+Wait 1.05
+SplinePath "probe82_09" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (-0.43142542, -0.30059508, 0.48626111, 0.69790031)
+SplineData {
+(0.000, -1.140726351467e-08, 5.700695946243e-09, 4.708752552857e-09, -0.43142542, -0.30059508, 0.48626111, 0.69790031, 0.0)
+(0.500, -1.140726351467e-08, 5.700695946243e-09, 4.708752552857e-09, -0.43142542, -0.30059508, 0.48626111, 0.69790031, 0.0)
+(1.000, -1.140726351467e-08, 5.700695946243e-09, 4.708752552857e-09, -0.43142542, -0.30059508, 0.48626111, 0.69790031, 0.0)
+}
+}
+Select "probe82_09"
+Goto { Time 0 }
+PlaySplinePath "probe82_09"
+Wait 1.05
+SplinePath "probe82_10" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.11291891, 0.39204954, 0.87732270, 0.25268828)
+SplineData {
+(0.000, 5.386817378524e-09, 4.823665800667e-09, -1.151131584758e-08, 0.11291891, 0.39204954, 0.87732270, 0.25268828, 0.0)
+(0.500, 5.386817378524e-09, 4.823665800667e-09, -1.151131584758e-08, 0.11291891, 0.39204954, 0.87732270, 0.25268828, 0.0)
+(1.000, 5.386817378524e-09, 4.823665800667e-09, -1.151131584758e-08, 0.11291891, 0.39204954, 0.87732270, 0.25268828, 0.0)
+}
+}
+Select "probe82_10"
+Goto { Time 0 }
+PlaySplinePath "probe82_10"
+Wait 1.05
+SplinePath "probe82_11" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.97777300, -0.14505871, 0.14974775, 0.02221601)
+SplineData {
+(0.000, 3.893221963048e-09, 3.946635655091e-09, 1.241220510309e-08, 0.97777300, -0.14505871, 0.14974775, 0.02221601, 0.0)
+(0.500, 3.893221963048e-09, 3.946635655091e-09, 1.241220510309e-08, 0.97777300, -0.14505871, 0.14974775, 0.02221601, 0.0)
+(1.000, 3.893221963048e-09, 3.946635655091e-09, 1.241220510309e-08, 0.97777300, -0.14505871, 0.14974775, 0.02221601, 0.0)
+}
+}
+Select "probe82_11"
+Goto { Time 0 }
+PlaySplinePath "probe82_11"
+Wait 1.05
+SplinePath "probe82_12" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (-0.30788258, -0.52518507, 0.68440434, 0.40122270)
+SplineData {
+(0.000, -1.145787506355e-08, 3.069605509515e-09, -6.640072801778e-09, -0.30788258, -0.52518507, 0.68440434, 0.40122270, 0.0)
+(0.500, -1.145787506355e-08, 3.069605509515e-09, -6.640072801778e-09, -0.30788258, -0.52518507, 0.68440434, 0.40122270, 0.0)
+(1.000, -1.145787506355e-08, 3.069605509515e-09, -6.640072801778e-09, -0.30788258, -0.52518507, 0.68440434, 0.40122270, 0.0)
+}
+}
+Select "probe82_12"
+Goto { Time 0 }
+PlaySplinePath "probe82_12"
+Wait 1.05
+SplinePath "probe82_13" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.40559415, 0.50296539, 0.59412109, 0.47910263)
+SplineData {
+(0.000, 1.310306408989e-08, 2.192575363940e-09, -2.880671883178e-09, 0.40559415, 0.50296539, 0.59412109, 0.47910263, 0.0)
+(0.500, 1.310306408989e-08, 2.192575363940e-09, -2.880671883178e-09, 0.40559415, 0.50296539, 0.59412109, 0.47910263, 0.0)
+(1.000, 1.310306408989e-08, 2.192575363940e-09, -2.880671883178e-09, 0.40559415, 0.50296539, 0.59412109, 0.47910263, 0.0)
+}
+}
+Select "probe82_13"
+Goto { Time 0 }
+PlaySplinePath "probe82_13"
+Wait 1.05
+SplinePath "probe82_14" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.61477721, 0.19672916, -0.23277944, -0.72743409)
+SplineData {
+(0.000, -7.781594406759e-09, 1.315545218364e-09, 1.106851729167e-08, 0.61477721, 0.19672916, -0.23277944, -0.72743409, 0.0)
+(0.500, -7.781594406759e-09, 1.315545218364e-09, 1.106851729167e-08, 0.61477721, 0.19672916, -0.23277944, -0.72743409, 0.0)
+(1.000, -7.781594406759e-09, 1.315545218364e-09, 1.106851729167e-08, 0.61477721, 0.19672916, -0.23277944, -0.72743409, 0.0)
+}
+}
+Select "probe82_14"
+Goto { Time 0 }
+PlaySplinePath "probe82_14"
+Wait 1.05
+SplinePath "probe82_15" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (-0.06438058, 0.00103867, 0.99779503, 0.01609766)
+SplineData {
+(0.000, -1.746060939190e-09, 4.385150727879e-10, -1.347423175904e-08, -0.06438058, 0.00103867, 0.99779503, 0.01609766, 0.0)
+(0.500, -1.746060939190e-09, 4.385150727879e-10, -1.347423175904e-08, -0.06438058, 0.00103867, 0.99779503, 0.01609766, 0.0)
+(1.000, -1.746060939190e-09, 4.385150727879e-10, -1.347423175904e-08, -0.06438058, 0.00103867, 0.99779503, 0.01609766, 0.0)
+}
+}
+Select "probe82_15"
+Goto { Time 0 }
+PlaySplinePath "probe82_15"
+Wait 1.05
+SplinePath "probe82_16" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.65449326, 0.30450642, 0.29192472, 0.62745069)
+SplineData {
+(0.000, 1.038920377165e-08, -4.385150727879e-10, 8.756031937519e-09, 0.65449326, 0.30450642, 0.29192472, 0.62745069, 0.0)
+(0.500, 1.038920377165e-08, -4.385150727879e-10, 8.756031937519e-09, 0.65449326, 0.30450642, 0.29192472, 0.62745069, 0.0)
+(1.000, 1.038920377165e-08, -4.385150727879e-10, 8.756031937519e-09, 0.65449326, 0.30450642, 0.29192472, 0.62745069, 0.0)
+}
+}
+Select "probe82_16"
+Goto { Time 0 }
+PlaySplinePath "probe82_16"
+Wait 1.05
+SplinePath "probe82_17" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.53431337, 0.51277411, -0.46529643, -0.48484138)
+SplineData {
+(0.000, -1.351860807580e-08, -1.315545218364e-09, 5.590368862151e-10, 0.53431337, 0.51277411, -0.46529643, -0.48484138, 0.0)
+(0.500, -1.351860807580e-08, -1.315545218364e-09, 5.590368862151e-10, 0.53431337, 0.51277411, -0.46529643, -0.48484138, 0.0)
+(1.000, -1.351860807580e-08, -1.315545218364e-09, 5.590368862151e-10, 0.53431337, 0.51277411, -0.46529643, -0.48484138, 0.0)
+}
+}
+Select "probe82_17"
+Goto { Time 0 }
+PlaySplinePath "probe82_17"
+Wait 1.05
+SplinePath "probe82_18" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.30500924, 0.72062743, 0.57338321, 0.24268737)
+SplineData {
+(0.000, 9.509642293995e-09, -2.192575363940e-09, -9.463364226451e-09, 0.30500924, 0.72062743, 0.57338321, 0.24268737, 0.0)
+(0.500, 9.509642293995e-09, -2.192575363940e-09, -9.463364226451e-09, 0.30500924, 0.72062743, 0.57338321, 0.24268737, 0.0)
+(1.000, 9.509642293995e-09, -2.192575363940e-09, -9.463364226451e-09, 0.30500924, 0.72062743, 0.57338321, 0.24268737, 0.0)
+}
+}
+Select "probe82_18"
+Goto { Time 0 }
+PlaySplinePath "probe82_18"
+Wait 1.05
+SplinePath "probe82_19" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.99325691, 0.11360905, -0.02295224, 0.00262528)
+SplineData {
+(0.000, -6.117070729356e-10, -3.069605509515e-09, 1.322872942658e-08, 0.99325691, 0.11360905, -0.02295224, 0.00262528, 0.0)
+(0.500, -6.117070729356e-10, -3.069605509515e-09, 1.322872942658e-08, 0.99325691, 0.11360905, -0.02295224, 0.00262528, 0.0)
+(1.000, -6.117070729356e-10, -3.069605509515e-09, 1.322872942658e-08, 0.99325691, 0.11360905, -0.02295224, 0.00262528, 0.0)
+}
+}
+Select "probe82_19"
+Goto { Time 0 }
+PlaySplinePath "probe82_19"
+Wait 1.05
+SplinePath "probe82_20" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.30774140, 0.78694255, -0.49807490, -0.19477694)
+SplineData {
+(0.000, -8.334638820991e-09, -3.946635655091e-09, -9.987682839296e-09, 0.30774140, 0.78694255, -0.49807490, -0.19477694, 0.0)
+(0.500, -8.334638820991e-09, -3.946635655091e-09, -9.987682839296e-09, 0.30774140, 0.78694255, -0.49807490, -0.19477694, 0.0)
+(1.000, -8.334638820991e-09, -3.946635655091e-09, -9.987682839296e-09, 0.30774140, 0.78694255, -0.49807490, -0.19477694, 0.0)
+}
+}
+Select "probe82_20"
+Goto { Time 0 }
+PlaySplinePath "probe82_20"
+Wait 1.05
+SplinePath "probe82_21" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.61783576, 0.54506274, 0.37492896, 0.42498689)
+SplineData {
+(0.000, 1.259587208139e-08, -4.823665800667e-09, 1.694756773530e-09, 0.61783576, 0.54506274, 0.37492896, 0.42498689, 0.0)
+(0.500, 1.259587208139e-08, -4.823665800667e-09, 1.694756773530e-09, 0.61783576, 0.54506274, 0.37492896, 0.42498689, 0.0)
+(1.000, 1.259587208139e-08, -4.823665800667e-09, 1.694756773530e-09, 0.61783576, 0.54506274, 0.37492896, 0.42498689, 0.0)
+}
+}
+Select "probe82_21"
+Goto { Time 0 }
+PlaySplinePath "probe82_21"
+Wait 1.05
+SplinePath "probe82_22" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.75219491, 0.42357399, -0.24767304, -0.43982493)
+SplineData {
+(0.000, -1.013013725853e-08, -5.700695946243e-09, 7.048285651180e-09, 0.75219491, 0.42357399, -0.24767304, -0.43982493, 0.0)
+(0.500, -1.013013725853e-08, -5.700695946243e-09, 7.048285651180e-09, 0.75219491, 0.42357399, -0.24767304, -0.43982493, 0.0)
+(1.000, -1.013013725853e-08, -5.700695946243e-09, 7.048285651180e-09, 0.75219491, 0.42357399, -0.24767304, -0.43982493, 0.0)
+}
+}
+Select "probe82_22"
+Goto { Time 0 }
+PlaySplinePath "probe82_22"
+Wait 1.05
+SplinePath "probe82_23" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.26555802, 0.94562310, 0.18082374, 0.05078048)
+SplineData {
+(0.000, 2.611085504307e-09, -6.577726091819e-09, -1.160653685295e-08, 0.26555802, 0.94562310, 0.18082374, 0.05078048, 0.0)
+(0.500, 2.611085504307e-09, -6.577726091819e-09, -1.160653685295e-08, 0.26555802, 0.94562310, 0.18082374, 0.05078048, 0.0)
+(1.000, 2.611085504307e-09, -6.577726091819e-09, -1.160653685295e-08, 0.26555802, 0.94562310, 0.18082374, 0.05078048, 0.0)
+}
+}
+Select "probe82_23"
+Goto { Time 0 }
+PlaySplinePath "probe82_23"
+Wait 1.05
+SplinePath "probe82_24" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.88042516, 0.35112552, 0.11805515, 0.29601585)
+SplineData {
+(0.000, 5.651758244464e-09, -7.454756237395e-09, 9.863071730243e-09, 0.88042516, 0.35112552, 0.11805515, 0.29601585, 0.0)
+(0.500, 5.651758244464e-09, -7.454756237395e-09, 9.863071730243e-09, 0.88042516, 0.35112552, 0.11805515, 0.29601585, 0.0)
+(1.000, 5.651758244464e-09, -7.454756237395e-09, 9.863071730243e-09, 0.88042516, 0.35112552, 0.11805515, 0.29601585, 0.0)
+}
+}
+Select "probe82_24"
+Goto { Time 0 }
+PlaySplinePath "probe82_24"
+Wait 1.05
+SplinePath "probe82_25" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.55668530, 0.71119058, -0.33806255, -0.26461887)
+SplineData {
+(0.000, -1.023323678985e-08, -8.331786382970e-09, -3.264681644528e-09, 0.55668530, 0.71119058, -0.33806255, -0.26461887, 0.0)
+(0.500, -1.023323678985e-08, -8.331786382970e-09, -3.264681644528e-09, 0.55668530, 0.71119058, -0.33806255, -0.26461887, 0.0)
+(1.000, -1.023323678985e-08, -8.331786382970e-09, -3.264681644528e-09, 0.55668530, 0.71119058, -0.33806255, -0.26461887, 0.0)
+}
+}
+Select "probe82_25"
+Goto { Time 0 }
+PlaySplinePath "probe82_25"
+Wait 1.05
+SplinePath "probe82_26" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.54403934, 0.74839959, 0.30685671, 0.22306549)
+SplineData {
+(0.000, 9.077622831258e-09, -9.208816528546e-09, -4.194091993001e-09, 0.54403934, 0.74839959, 0.30685671, 0.22306549, 0.0)
+(0.500, 9.077622831258e-09, -9.208816528546e-09, -4.194091993001e-09, 0.54403934, 0.74839959, 0.30685671, 0.22306549, 0.0)
+(1.000, 9.077622831258e-09, -9.208816528546e-09, -4.194091993001e-09, 0.54403934, 0.74839959, 0.30685671, 0.22306549, 0.0)
+}
+}
+Select "probe82_26"
+Goto { Time 0 }
+PlaySplinePath "probe82_26"
+Wait 1.05
+SplinePath "probe82_27" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.88694053, 0.43061702, -0.07295948, -0.15027441)
+SplineData {
+(0.000, -3.518701473220e-09, -1.008584667412e-08, 8.407757285818e-09, 0.88694053, 0.43061702, -0.07295948, -0.15027441, 0.0)
+(0.500, -3.518701473220e-09, -1.008584667412e-08, 8.407757285818e-09, 0.88694053, 0.43061702, -0.07295948, -0.15027441, 0.0)
+(1.000, -3.518701473220e-09, -1.008584667412e-08, 8.407757285818e-09, 0.88694053, 0.43061702, -0.07295948, -0.15027441, 0.0)
+}
+}
+Select "probe82_27"
+Goto { Time 0 }
+PlaySplinePath "probe82_27"
+Wait 1.05
+SplinePath "probe82_28" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.46747567, 0.87564115, -0.10702528, -0.05713724)
+SplineData {
+(0.000, -2.720518025513e-09, -1.096287681970e-08, -7.563733157493e-09, 0.46747567, 0.87564115, -0.10702528, -0.05713724, 0.0)
+(0.500, -2.720518025513e-09, -1.096287681970e-08, -7.563733157493e-09, 0.46747567, 0.87564115, -0.10702528, -0.05713724, 0.0)
+(1.000, -2.720518025513e-09, -1.096287681970e-08, -7.563733157493e-09, 0.46747567, 0.87564115, -0.10702528, -0.05713724, 0.0)
+}
+}
+Select "probe82_28"
+Goto { Time 0 }
+PlaySplinePath "probe82_28"
+Wait 1.05
+SplinePath "probe82_29" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.76284790, 0.60447545, 0.14253469, 0.17987875)
+SplineData {
+(0.000, 5.912412699363e-09, -1.183990696527e-08, 3.107398412633e-09, 0.76284790, 0.60447545, 0.14253469, 0.17987875, 0.0)
+(0.500, 5.912412699363e-09, -1.183990696527e-08, 3.107398412633e-09, 0.76284790, 0.60447545, 0.14253469, 0.17987875, 0.0)
+(1.000, 5.912412699363e-09, -1.183990696527e-08, 3.107398412633e-09, 0.76284790, 0.60447545, 0.14253469, 0.17987875, 0.0)
+}
+}
+Select "probe82_29"
+Goto { Time 0 }
+PlaySplinePath "probe82_29"
+Wait 1.05
+SplinePath "probe82_30" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.72697583, 0.66419652, -0.11750652, -0.12861314)
+SplineData {
+(0.000, -4.645026023598e-09, -1.271693711085e-08, 1.224413952699e-09, 0.72697583, 0.66419652, -0.11750652, -0.12861314, 0.0)
+(0.500, -4.645026023598e-09, -1.271693711085e-08, 1.224413952699e-09, 0.72697583, 0.66419652, -0.11750652, -0.12861314, 0.0)
+(1.000, -4.645026023598e-09, -1.271693711085e-08, 1.224413952699e-09, 0.72697583, 0.66419652, -0.11750652, -0.12861314, 0.0)
+}
+}
+Select "probe82_30"
+Goto { Time 0 }
+PlaySplinePath "probe82_30"
+Wait 1.05
+SplinePath "probe82_31" {
+Body "Jupiter"
+Parent "Sol"
+SyncRot false
+Duration 1.00
+PosSpline "Linear"
+RotSpline "Slerp"
+StereoSpline "Linear"
+FollowQuat (0.70710678, 0.70710678, 0.00000000, 0.00000000)
+SplineData {
+(0.000, 0.000000000000e+00, -1.359396725643e-08, -0.000000000000e+00, 0.70710678, 0.70710678, 0.00000000, 0.00000000, 0.0)
+(0.500, 0.000000000000e+00, -1.359396725643e-08, -0.000000000000e+00, 0.70710678, 0.70710678, 0.00000000, 0.00000000, 0.0)
+(1.000, 0.000000000000e+00, -1.359396725643e-08, -0.000000000000e+00, 0.70710678, 0.70710678, 0.00000000, 0.00000000, 0.0)
+}
+}
+Select "probe82_31"
+Goto { Time 0 }
+PlaySplinePath "probe82_31"
+Wait 1.05

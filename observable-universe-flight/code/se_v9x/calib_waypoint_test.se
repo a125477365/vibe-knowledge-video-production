@@ -1,0 +1,47 @@
+Date "1982.03.31 00:00:00"
+StartTime
+TimeScale 0
+PauseMusic
+FOV 45
+HideAllDialogs
+HideAllToolbars
+Show Markers
+Show Labels
+Set LabelsSize 1.2
+Set MarkersSize 1.2
+Set ShowLabelsPlanets false
+Set ShowLabelsMoons false
+Set ShowLabelsSuns false
+Set ShowLabelsStars false
+Set ShowLabelsNebulae false
+Set ShowLabelsGalaxies false
+Set ShowLabelsClusters false
+Set ShowLabelsDwarfPlanets false
+Set ShowLabelsAsteroids false
+Set ShowLabelsComets false
+Set ShowOrbitsPlanets false
+Set ShowOrbitsMoons false
+Set ExposureComp 0
+Set DSOBrightness 1
+Hide Orbits
+Set ShowLabelsWaypoints true
+ClearWaypoints
+Waypoint "太阳" { Parent "Sol" StaticPosXYZ (0, 0, 0) Label true Visible true LabelColor (1.0, 0.9, 0.4, 1.0) }
+Waypoint "地球" { Parent "Earth" StaticPosXYZ (0, 0, 0) Label true Visible true LabelColor (0.6, 1.0, 0.6, 1.0) }
+Waypoint "火星" { Parent "Mars" StaticPosXYZ (0, 0, 0) Label true Visible true LabelColor (0.6, 1.0, 0.6, 1.0) }
+Waypoint "木星" { Parent "Jupiter" StaticPosXYZ (0, 0, 0) Label true Visible true LabelColor (0.6, 1.0, 0.6, 1.0) }
+Waypoint "DESIGN_MARS" { Parent "Earth" StaticPosXYZ (-3.03614072e-06, 1.55371733e-07, 4.99266073e-07) Label true Visible true LabelColor (1.0, 0.3, 0.3, 1.0) }
+Waypoint "DESIGN_JUPITER" { Parent "Earth" StaticPosXYZ (-1.71603452e-05, 5.50559588e-07, 1.35621473e-05) Label true Visible true LabelColor (1.0, 0.3, 0.3, 1.0) }
+Waypoint "DESIGN_SUN" { Parent "Earth" StaticPosXYZ (4.70559799e-06, -3.11891403e-13, -1.16721496e-06) Label true Visible true LabelColor (1.0, 0.3, 0.3, 1.0) }
+Select "Earth"
+Goto { Time 0 DistRad 6 }
+Wait 3
+Select "Mars"
+Center { Time 2 }
+Wait 8
+Select "Jupiter"
+Center { Time 2 }
+Wait 8
+Select "Sol"
+Center { Time 2 }
+Wait 8

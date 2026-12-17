@@ -1,0 +1,13 @@
+{
+ "jupiter_minus_mars_km": [
+  -435827409.6926091,
+  12194223.056344977,
+  403078398.8753625
+ ],
+ "epoch": "1982-03-31 00:00 UTC",
+ "measured": "2026-12-16 label scans from Mars (1982-03-31): Sun aim-input az~75-78, Jupiter aim-input az~223-225 el~-15 (design dirs az-12/137, offset ~+87deg az). FollowQuat=knot quat cancels static aim (identical panels); FollowQuat identity + rotated aims broke Mars framing. Merged single-spline (Body Mars, design offset, Jupiter quats as-is / baseline-transformed) never showed Jupiter in QC frames. Working route: one script, Mars spline then Jupiter spline back-to-back (own Body/FollowQuat each), zero post-stitching.",
+ "aim_input_rotation_deg_about_y": 90,
+ "follow_quat": "per-segment knot0 (mars/jupiter own); identity+rotated aims failed QC",
+ "probe_route": "two splines in one .se, one continuous recording",
+ "probe_windows_path": "D:\\workdir\\probe_mars_jupiter_fix7_20261216_720p.mp4"
+}
