@@ -1,0 +1,4852 @@
+[
+ {
+  "t": 0.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 258.6,
+  "c_multiple": 0.0009,
+  "dist_target_km": 19113.0,
+  "dist_earth_ly": 0.0
+ },
+ {
+  "t": 1.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 1934.3,
+  "c_multiple": 0.0065,
+  "dist_target_km": 20663.7,
+  "dist_earth_ly": 1.96078e-06
+ },
+ {
+  "t": 2.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 2458.6,
+  "c_multiple": 0.0082,
+  "dist_target_km": 22864.5,
+  "dist_earth_ly": 3.92157e-06
+ },
+ {
+  "t": 3.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 2983.3,
+  "c_multiple": 0.01,
+  "dist_target_km": 25582.4,
+  "dist_earth_ly": 5.88235e-06
+ },
+ {
+  "t": 4.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 3563.5,
+  "c_multiple": 0.0119,
+  "dist_target_km": 28849.8,
+  "dist_earth_ly": 7.84314e-06
+ },
+ {
+  "t": 5.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 4228.3,
+  "c_multiple": 0.0141,
+  "dist_target_km": 32737.7,
+  "dist_earth_ly": 9.80392e-06
+ },
+ {
+  "t": 6.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 5002.2,
+  "c_multiple": 0.0167,
+  "dist_target_km": 37342.8,
+  "dist_earth_ly": 1.17647e-05
+ },
+ {
+  "t": 7.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 5911.0,
+  "c_multiple": 0.0197,
+  "dist_target_km": 42787.1,
+  "dist_earth_ly": 1.37255e-05
+ },
+ {
+  "t": 8.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 6983.6,
+  "c_multiple": 0.0233,
+  "dist_target_km": 49219.4,
+  "dist_earth_ly": 1.56863e-05
+ },
+ {
+  "t": 9.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 8254.3,
+  "c_multiple": 0.0275,
+  "dist_target_km": 56820.3,
+  "dist_earth_ly": 1.76471e-05
+ },
+ {
+  "t": 10.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 9763.4,
+  "c_multiple": 0.0326,
+  "dist_target_km": 65807.3,
+  "dist_earth_ly": 1.96078e-05
+ },
+ {
+  "t": 11.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 11559.6,
+  "c_multiple": 0.0386,
+  "dist_target_km": 76442.6,
+  "dist_earth_ly": 2.15686e-05
+ },
+ {
+  "t": 12.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 13701.1,
+  "c_multiple": 0.0457,
+  "dist_target_km": 89041.5,
+  "dist_earth_ly": 2.35294e-05
+ },
+ {
+  "t": 13.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 16258.5,
+  "c_multiple": 0.0542,
+  "dist_target_km": 103983.0,
+  "dist_earth_ly": 2.54902e-05
+ },
+ {
+  "t": 14.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 19316.7,
+  "c_multiple": 0.0644,
+  "dist_target_km": 121725.0,
+  "dist_earth_ly": 2.7451e-05
+ },
+ {
+  "t": 15.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 22978.8,
+  "c_multiple": 0.0766,
+  "dist_target_km": 142818.0,
+  "dist_earth_ly": 2.94118e-05
+ },
+ {
+  "t": 16.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 27369.5,
+  "c_multiple": 0.0913,
+  "dist_target_km": 167925.0,
+  "dist_earth_ly": 3.13725e-05
+ },
+ {
+  "t": 17.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 32640.2,
+  "c_multiple": 0.1089,
+  "dist_target_km": 197850.0,
+  "dist_earth_ly": 3.33333e-05
+ },
+ {
+  "t": 18.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 38974.4,
+  "c_multiple": 0.13,
+  "dist_target_km": 233560.0,
+  "dist_earth_ly": 3.52941e-05
+ },
+ {
+  "t": 19.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 46595.5,
+  "c_multiple": 0.1554,
+  "dist_target_km": 276227.0,
+  "dist_earth_ly": 3.72549e-05
+ },
+ {
+  "t": 20.0,
+  "segment": "earth",
+  "target": "Earth",
+  "state": "回眸远离",
+  "speed_km_s": 55774.9,
+  "c_multiple": 0.186,
+  "dist_target_km": 327270.0,
+  "dist_earth_ly": 3.92157e-05
+ },
+ {
+  "t": 20.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "巡航",
+  "speed_km_s": 350822.4,
+  "c_multiple": 1.1702,
+  "dist_target_km": 1389600.0,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 21.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "巡航",
+  "speed_km_s": 566669.3,
+  "c_multiple": 1.8902,
+  "dist_target_km": 724897.0,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 22.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "巡航",
+  "speed_km_s": 283694.0,
+  "c_multiple": 0.9463,
+  "dist_target_km": 306727.0,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 23.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "巡航",
+  "speed_km_s": 112271.0,
+  "c_multiple": 0.3745,
+  "dist_target_km": 120837.0,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 24.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "巡航",
+  "speed_km_s": 40403.1,
+  "c_multiple": 0.1348,
+  "dist_target_km": 50874.7,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 25.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "巡航",
+  "speed_km_s": 13667.0,
+  "c_multiple": 0.0456,
+  "dist_target_km": 26274.8,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 26.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "接近",
+  "speed_km_s": 2131.3,
+  "c_multiple": 0.0071,
+  "dist_target_km": 19107.0,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 27.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "接近",
+  "speed_km_s": 5210.3,
+  "c_multiple": 0.0174,
+  "dist_target_km": 15228.6,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 28.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "接近",
+  "speed_km_s": 4844.9,
+  "c_multiple": 0.0162,
+  "dist_target_km": 10057.4,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 29.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "掠过",
+  "speed_km_s": 6056.3,
+  "c_multiple": 0.0202,
+  "dist_target_km": 7471.79,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 30.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "掠过",
+  "speed_km_s": 8019.4,
+  "c_multiple": 0.0267,
+  "dist_target_km": 8491.6,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 31.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "掠过",
+  "speed_km_s": 6651.2,
+  "c_multiple": 0.0222,
+  "dist_target_km": 10432.2,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 32.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "掠过",
+  "speed_km_s": 5657.5,
+  "c_multiple": 0.0189,
+  "dist_target_km": 12119.9,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 33.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "掠过",
+  "speed_km_s": 5088.7,
+  "c_multiple": 0.017,
+  "dist_target_km": 13185.9,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 34.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "回眸远离",
+  "speed_km_s": 5808.6,
+  "c_multiple": 0.0194,
+  "dist_target_km": 13545.9,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 35.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "回眸远离",
+  "speed_km_s": 6277.1,
+  "c_multiple": 0.0209,
+  "dist_target_km": 15747.5,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 36.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "回眸远离",
+  "speed_km_s": 15300.1,
+  "c_multiple": 0.051,
+  "dist_target_km": 24769.5,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 37.4,
+  "segment": "moon",
+  "target": "Moon",
+  "state": "回眸远离",
+  "speed_km_s": 47345.4,
+  "c_multiple": 0.1579,
+  "dist_target_km": 52492.1,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 37.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 15837962.0,
+  "c_multiple": 52.8298,
+  "dist_target_km": 77970000.0,
+  "dist_earth_ly": 4e-05
+ },
+ {
+  "t": 38.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 25231487.7,
+  "c_multiple": 84.1632,
+  "dist_target_km": 49278000.0,
+  "dist_earth_ly": 3.93016e-05
+ },
+ {
+  "t": 39.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 16940038.3,
+  "c_multiple": 56.5059,
+  "dist_target_km": 28215000.0,
+  "dist_earth_ly": 3.86154e-05
+ },
+ {
+  "t": 40.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 9979509.0,
+  "c_multiple": 33.2881,
+  "dist_target_km": 14949400.0,
+  "dist_earth_ly": 3.79411e-05
+ },
+ {
+  "t": 41.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 5341869.5,
+  "c_multiple": 17.8186,
+  "dist_target_km": 7486820.0,
+  "dist_earth_ly": 3.72786e-05
+ },
+ {
+  "t": 42.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 2672479.4,
+  "c_multiple": 8.9144,
+  "dist_target_km": 3620060.0,
+  "dist_earth_ly": 3.66277e-05
+ },
+ {
+  "t": 43.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 1280451.3,
+  "c_multiple": 4.2711,
+  "dist_target_km": 1726210.0,
+  "dist_earth_ly": 3.59882e-05
+ },
+ {
+  "t": 44.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 600400.4,
+  "c_multiple": 2.0027,
+  "dist_target_km": 829173.0,
+  "dist_earth_ly": 3.53598e-05
+ },
+ {
+  "t": 45.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 280815.2,
+  "c_multiple": 0.9367,
+  "dist_target_km": 409811.0,
+  "dist_earth_ly": 3.47424e-05
+ },
+ {
+  "t": 46.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 133089.0,
+  "c_multiple": 0.4439,
+  "dist_target_km": 212875.0,
+  "dist_earth_ly": 3.41358e-05
+ },
+ {
+  "t": 47.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 64582.6,
+  "c_multiple": 0.2154,
+  "dist_target_km": 118708.0,
+  "dist_earth_ly": 3.35398e-05
+ },
+ {
+  "t": 48.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 32075.2,
+  "c_multiple": 0.107,
+  "dist_target_km": 72588.4,
+  "dist_earth_ly": 3.29542e-05
+ },
+ {
+  "t": 49.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 15860.1,
+  "c_multiple": 0.0529,
+  "dist_target_km": 49716.3,
+  "dist_earth_ly": 3.23788e-05
+ },
+ {
+  "t": 50.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "巡航",
+  "speed_km_s": 6893.5,
+  "c_multiple": 0.023,
+  "dist_target_km": 38957.3,
+  "dist_earth_ly": 3.18134e-05
+ },
+ {
+  "t": 51.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "接近",
+  "speed_km_s": 11577.0,
+  "c_multiple": 0.0386,
+  "dist_target_km": 31298.1,
+  "dist_earth_ly": 3.1258e-05
+ },
+ {
+  "t": 52.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "接近",
+  "speed_km_s": 11154.9,
+  "c_multiple": 0.0372,
+  "dist_target_km": 19279.3,
+  "dist_earth_ly": 3.07122e-05
+ },
+ {
+  "t": 53.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "掠过",
+  "speed_km_s": 12362.5,
+  "c_multiple": 0.0412,
+  "dist_target_km": 14629.3,
+  "dist_earth_ly": 3.01759e-05
+ },
+ {
+  "t": 54.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "掠过",
+  "speed_km_s": 11451.9,
+  "c_multiple": 0.0382,
+  "dist_target_km": 16099.1,
+  "dist_earth_ly": 2.9649e-05
+ },
+ {
+  "t": 55.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "掠过",
+  "speed_km_s": 10049.8,
+  "c_multiple": 0.0335,
+  "dist_target_km": 18712.4,
+  "dist_earth_ly": 2.91314e-05
+ },
+ {
+  "t": 56.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "掠过",
+  "speed_km_s": 8812.6,
+  "c_multiple": 0.0294,
+  "dist_target_km": 21401.5,
+  "dist_earth_ly": 2.86227e-05
+ },
+ {
+  "t": 57.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "掠过",
+  "speed_km_s": 7886.7,
+  "c_multiple": 0.0263,
+  "dist_target_km": 23653.7,
+  "dist_earth_ly": 2.81229e-05
+ },
+ {
+  "t": 58.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "掠过",
+  "speed_km_s": 7263.8,
+  "c_multiple": 0.0242,
+  "dist_target_km": 25277.3,
+  "dist_earth_ly": 2.76319e-05
+ },
+ {
+  "t": 59.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "掠过",
+  "speed_km_s": 6920.0,
+  "c_multiple": 0.0231,
+  "dist_target_km": 26207.0,
+  "dist_earth_ly": 2.71494e-05
+ },
+ {
+  "t": 60.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "回眸远离",
+  "speed_km_s": 6553.8,
+  "c_multiple": 0.0219,
+  "dist_target_km": 26490.5,
+  "dist_earth_ly": 2.66754e-05
+ },
+ {
+  "t": 61.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "回眸远离",
+  "speed_km_s": 6051.5,
+  "c_multiple": 0.0202,
+  "dist_target_km": 28446.4,
+  "dist_earth_ly": 2.62096e-05
+ },
+ {
+  "t": 62.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "回眸远离",
+  "speed_km_s": 8677.7,
+  "c_multiple": 0.0289,
+  "dist_target_km": 33832.6,
+  "dist_earth_ly": 2.5752e-05
+ },
+ {
+  "t": 63.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "回眸远离",
+  "speed_km_s": 15049.3,
+  "c_multiple": 0.0502,
+  "dist_target_km": 44566.1,
+  "dist_earth_ly": 2.53024e-05
+ },
+ {
+  "t": 64.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "回眸远离",
+  "speed_km_s": 28014.0,
+  "c_multiple": 0.0934,
+  "dist_target_km": 64959.0,
+  "dist_earth_ly": 2.48606e-05
+ },
+ {
+  "t": 65.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "回眸远离",
+  "speed_km_s": 55450.7,
+  "c_multiple": 0.185,
+  "dist_target_km": 104709.0,
+  "dist_earth_ly": 2.44265e-05
+ },
+ {
+  "t": 66.7,
+  "segment": "mars",
+  "target": "Mars",
+  "state": "回眸远离",
+  "speed_km_s": 58598.8,
+  "c_multiple": 0.1955,
+  "dist_target_km": 186727.0,
+  "dist_earth_ly": 2.4e-05
+ },
+ {
+  "t": 66.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 106742432.1,
+  "c_multiple": 356.0544,
+  "dist_target_km": 550899000.0,
+  "dist_earth_ly": 2.4e-05
+ },
+ {
+  "t": 67.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 177416012.2,
+  "c_multiple": 591.7961,
+  "dist_target_km": 353047000.0,
+  "dist_earth_ly": 2.65875e-05
+ },
+ {
+  "t": 68.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 121230105.2,
+  "c_multiple": 404.3801,
+  "dist_target_km": 203590000.0,
+  "dist_earth_ly": 2.9454e-05
+ },
+ {
+  "t": 69.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 71818133.6,
+  "c_multiple": 239.5595,
+  "dist_target_km": 108432000.0,
+  "dist_earth_ly": 3.26296e-05
+ },
+ {
+  "t": 70.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 38492643.1,
+  "c_multiple": 128.3976,
+  "dist_target_km": 54745300.0,
+  "dist_earth_ly": 3.61475e-05
+ },
+ {
+  "t": 71.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 19304283.2,
+  "c_multiple": 64.3922,
+  "dist_target_km": 26893100.0,
+  "dist_earth_ly": 4.00448e-05
+ },
+ {
+  "t": 72.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 9319880.1,
+  "c_multiple": 31.0878,
+  "dist_target_km": 13193200.0,
+  "dist_earth_ly": 4.43621e-05
+ },
+ {
+  "t": 73.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 4437780.1,
+  "c_multiple": 14.8028,
+  "dist_target_km": 6634270.0,
+  "dist_earth_ly": 4.9145e-05
+ },
+ {
+  "t": 74.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 2124606.2,
+  "c_multiple": 7.0869,
+  "dist_target_km": 3509780.0,
+  "dist_earth_ly": 5.44435e-05
+ },
+ {
+  "t": 75.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 1034012.6,
+  "c_multiple": 3.4491,
+  "dist_target_km": 2005040.0,
+  "dist_earth_ly": 6.03133e-05
+ },
+ {
+  "t": 76.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 507920.4,
+  "c_multiple": 1.6942,
+  "dist_target_km": 1269520.0,
+  "dist_earth_ly": 6.68159e-05
+ },
+ {
+  "t": 77.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "巡航",
+  "speed_km_s": 236607.2,
+  "c_multiple": 0.7892,
+  "dist_target_km": 914406.0,
+  "dist_earth_ly": 7.40196e-05
+ },
+ {
+  "t": 78.7,
+  "segment": "jupiter_cruise",
+  "target": "Jupiter",
+  "state": "接近",
+  "speed_km_s": 73033.7,
+  "c_multiple": 0.2436,
+  "dist_target_km": 769021.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 78.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "接近",
+  "speed_km_s": 72689.3,
+  "c_multiple": 0.242,
+  "dist_target_km": 769021.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 79.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "接近",
+  "speed_km_s": 171678.4,
+  "c_multiple": 0.573,
+  "dist_target_km": 641783.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 80.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "接近",
+  "speed_km_s": 182552.2,
+  "c_multiple": 0.609,
+  "dist_target_km": 460713.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 81.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "接近",
+  "speed_km_s": 118558.0,
+  "c_multiple": 0.395,
+  "dist_target_km": 322290.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 82.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 148306.6,
+  "c_multiple": 0.495,
+  "dist_target_km": 302715.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 83.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 142591.5,
+  "c_multiple": 0.476,
+  "dist_target_km": 318095.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 84.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 133505.7,
+  "c_multiple": 0.445,
+  "dist_target_km": 344661.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 85.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 123541.0,
+  "c_multiple": 0.412,
+  "dist_target_km": 376820.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 86.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 114147.2,
+  "c_multiple": 0.381,
+  "dist_target_km": 410378.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 87.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 105906.7,
+  "c_multiple": 0.353,
+  "dist_target_km": 441838.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 88.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 98967.4,
+  "c_multiple": 0.33,
+  "dist_target_km": 470501.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 89.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 93311.7,
+  "c_multiple": 0.311,
+  "dist_target_km": 494970.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 90.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 88877.4,
+  "c_multiple": 0.296,
+  "dist_target_km": 514545.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 91.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 85603.9,
+  "c_multiple": 0.286,
+  "dist_target_km": 529226.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 92.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 83445.3,
+  "c_multiple": 0.278,
+  "dist_target_km": 539713.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 93.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "掠过",
+  "speed_km_s": 82372.7,
+  "c_multiple": 0.275,
+  "dist_target_km": 544607.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 94.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "回眸远离",
+  "speed_km_s": 81618.5,
+  "c_multiple": 0.272,
+  "dist_target_km": 548102.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 95.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "回眸远离",
+  "speed_km_s": 78627.6,
+  "c_multiple": 0.262,
+  "dist_target_km": 573969.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 96.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "回眸远离",
+  "speed_km_s": 94059.4,
+  "c_multiple": 0.314,
+  "dist_target_km": 629199.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 97.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "回眸远离",
+  "speed_km_s": 128878.1,
+  "c_multiple": 0.43,
+  "dist_target_km": 722181.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 98.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "回眸远离",
+  "speed_km_s": 187268.4,
+  "c_multiple": 0.625,
+  "dist_target_km": 868295.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 99.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "回眸远离",
+  "speed_km_s": 280627.8,
+  "c_multiple": 0.936,
+  "dist_target_km": 1092010.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 100.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "回眸远离",
+  "speed_km_s": 431624.7,
+  "c_multiple": 1.44,
+  "dist_target_km": 1437370.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 101.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "回眸远离",
+  "speed_km_s": 682554.1,
+  "c_multiple": 2.277,
+  "dist_target_km": 1980580.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 102.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "回眸远离",
+  "speed_km_s": 1112893.5,
+  "c_multiple": 3.712,
+  "dist_target_km": 2855860.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 103.7,
+  "segment": "jupiter_v43",
+  "target": "Jupiter",
+  "state": "回眸远离",
+  "speed_km_s": 1875780.7,
+  "c_multiple": 6.257,
+  "dist_target_km": 4310010.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 104.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "巡航",
+  "speed_km_s": 160195446.3,
+  "c_multiple": 534.3545,
+  "dist_target_km": 655110000.0,
+  "dist_earth_ly": 8.2e-05
+ },
+ {
+  "t": 105.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "巡航",
+  "speed_km_s": 243792039.4,
+  "c_multiple": 813.2027,
+  "dist_target_km": 367582000.0,
+  "dist_earth_ly": 8.39497e-05
+ },
+ {
+  "t": 106.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "巡航",
+  "speed_km_s": 140340205.3,
+  "c_multiple": 468.1245,
+  "dist_target_km": 176901000.0,
+  "dist_earth_ly": 8.59458e-05
+ },
+ {
+  "t": 107.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "巡航",
+  "speed_km_s": 67063507.8,
+  "c_multiple": 223.6998,
+  "dist_target_km": 76607400.0,
+  "dist_earth_ly": 8.79893e-05
+ },
+ {
+  "t": 108.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "巡航",
+  "speed_km_s": 28483836.5,
+  "c_multiple": 95.0119,
+  "dist_target_km": 31319100.0,
+  "dist_earth_ly": 9.00814e-05
+ },
+ {
+  "t": 109.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "巡航",
+  "speed_km_s": 11356183.9,
+  "c_multiple": 37.8802,
+  "dist_target_km": 12681700.0,
+  "dist_earth_ly": 9.22233e-05
+ },
+ {
+  "t": 110.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "巡航",
+  "speed_km_s": 4447156.6,
+  "c_multiple": 14.8341,
+  "dist_target_km": 5335870.0,
+  "dist_earth_ly": 9.44161e-05
+ },
+ {
+  "t": 111.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "巡航",
+  "speed_km_s": 1770520.1,
+  "c_multiple": 5.9058,
+  "dist_target_km": 2447520.0,
+  "dist_earth_ly": 9.6661e-05
+ },
+ {
+  "t": 112.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "巡航",
+  "speed_km_s": 725979.6,
+  "c_multiple": 2.4216,
+  "dist_target_km": 1284010.0,
+  "dist_earth_ly": 9.89593e-05
+ },
+ {
+  "t": 113.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "巡航",
+  "speed_km_s": 290781.0,
+  "c_multiple": 0.9699,
+  "dist_target_km": 808293.0,
+  "dist_earth_ly": 0.000101312
+ },
+ {
+  "t": 114.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "接近",
+  "speed_km_s": 71126.8,
+  "c_multiple": 0.2373,
+  "dist_target_km": 640552.0,
+  "dist_earth_ly": 0.000103721
+ },
+ {
+  "t": 115.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "接近",
+  "speed_km_s": 174673.8,
+  "c_multiple": 0.5826,
+  "dist_target_km": 510531.0,
+  "dist_earth_ly": 0.000106187
+ },
+ {
+  "t": 116.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "接近",
+  "speed_km_s": 162422.4,
+  "c_multiple": 0.5418,
+  "dist_target_km": 337169.0,
+  "dist_earth_ly": 0.000108712
+ },
+ {
+  "t": 117.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "掠过",
+  "speed_km_s": 147150.7,
+  "c_multiple": 0.4908,
+  "dist_target_km": 250488.0,
+  "dist_earth_ly": 0.000111297
+ },
+ {
+  "t": 118.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "掠过",
+  "speed_km_s": 178155.3,
+  "c_multiple": 0.5943,
+  "dist_target_km": 265065.0,
+  "dist_earth_ly": 0.000113943
+ },
+ {
+  "t": 119.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "掠过",
+  "speed_km_s": 160570.5,
+  "c_multiple": 0.5356,
+  "dist_target_km": 300211.0,
+  "dist_earth_ly": 0.000116653
+ },
+ {
+  "t": 120.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "掠过",
+  "speed_km_s": 142617.2,
+  "c_multiple": 0.4757,
+  "dist_target_km": 341602.0,
+  "dist_earth_ly": 0.000119426
+ },
+ {
+  "t": 121.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "掠过",
+  "speed_km_s": 127782.1,
+  "c_multiple": 0.4262,
+  "dist_target_km": 380237.0,
+  "dist_earth_ly": 0.000122266
+ },
+ {
+  "t": 122.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "掠过",
+  "speed_km_s": 116585.0,
+  "c_multiple": 0.3889,
+  "dist_target_km": 412022.0,
+  "dist_earth_ly": 0.000125173
+ },
+ {
+  "t": 123.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "掠过",
+  "speed_km_s": 108822.7,
+  "c_multiple": 0.363,
+  "dist_target_km": 435290.0,
+  "dist_earth_ly": 0.000128149
+ },
+ {
+  "t": 124.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "掠过",
+  "speed_km_s": 104257.8,
+  "c_multiple": 0.3478,
+  "dist_target_km": 449398.0,
+  "dist_earth_ly": 0.000131196
+ },
+ {
+  "t": 125.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "回眸远离",
+  "speed_km_s": 130464.2,
+  "c_multiple": 0.4352,
+  "dist_target_km": 454119.0,
+  "dist_earth_ly": 0.000134315
+ },
+ {
+  "t": 126.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "回眸远离",
+  "speed_km_s": 140402.8,
+  "c_multiple": 0.4683,
+  "dist_target_km": 496169.0,
+  "dist_earth_ly": 0.000137509
+ },
+ {
+  "t": 127.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "回眸远离",
+  "speed_km_s": 247367.0,
+  "c_multiple": 0.8251,
+  "dist_target_km": 647600.0,
+  "dist_earth_ly": 0.000140779
+ },
+ {
+  "t": 128.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "回眸远离",
+  "speed_km_s": 543031.7,
+  "c_multiple": 1.8114,
+  "dist_target_km": 1009000.0,
+  "dist_earth_ly": 0.000144126
+ },
+ {
+  "t": 129.2,
+  "segment": "saturn",
+  "target": "Saturn",
+  "state": "回眸远离",
+  "speed_km_s": 1327628.4,
+  "c_multiple": 4.4285,
+  "dist_target_km": 1873420.0,
+  "dist_earth_ly": 0.000147553
+ },
+ {
+  "t": 129.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "巡航",
+  "speed_km_s": 433579688.6,
+  "c_multiple": 1446.2662,
+  "dist_target_km": 1440560000.0,
+  "dist_earth_ly": 0.00015
+ },
+ {
+  "t": 130.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "巡航",
+  "speed_km_s": 574516239.5,
+  "c_multiple": 1916.3799,
+  "dist_target_km": 709016000.0,
+  "dist_earth_ly": 0.000155159
+ },
+ {
+  "t": 131.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "巡航",
+  "speed_km_s": 280537293.8,
+  "c_multiple": 935.7717,
+  "dist_target_km": 290544000.0,
+  "dist_earth_ly": 0.000160494
+ },
+ {
+  "t": 132.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "巡航",
+  "speed_km_s": 111638962.9,
+  "c_multiple": 372.3875,
+  "dist_target_km": 104894000.0,
+  "dist_earth_ly": 0.000166014
+ },
+ {
+  "t": 133.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "巡航",
+  "speed_km_s": 39065117.9,
+  "c_multiple": 130.3072,
+  "dist_target_km": 35304400.0,
+  "dist_earth_ly": 0.000171723
+ },
+ {
+  "t": 134.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "巡航",
+  "speed_km_s": 12803064.5,
+  "c_multiple": 42.7064,
+  "dist_target_km": 11721900.0,
+  "dist_earth_ly": 0.000177629
+ },
+ {
+  "t": 135.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "巡航",
+  "speed_km_s": 4149890.6,
+  "c_multiple": 13.8425,
+  "dist_target_km": 4062670.0,
+  "dist_earth_ly": 0.000183737
+ },
+ {
+  "t": 136.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "巡航",
+  "speed_km_s": 1390924.3,
+  "c_multiple": 4.6396,
+  "dist_target_km": 1555330.0,
+  "dist_earth_ly": 0.000190056
+ },
+ {
+  "t": 137.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "巡航",
+  "speed_km_s": 494755.2,
+  "c_multiple": 1.6503,
+  "dist_target_km": 695961.0,
+  "dist_earth_ly": 0.000196592
+ },
+ {
+  "t": 138.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "巡航",
+  "speed_km_s": 181772.7,
+  "c_multiple": 0.6063,
+  "dist_target_km": 385169.0,
+  "dist_earth_ly": 0.000203353
+ },
+ {
+  "t": 139.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "接近",
+  "speed_km_s": 51717.6,
+  "c_multiple": 0.1725,
+  "dist_target_km": 278982.0,
+  "dist_earth_ly": 0.000210346
+ },
+ {
+  "t": 140.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "接近",
+  "speed_km_s": 129966.4,
+  "c_multiple": 0.4335,
+  "dist_target_km": 170618.0,
+  "dist_earth_ly": 0.00021758
+ },
+ {
+  "t": 141.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "掠过",
+  "speed_km_s": 129175.8,
+  "c_multiple": 0.4309,
+  "dist_target_km": 109784.0,
+  "dist_earth_ly": 0.000225063
+ },
+ {
+  "t": 142.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "掠过",
+  "speed_km_s": 112940.9,
+  "c_multiple": 0.3767,
+  "dist_target_km": 129356.0,
+  "dist_earth_ly": 0.000232803
+ },
+ {
+  "t": 143.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "掠过",
+  "speed_km_s": 93690.9,
+  "c_multiple": 0.3125,
+  "dist_target_km": 157827.0,
+  "dist_earth_ly": 0.000240809
+ },
+ {
+  "t": 144.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "掠过",
+  "speed_km_s": 80470.8,
+  "c_multiple": 0.2684,
+  "dist_target_km": 180869.0,
+  "dist_earth_ly": 0.00024909
+ },
+ {
+  "t": 145.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "掠过",
+  "speed_km_s": 73325.4,
+  "c_multiple": 0.2446,
+  "dist_target_km": 194417.0,
+  "dist_earth_ly": 0.000257657
+ },
+ {
+  "t": 146.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "回眸远离",
+  "speed_km_s": 79078.0,
+  "c_multiple": 0.2638,
+  "dist_target_km": 198861.0,
+  "dist_earth_ly": 0.000266518
+ },
+ {
+  "t": 147.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "回眸远离",
+  "speed_km_s": 95102.1,
+  "c_multiple": 0.3172,
+  "dist_target_km": 240610.0,
+  "dist_earth_ly": 0.000275683
+ },
+ {
+  "t": 148.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "回眸远离",
+  "speed_km_s": 233660.2,
+  "c_multiple": 0.7794,
+  "dist_target_km": 382441.0,
+  "dist_earth_ly": 0.000285164
+ },
+ {
+  "t": 149.9,
+  "segment": "uranus",
+  "target": "Uranus",
+  "state": "回眸远离",
+  "speed_km_s": 692592.6,
+  "c_multiple": 2.3102,
+  "dist_target_km": 795985.0,
+  "dist_earth_ly": 0.000294971
+ },
+ {
+  "t": 150.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "巡航",
+  "speed_km_s": 623197065.0,
+  "c_multiple": 2078.7617,
+  "dist_target_km": 1629980000.0,
+  "dist_earth_ly": 0.0003
+ },
+ {
+  "t": 151.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "巡航",
+  "speed_km_s": 700237092.0,
+  "c_multiple": 2335.7395,
+  "dist_target_km": 636530000.0,
+  "dist_earth_ly": 0.000306823
+ },
+ {
+  "t": 152.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "巡航",
+  "speed_km_s": 248358008.8,
+  "c_multiple": 828.4331,
+  "dist_target_km": 188101000.0,
+  "dist_earth_ly": 0.000313801
+ },
+ {
+  "t": 153.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "巡航",
+  "speed_km_s": 67336845.5,
+  "c_multiple": 224.6115,
+  "dist_target_km": 47345600.0,
+  "dist_earth_ly": 0.000320938
+ },
+ {
+  "t": 154.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "巡航",
+  "speed_km_s": 16061031.5,
+  "c_multiple": 53.5738,
+  "dist_target_km": 11425100.0,
+  "dist_earth_ly": 0.000328237
+ },
+ {
+  "t": 155.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "巡航",
+  "speed_km_s": 3781281.1,
+  "c_multiple": 12.613,
+  "dist_target_km": 2975200.0,
+  "dist_earth_ly": 0.000335702
+ },
+ {
+  "t": 156.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "巡航",
+  "speed_km_s": 957875.7,
+  "c_multiple": 3.1951,
+  "dist_target_km": 941075.0,
+  "dist_earth_ly": 0.000343337
+ },
+ {
+  "t": 157.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "巡航",
+  "speed_km_s": 263293.1,
+  "c_multiple": 0.8783,
+  "dist_target_km": 406972.0,
+  "dist_earth_ly": 0.000351145
+ },
+ {
+  "t": 158.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "接近",
+  "speed_km_s": 45312.6,
+  "c_multiple": 0.1511,
+  "dist_target_km": 270842.0,
+  "dist_earth_ly": 0.000359131
+ },
+ {
+  "t": 159.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "接近",
+  "speed_km_s": 115948.4,
+  "c_multiple": 0.3868,
+  "dist_target_km": 178069.0,
+  "dist_earth_ly": 0.000367299
+ },
+ {
+  "t": 160.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "掠过",
+  "speed_km_s": 86703.0,
+  "c_multiple": 0.2892,
+  "dist_target_km": 105913.0,
+  "dist_earth_ly": 0.000375653
+ },
+ {
+  "t": 161.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "掠过",
+  "speed_km_s": 97411.0,
+  "c_multiple": 0.3249,
+  "dist_target_km": 116387.0,
+  "dist_earth_ly": 0.000384196
+ },
+ {
+  "t": 162.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "掠过",
+  "speed_km_s": 83625.0,
+  "c_multiple": 0.2789,
+  "dist_target_km": 138601.0,
+  "dist_earth_ly": 0.000392934
+ },
+ {
+  "t": 163.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "掠过",
+  "speed_km_s": 72039.4,
+  "c_multiple": 0.2403,
+  "dist_target_km": 160774.0,
+  "dist_earth_ly": 0.00040187
+ },
+ {
+  "t": 164.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "掠过",
+  "speed_km_s": 64060.5,
+  "c_multiple": 0.2137,
+  "dist_target_km": 177912.0,
+  "dist_earth_ly": 0.00041101
+ },
+ {
+  "t": 165.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "掠过",
+  "speed_km_s": 59440.8,
+  "c_multiple": 0.1983,
+  "dist_target_km": 188467.0,
+  "dist_earth_ly": 0.000420358
+ },
+ {
+  "t": 166.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "回眸远离",
+  "speed_km_s": 61042.7,
+  "c_multiple": 0.2036,
+  "dist_target_km": 192013.0,
+  "dist_earth_ly": 0.000429918
+ },
+ {
+  "t": 167.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "回眸远离",
+  "speed_km_s": 55094.9,
+  "c_multiple": 0.1838,
+  "dist_target_km": 207486.0,
+  "dist_earth_ly": 0.000439695
+ },
+ {
+  "t": 168.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "回眸远离",
+  "speed_km_s": 89374.3,
+  "c_multiple": 0.2981,
+  "dist_target_km": 261968.0,
+  "dist_earth_ly": 0.000449695
+ },
+ {
+  "t": 169.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "回眸远离",
+  "speed_km_s": 182968.5,
+  "c_multiple": 0.6103,
+  "dist_target_km": 386309.0,
+  "dist_earth_ly": 0.000459923
+ },
+ {
+  "t": 170.4,
+  "segment": "neptune",
+  "target": "Neptune",
+  "state": "回眸远离",
+  "speed_km_s": 412451.0,
+  "c_multiple": 1.3758,
+  "dist_target_km": 664168.0,
+  "dist_earth_ly": 0.000470383
+ },
+ {
+  "t": 171.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "巡航",
+  "speed_km_s": 812494273.9,
+  "c_multiple": 2710.1892,
+  "dist_target_km": 1401840000.0,
+  "dist_earth_ly": 0.00048
+ },
+ {
+  "t": 172.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "巡航",
+  "speed_km_s": 561476745.2,
+  "c_multiple": 1872.8848,
+  "dist_target_km": 323035000.0,
+  "dist_earth_ly": 0.000490347
+ },
+ {
+  "t": 173.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "巡航",
+  "speed_km_s": 97723877.5,
+  "c_multiple": 325.9718,
+  "dist_target_km": 46996600.0,
+  "dist_earth_ly": 0.000500918
+ },
+ {
+  "t": 174.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "巡航",
+  "speed_km_s": 11956780.8,
+  "c_multiple": 39.8835,
+  "dist_target_km": 5479640.0,
+  "dist_earth_ly": 0.000511716
+ },
+ {
+  "t": 175.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "巡航",
+  "speed_km_s": 1329946.2,
+  "c_multiple": 4.4362,
+  "dist_target_km": 649992.0,
+  "dist_earth_ly": 0.000522747
+ },
+ {
+  "t": 176.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "巡航",
+  "speed_km_s": 166452.6,
+  "c_multiple": 0.5552,
+  "dist_target_km": 99571.4,
+  "dist_earth_ly": 0.000534016
+ },
+ {
+  "t": 177.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "巡航",
+  "speed_km_s": 26490.2,
+  "c_multiple": 0.0884,
+  "dist_target_km": 25005.5,
+  "dist_earth_ly": 0.000545527
+ },
+ {
+  "t": 178.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "接近",
+  "speed_km_s": 2929.9,
+  "c_multiple": 0.0098,
+  "dist_target_km": 13068.0,
+  "dist_earth_ly": 0.000557287
+ },
+ {
+  "t": 179.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "接近",
+  "speed_km_s": 6627.0,
+  "c_multiple": 0.0221,
+  "dist_target_km": 6878.63,
+  "dist_earth_ly": 0.0005693
+ },
+ {
+  "t": 180.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "掠过",
+  "speed_km_s": 10969.2,
+  "c_multiple": 0.0366,
+  "dist_target_km": 5807.73,
+  "dist_earth_ly": 0.000581573
+ },
+ {
+  "t": 181.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "掠过",
+  "speed_km_s": 7738.7,
+  "c_multiple": 0.0258,
+  "dist_target_km": 8289.26,
+  "dist_earth_ly": 0.00059411
+ },
+ {
+  "t": 182.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "回眸远离",
+  "speed_km_s": 10873.4,
+  "c_multiple": 0.0363,
+  "dist_target_km": 9264.56,
+  "dist_earth_ly": 0.000606917
+ },
+ {
+  "t": 183.3,
+  "segment": "pluto",
+  "target": "Pluto",
+  "state": "回眸远离",
+  "speed_km_s": 142004.8,
+  "c_multiple": 0.4737,
+  "dist_target_km": 71369.0,
+  "dist_earth_ly": 0.00062
+ },
+ {
+  "t": 183.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 3650453.2,
+  "c_multiple": 12.1766,
+  "dist_target_km": 299196000.0,
+  "dist_earth_ly": 0.00062
+ },
+ {
+  "t": 184.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 27504265.7,
+  "c_multiple": 91.7444,
+  "dist_target_km": 321318000.0,
+  "dist_earth_ly": 0.000644937
+ },
+ {
+  "t": 185.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 34657642.0,
+  "c_multiple": 115.6055,
+  "dist_target_km": 352474000.0,
+  "dist_earth_ly": 0.000670878
+ },
+ {
+  "t": 186.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 41650576.6,
+  "c_multiple": 138.9314,
+  "dist_target_km": 390598000.0,
+  "dist_earth_ly": 0.000697862
+ },
+ {
+  "t": 187.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 49242790.5,
+  "c_multiple": 164.2563,
+  "dist_target_km": 435978000.0,
+  "dist_earth_ly": 0.000725931
+ },
+ {
+  "t": 188.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 57800284.8,
+  "c_multiple": 192.801,
+  "dist_target_km": 489406000.0,
+  "dist_earth_ly": 0.000755129
+ },
+ {
+  "t": 189.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 67613464.1,
+  "c_multiple": 225.5342,
+  "dist_target_km": 551997000.0,
+  "dist_earth_ly": 0.000785501
+ },
+ {
+  "t": 190.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 78971189.3,
+  "c_multiple": 263.4195,
+  "dist_target_km": 625148000.0,
+  "dist_earth_ly": 0.000817095
+ },
+ {
+  "t": 191.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 92190155.6,
+  "c_multiple": 307.5133,
+  "dist_target_km": 710559000.0,
+  "dist_earth_ly": 0.00084996
+ },
+ {
+  "t": 192.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 107632605.9,
+  "c_multiple": 359.0237,
+  "dist_target_km": 810268000.0,
+  "dist_earth_ly": 0.000884147
+ },
+ {
+  "t": 193.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 125721067.3,
+  "c_multiple": 419.3603,
+  "dist_target_km": 926705000.0,
+  "dist_earth_ly": 0.000919709
+ },
+ {
+  "t": 194.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 146953213.7,
+  "c_multiple": 490.1832,
+  "dist_target_km": 1062760000.0,
+  "dist_earth_ly": 0.000956701
+ },
+ {
+  "t": 195.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 171918350.9,
+  "c_multiple": 573.4579,
+  "dist_target_km": 1221850000.0,
+  "dist_earth_ly": 0.000995181
+ },
+ {
+  "t": 196.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 201316506.4,
+  "c_multiple": 671.5196,
+  "dist_target_km": 1408070000.0,
+  "dist_earth_ly": 0.00103521
+ },
+ {
+  "t": 197.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 235980978.8,
+  "c_multiple": 787.1478,
+  "dist_target_km": 1626240000.0,
+  "dist_earth_ly": 0.00107685
+ },
+ {
+  "t": 198.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 276905226.2,
+  "c_multiple": 923.6564,
+  "dist_target_km": 1882120000.0,
+  "dist_earth_ly": 0.00112016
+ },
+ {
+  "t": 199.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 325275084.9,
+  "c_multiple": 1085.0009,
+  "dist_target_km": 2182530000.0,
+  "dist_earth_ly": 0.00116521
+ },
+ {
+  "t": 200.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 382507482.7,
+  "c_multiple": 1275.9076,
+  "dist_target_km": 2535620000.0,
+  "dist_earth_ly": 0.00121208
+ },
+ {
+  "t": 201.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 450297032.8,
+  "c_multiple": 1502.0292,
+  "dist_target_km": 2951060000.0,
+  "dist_earth_ly": 0.00126083
+ },
+ {
+  "t": 202.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 530672183.4,
+  "c_multiple": 1770.1319,
+  "dist_target_km": 3440400000.0,
+  "dist_earth_ly": 0.00131155
+ },
+ {
+  "t": 203.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 626062945.3,
+  "c_multiple": 2088.3212,
+  "dist_target_km": 4017400000.0,
+  "dist_earth_ly": 0.0013643
+ },
+ {
+  "t": 204.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 739382648.7,
+  "c_multiple": 2466.315,
+  "dist_target_km": 4698500000.0,
+  "dist_earth_ly": 0.00141917
+ },
+ {
+  "t": 205.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 874126708.7,
+  "c_multiple": 2915.7728,
+  "dist_target_km": 5503300000.0,
+  "dist_earth_ly": 0.00147625
+ },
+ {
+  "t": 206.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 1034492016.0,
+  "c_multiple": 3450.6939,
+  "dist_target_km": 6455280000.0,
+  "dist_earth_ly": 0.00153563
+ },
+ {
+  "t": 207.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 1225521353.5,
+  "c_multiple": 4087.8992,
+  "dist_target_km": 7582500000.0,
+  "dist_earth_ly": 0.0015974
+ },
+ {
+  "t": 208.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 1453278193.1,
+  "c_multiple": 4847.6143,
+  "dist_target_km": 8918550000.0,
+  "dist_earth_ly": 0.00166165
+ },
+ {
+  "t": 209.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 1725058392.2,
+  "c_multiple": 5754.1754,
+  "dist_target_km": 10503700000.0,
+  "dist_earth_ly": 0.00172848
+ },
+ {
+  "t": 210.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 2049646733.1,
+  "c_multiple": 6836.8856,
+  "dist_target_km": 12386200000.0,
+  "dist_earth_ly": 0.001798
+ },
+ {
+  "t": 211.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 2437627986.8,
+  "c_multiple": 8131.0517,
+  "dist_target_km": 14624100000.0,
+  "dist_earth_ly": 0.00187032
+ },
+ {
+  "t": 212.3,
+  "segment": "solar",
+  "target": "Earth",
+  "state": "拉远回眸",
+  "speed_km_s": 2901764310.9,
+  "c_multiple": 9679.2439,
+  "dist_target_km": 17286900000.0,
+  "dist_earth_ly": 0.00194555
+ },
+ {
+  "t": 213.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 13432653452619.7,
+  "c_multiple": 44806508.9503,
+  "dist_target_km": 40122700000000.0,
+  "dist_earth_ly": 0.002
+ },
+ {
+  "t": 214.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 15538732679986.4,
+  "c_multiple": 51831633.0693,
+  "dist_target_km": 19109600000000.0,
+  "dist_earth_ly": 0.00265322
+ },
+ {
+  "t": 215.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 7458507940819.9,
+  "c_multiple": 24878904.5281,
+  "dist_target_km": 7945900000000.0,
+  "dist_earth_ly": 0.00351978
+ },
+ {
+  "t": 216.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 3072847032018.2,
+  "c_multiple": 10249914.3992,
+  "dist_target_km": 2944500000000.0,
+  "dist_earth_ly": 0.00466938
+ },
+ {
+  "t": 217.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 1119646652850.2,
+  "c_multiple": 3734739.227,
+  "dist_target_km": 992665000000.0,
+  "dist_earth_ly": 0.00619444
+ },
+ {
+  "t": 218.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 370350525447.0,
+  "c_multiple": 1235356.3793,
+  "dist_target_km": 310787000000.0,
+  "dist_earth_ly": 0.0082176
+ },
+ {
+  "t": 219.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 113901981591.1,
+  "c_multiple": 379936.1143,
+  "dist_target_km": 92244100000.0,
+  "dist_earth_ly": 0.0109015
+ },
+ {
+  "t": 220.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 33313757348.4,
+  "c_multiple": 111122.7333,
+  "dist_target_km": 26495700000.0,
+  "dist_earth_ly": 0.0144621
+ },
+ {
+  "t": 221.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 9467556170.5,
+  "c_multiple": 31580.3681,
+  "dist_target_km": 7518300000.0,
+  "dist_earth_ly": 0.0191855
+ },
+ {
+  "t": 222.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 2669034311.4,
+  "c_multiple": 8902.9402,
+  "dist_target_km": 2151380000.0,
+  "dist_earth_ly": 0.0254517
+ },
+ {
+  "t": 223.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 761360878.7,
+  "c_multiple": 2539.6265,
+  "dist_target_km": 633745000.0,
+  "dist_earth_ly": 0.0337645
+ },
+ {
+  "t": 224.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 223947150.0,
+  "c_multiple": 747.0073,
+  "dist_target_km": 196181000.0,
+  "dist_earth_ly": 0.0447923
+ },
+ {
+  "t": 225.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 69127938.3,
+  "c_multiple": 230.586,
+  "dist_target_km": 65146700.0,
+  "dist_earth_ly": 0.0594219
+ },
+ {
+  "t": 226.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 22745207.0,
+  "c_multiple": 75.8698,
+  "dist_target_km": 23690000.0,
+  "dist_earth_ly": 0.0788296
+ },
+ {
+  "t": 227.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 8075331.8,
+  "c_multiple": 26.9364,
+  "dist_target_km": 9629900.0,
+  "dist_earth_ly": 0.104576
+ },
+ {
+  "t": 228.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 3111206.9,
+  "c_multiple": 10.3779,
+  "dist_target_km": 4466930.0,
+  "dist_earth_ly": 0.138732
+ },
+ {
+  "t": 229.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 1288878.0,
+  "c_multiple": 4.2992,
+  "dist_target_km": 2413640.0,
+  "dist_earth_ly": 0.184043
+ },
+ {
+  "t": 230.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 544911.7,
+  "c_multiple": 1.8176,
+  "dist_target_km": 1550810.0,
+  "dist_earth_ly": 0.244153
+ },
+ {
+  "t": 231.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "巡航",
+  "speed_km_s": 182297.7,
+  "c_multiple": 0.6081,
+  "dist_target_km": 1209520.0,
+  "dist_earth_ly": 0.323895
+ },
+ {
+  "t": 232.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "接近",
+  "speed_km_s": 300279.6,
+  "c_multiple": 1.0016,
+  "dist_target_km": 1002500.0,
+  "dist_earth_ly": 0.429682
+ },
+ {
+  "t": 233.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "接近",
+  "speed_km_s": 320188.5,
+  "c_multiple": 1.068,
+  "dist_target_km": 679928.0,
+  "dist_earth_ly": 0.57002
+ },
+ {
+  "t": 234.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "接近",
+  "speed_km_s": 189241.0,
+  "c_multiple": 0.6312,
+  "dist_target_km": 469135.0,
+  "dist_earth_ly": 0.756194
+ },
+ {
+  "t": 235.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "掠过",
+  "speed_km_s": 776545.8,
+  "c_multiple": 2.5903,
+  "dist_target_km": 563061.0,
+  "dist_earth_ly": 1.00317
+ },
+ {
+  "t": 236.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "掠过",
+  "speed_km_s": 582358.5,
+  "c_multiple": 1.9425,
+  "dist_target_km": 748545.0,
+  "dist_earth_ly": 1.33082
+ },
+ {
+  "t": 237.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "掠过",
+  "speed_km_s": 506888.7,
+  "c_multiple": 1.6908,
+  "dist_target_km": 834142.0,
+  "dist_earth_ly": 1.76548
+ },
+ {
+  "t": 238.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "回眸远离",
+  "speed_km_s": 488324.9,
+  "c_multiple": 1.6289,
+  "dist_target_km": 977460.0,
+  "dist_earth_ly": 2.3421
+ },
+ {
+  "t": 239.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "回眸远离",
+  "speed_km_s": 1631445.0,
+  "c_multiple": 5.4419,
+  "dist_target_km": 1840380.0,
+  "dist_earth_ly": 3.10705
+ },
+ {
+  "t": 240.0,
+  "segment": "proxima",
+  "target": "Proxima",
+  "state": "回眸远离",
+  "speed_km_s": 7628772.9,
+  "c_multiple": 25.4468,
+  "dist_target_km": 5613470.0,
+  "dist_earth_ly": 4.12184
+ },
+ {
+  "t": 240.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 803409696125902.0,
+  "c_multiple": 2679886283.6166,
+  "dist_target_km": 1.27152e+16,
+  "dist_earth_ly": 4.24
+ },
+ {
+  "t": 241.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 1472974002816724.8,
+  "c_multiple": 4913312404.9996,
+  "dist_target_km": 1.12035e+16,
+  "dist_earth_ly": 5.41742
+ },
+ {
+  "t": 242.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 1373909637755695.5,
+  "c_multiple": 4582869252.02,
+  "dist_target_km": 9786050000000000.0,
+  "dist_earth_ly": 6.92181
+ },
+ {
+  "t": 243.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 1264447438129926.2,
+  "c_multiple": 4217742656.2543,
+  "dist_target_km": 8475910000000000.0,
+  "dist_earth_ly": 8.84396
+ },
+ {
+  "t": 244.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 1149295326301976.5,
+  "c_multiple": 3833636556.3338,
+  "dist_target_km": 7281090000000000.0,
+  "dist_earth_ly": 11.2999
+ },
+ {
+  "t": 245.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 1032536468796467.4,
+  "c_multiple": 3444170929.7319,
+  "dist_target_km": 6205010000000000.0,
+  "dist_earth_ly": 14.4378
+ },
+ {
+  "t": 246.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 917561224352531.2,
+  "c_multiple": 3060654795.9006,
+  "dist_target_km": 5247220000000000.0,
+  "dist_earth_ly": 18.4471
+ },
+ {
+  "t": 247.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 807050969668534.0,
+  "c_multiple": 2692032264.7628,
+  "dist_target_km": 4404150000000000.0,
+  "dist_earth_ly": 23.5697
+ },
+ {
+  "t": 248.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 703003609100699.0,
+  "c_multiple": 2344967627.9071,
+  "dist_target_km": 3669840000000000.0,
+  "dist_earth_ly": 30.1149
+ },
+ {
+  "t": 249.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 606789880399183.0,
+  "c_multiple": 2024033174.3075,
+  "dist_target_km": 3036600000000000.0,
+  "dist_earth_ly": 38.4776
+ },
+ {
+  "t": 250.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 519229922705088.4,
+  "c_multiple": 1731964593.6693,
+  "dist_target_km": 2495680000000000.0,
+  "dist_earth_ly": 49.1627
+ },
+ {
+  "t": 251.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 440680682927772.6,
+  "c_multiple": 1469952532.7211,
+  "dist_target_km": 2037770000000000.0,
+  "dist_earth_ly": 62.8149
+ },
+ {
+  "t": 252.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 371126310466885.3,
+  "c_multiple": 1237944119.5512,
+  "dist_target_km": 1653460000000000.0,
+  "dist_earth_ly": 80.2582
+ },
+ {
+  "t": 253.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "巡航",
+  "speed_km_s": 310265468680239.0,
+  "c_multiple": 1034934203.3155,
+  "dist_target_km": 1333550000000000.0,
+  "dist_earth_ly": 102.545
+ },
+ {
+  "t": 254.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "接近",
+  "speed_km_s": 771736497132302.0,
+  "c_multiple": 2574235863.9733,
+  "dist_target_km": 823737000000000.0,
+  "dist_earth_ly": 131.022
+ },
+ {
+  "t": 255.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "掠过",
+  "speed_km_s": 382709247435156.9,
+  "c_multiple": 1276580638.4467,
+  "dist_target_km": 427110000000000.0,
+  "dist_earth_ly": 167.406
+ },
+ {
+  "t": 256.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "掠过",
+  "speed_km_s": 353790350622695.8,
+  "c_multiple": 1180117581.953,
+  "dist_target_km": 469719000000000.0,
+  "dist_earth_ly": 213.893
+ },
+ {
+  "t": 257.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "掠过",
+  "speed_km_s": 310262259403823.2,
+  "c_multiple": 1034923498.3217,
+  "dist_target_km": 543271000000000.0,
+  "dist_earth_ly": 273.29
+ },
+ {
+  "t": 258.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "掠过",
+  "speed_km_s": 273363701545489.2,
+  "c_multiple": 911843157.6604,
+  "dist_target_km": 615018000000000.0,
+  "dist_earth_ly": 349.181
+ },
+ {
+  "t": 259.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "掠过",
+  "speed_km_s": 247838879256484.4,
+  "c_multiple": 826701515.1411,
+  "dist_target_km": 669651000000000.0,
+  "dist_earth_ly": 446.147
+ },
+ {
+  "t": 260.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "掠过",
+  "speed_km_s": 233675977536180.1,
+  "c_multiple": 779459160.164,
+  "dist_target_km": 701600000000000.0,
+  "dist_earth_ly": 570.039
+ },
+ {
+  "t": 261.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "回眸远离",
+  "speed_km_s": 375122657400836.2,
+  "c_multiple": 1251274498.0424,
+  "dist_target_km": 715688000000000.0,
+  "dist_earth_ly": 728.336
+ },
+ {
+  "t": 262.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "回眸远离",
+  "speed_km_s": 557674550858200.1,
+  "c_multiple": 1860202069.7205,
+  "dist_target_km": 969613000000000.0,
+  "dist_earth_ly": 930.591
+ },
+ {
+  "t": 263.1,
+  "segment": "orion",
+  "target": "M 42",
+  "state": "回眸远离",
+  "speed_km_s": 1925267279573402.0,
+  "c_multiple": 6422000381.2551,
+  "dist_target_km": 2023050000000000.0,
+  "dist_earth_ly": 1189.01
+ },
+ {
+  "t": 263.6,
+  "segment": "horsehead",
+  "target": "Horsehead Nebula",
+  "state": "巡航",
+  "speed_km_s": 600321360971377.2,
+  "c_multiple": 2002456516.0054,
+  "dist_target_km": 1986750000000000.0,
+  "dist_earth_ly": 1344.0
+ },
+ {
+  "t": 264.6,
+  "segment": "horsehead",
+  "target": "Horsehead Nebula",
+  "state": "巡航",
+  "speed_km_s": 876709938384882.6,
+  "c_multiple": 2924389573.4858,
+  "dist_target_km": 774730000000000.0,
+  "dist_earth_ly": 1346.84
+ },
+ {
+  "t": 265.6,
+  "segment": "horsehead",
+  "target": "Horsehead Nebula",
+  "state": "接近",
+  "speed_km_s": 88069937835198.4,
+  "c_multiple": 293769691.2816,
+  "dist_target_km": 364237000000000.0,
+  "dist_earth_ly": 1349.69
+ },
+ {
+  "t": 266.6,
+  "segment": "horsehead",
+  "target": "Horsehead Nebula",
+  "state": "接近",
+  "speed_km_s": 196463445040242.5,
+  "c_multiple": 655331512.8436,
+  "dist_target_km": 177520000000000.0,
+  "dist_earth_ly": 1352.54
+ },
+ {
+  "t": 267.6,
+  "segment": "horsehead",
+  "target": "Horsehead Nebula",
+  "state": "掠过",
+  "speed_km_s": 131306206048339.4,
+  "c_multiple": 437990358.1442,
+  "dist_target_km": 127684000000000.0,
+  "dist_earth_ly": 1355.4
+ },
+ {
+  "t": 268.6,
+  "segment": "horsehead",
+  "target": "Horsehead Nebula",
+  "state": "掠过",
+  "speed_km_s": 114639707110366.6,
+  "c_multiple": 382396901.7605,
+  "dist_target_km": 149526000000000.0,
+  "dist_earth_ly": 1358.26
+ },
+ {
+  "t": 269.6,
+  "segment": "horsehead",
+  "target": "Horsehead Nebula",
+  "state": "掠过",
+  "speed_km_s": 97952954906263.5,
+  "c_multiple": 326735887.7529,
+  "dist_target_km": 175508000000000.0,
+  "dist_earth_ly": 1361.13
+ },
+ {
+  "t": 270.6,
+  "segment": "horsehead",
+  "target": "Horsehead Nebula",
+  "state": "掠过",
+  "speed_km_s": 86743511464019.9,
+  "c_multiple": 289345209.1581,
+  "dist_target_km": 195315000000000.0,
+  "dist_earth_ly": 1364.01
+ },
+ {
+  "t": 271.6,
+  "segment": "horsehead",
+  "target": "Horsehead Nebula",
+  "state": "掠过",
+  "speed_km_s": 81257134903895.3,
+  "c_multiple": 271044626.8261,
+  "dist_target_km": 205647000000000.0,
+  "dist_earth_ly": 1366.89
+ },
+ {
+  "t": 272.6,
+  "segment": "horsehead",
+  "target": "Horsehead Nebula",
+  "state": "回眸远离",
+  "speed_km_s": 120151007209819.3,
+  "c_multiple": 400780620.0709,
+  "dist_target_km": 222927000000000.0,
+  "dist_earth_ly": 1369.78
+ },
+ {
+  "t": 273.6,
+  "segment": "horsehead",
+  "target": "Horsehead Nebula",
+  "state": "回眸远离",
+  "speed_km_s": 369582519148229.5,
+  "c_multiple": 1232794586.0073,
+  "dist_target_km": 405503000000000.0,
+  "dist_earth_ly": 1372.68
+ },
+ {
+  "t": 274.4,
+  "segment": "lagoon",
+  "target": "M 8",
+  "state": "巡航",
+  "speed_km_s": 1.4675865584194016e+16,
+  "c_multiple": 48953418248.4138,
+  "dist_target_km": 4.16271e+16,
+  "dist_earth_ly": 1375.0
+ },
+ {
+  "t": 275.4,
+  "segment": "lagoon",
+  "target": "M 8",
+  "state": "巡航",
+  "speed_km_s": 1.8001317071484194e+16,
+  "c_multiple": 60045930413.2467,
+  "dist_target_km": 1.37083e+16,
+  "dist_earth_ly": 1525.78
+ },
+ {
+  "t": 276.4,
+  "segment": "lagoon",
+  "target": "M 8",
+  "state": "接近",
+  "speed_km_s": 1388390870920453.2,
+  "c_multiple": 4631173446.3996,
+  "dist_target_km": 5723720000000000.0,
+  "dist_earth_ly": 1693.09
+ },
+ {
+  "t": 277.4,
+  "segment": "lagoon",
+  "target": "M 8",
+  "state": "接近",
+  "speed_km_s": 3087282707775226.0,
+  "c_multiple": 10298066630.3994,
+  "dist_target_km": 2789590000000000.0,
+  "dist_earth_ly": 1878.75
+ },
+ {
+  "t": 278.4,
+  "segment": "lagoon",
+  "target": "M 8",
+  "state": "掠过",
+  "speed_km_s": 2063383237902482.5,
+  "c_multiple": 6882705627.9797,
+  "dist_target_km": 2006460000000000.0,
+  "dist_earth_ly": 2084.77
+ },
+ {
+  "t": 279.4,
+  "segment": "lagoon",
+  "target": "M 8",
+  "state": "掠过",
+  "speed_km_s": 1801481111734335.0,
+  "c_multiple": 6009094170.5222,
+  "dist_target_km": 2349700000000000.0,
+  "dist_earth_ly": 2313.38
+ },
+ {
+  "t": 280.4,
+  "segment": "lagoon",
+  "target": "M 8",
+  "state": "掠过",
+  "speed_km_s": 1539260719955571.8,
+  "c_multiple": 5134421093.2604,
+  "dist_target_km": 2757990000000000.0,
+  "dist_earth_ly": 2567.05
+ },
+ {
+  "t": 281.4,
+  "segment": "lagoon",
+  "target": "M 8",
+  "state": "掠过",
+  "speed_km_s": 1363112323006037.5,
+  "c_multiple": 4546853286.7696,
+  "dist_target_km": 3069240000000000.0,
+  "dist_earth_ly": 2848.55
+ },
+ {
+  "t": 282.4,
+  "segment": "lagoon",
+  "target": "M 8",
+  "state": "掠过",
+  "speed_km_s": 1276897834204068.8,
+  "c_multiple": 4259272707.2676,
+  "dist_target_km": 3231600000000000.0,
+  "dist_earth_ly": 3160.91
+ },
+ {
+  "t": 283.4,
+  "segment": "lagoon",
+  "target": "M 8",
+  "state": "回眸远离",
+  "speed_km_s": 2239369683838479.5,
+  "c_multiple": 7469733224.0375,
+  "dist_target_km": 3588430000000000.0,
+  "dist_earth_ly": 3507.53
+ },
+ {
+  "t": 284.4,
+  "segment": "lagoon",
+  "target": "M 8",
+  "state": "回眸远离",
+  "speed_km_s": 9402064366195420.0,
+  "c_multiple": 31361910933.0476,
+  "dist_target_km": 7907840000000000.0,
+  "dist_earth_ly": 3892.15
+ },
+ {
+  "t": 284.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "巡航",
+  "speed_km_s": 9339187189941588.0,
+  "c_multiple": 31152175248.9904,
+  "dist_target_km": 2.649e+16,
+  "dist_earth_ly": 4100.0
+ },
+ {
+  "t": 285.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "巡航",
+  "speed_km_s": 1.1455383590944486e+16,
+  "c_multiple": 38211046626.6116,
+  "dist_target_km": 8723430000000000.0,
+  "dist_earth_ly": 4221.31
+ },
+ {
+  "t": 286.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "接近",
+  "speed_km_s": 883521463313016.4,
+  "c_multiple": 2947110374.9815,
+  "dist_target_km": 3642370000000000.0,
+  "dist_earth_ly": 4346.2
+ },
+ {
+  "t": 287.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "接近",
+  "speed_km_s": 1964634450402434.0,
+  "c_multiple": 6553315128.4361,
+  "dist_target_km": 1775200000000000.0,
+  "dist_earth_ly": 4474.79
+ },
+ {
+  "t": 288.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "掠过",
+  "speed_km_s": 1198220682971365.8,
+  "c_multiple": 3996833979.6306,
+  "dist_target_km": 1270910000000000.0,
+  "dist_earth_ly": 4607.18
+ },
+ {
+  "t": 289.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "掠过",
+  "speed_km_s": 1065262656188273.9,
+  "c_multiple": 3553333740.5982,
+  "dist_target_km": 1459420000000000.0,
+  "dist_earth_ly": 4743.5
+ },
+ {
+  "t": 290.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "掠过",
+  "speed_km_s": 921039238260157.4,
+  "c_multiple": 3072256201.5224,
+  "dist_target_km": 1699330000000000.0,
+  "dist_earth_ly": 4883.84
+ },
+ {
+  "t": 291.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "掠过",
+  "speed_km_s": 815231929039294.9,
+  "c_multiple": 2719321007.8664,
+  "dist_target_km": 1899590000000000.0,
+  "dist_earth_ly": 5028.34
+ },
+ {
+  "t": 292.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "掠过",
+  "speed_km_s": 752991705239457.5,
+  "c_multiple": 2511709968.4991,
+  "dist_target_km": 2026470000000000.0,
+  "dist_earth_ly": 5177.11
+ },
+ {
+  "t": 293.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "回眸远离",
+  "speed_km_s": 1101003033265844.6,
+  "c_multiple": 3672550806.0174,
+  "dist_target_km": 2069530000000000.0,
+  "dist_earth_ly": 5330.28
+ },
+ {
+  "t": 294.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "回眸远离",
+  "speed_km_s": 1857251938883422.8,
+  "c_multiple": 6195125625.4866,
+  "dist_target_km": 2790210000000000.0,
+  "dist_earth_ly": 5487.99
+ },
+ {
+  "t": 295.9,
+  "segment": "eagle",
+  "target": "M 16",
+  "state": "回眸远离",
+  "speed_km_s": 8104207842722338.0,
+  "c_multiple": 27032727563.5544,
+  "dist_target_km": 6817730000000000.0,
+  "dist_earth_ly": 5650.36
+ },
+ {
+  "t": 296.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "巡航",
+  "speed_km_s": 2.5485877713190816e+16,
+  "c_multiple": 85011737397.3124,
+  "dist_target_km": 8.1362e+16,
+  "dist_earth_ly": 5700.0
+ },
+ {
+  "t": 297.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "巡航",
+  "speed_km_s": 3.665514526269315e+16,
+  "c_multiple": 122268403639.0707,
+  "dist_target_km": 3.15692e+16,
+  "dist_earth_ly": 6253.57
+ },
+ {
+  "t": 298.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "巡航",
+  "speed_km_s": 8937198273292294.0,
+  "c_multiple": 29811284556.3723,
+  "dist_target_km": 1.14966e+16,
+  "dist_earth_ly": 6860.89
+ },
+ {
+  "t": 299.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "接近",
+  "speed_km_s": 5275619458891395.0,
+  "c_multiple": 17597572314.1487,
+  "dist_target_km": 6983570000000000.0,
+  "dist_earth_ly": 7527.2
+ },
+ {
+  "t": 300.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "掠过",
+  "speed_km_s": 2961086119614709.0,
+  "c_multiple": 9877120122.9309,
+  "dist_target_km": 3051080000000000.0,
+  "dist_earth_ly": 8258.22
+ },
+ {
+  "t": 301.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "掠过",
+  "speed_km_s": 3042587312516624.0,
+  "c_multiple": 10148978839.6098,
+  "dist_target_km": 3366320000000000.0,
+  "dist_earth_ly": 9060.24
+ },
+ {
+  "t": 302.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "掠过",
+  "speed_km_s": 2597691867002841.5,
+  "c_multiple": 8664967372.204,
+  "dist_target_km": 4002360000000000.0,
+  "dist_earth_ly": 9940.14
+ },
+ {
+  "t": 303.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "掠过",
+  "speed_km_s": 2251121684079475.0,
+  "c_multiple": 7508933677.3091,
+  "dist_target_km": 4582130000000000.0,
+  "dist_earth_ly": 10905.5
+ },
+ {
+  "t": 304.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "掠过",
+  "speed_km_s": 2046893356567043.5,
+  "c_multiple": 6827701304.5039,
+  "dist_target_km": 4957220000000000.0,
+  "dist_earth_ly": 11964.6
+ },
+ {
+  "t": 305.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "回眸远离",
+  "speed_km_s": 3064650171347845.5,
+  "c_multiple": 10222572615.0451,
+  "dist_target_km": 5085130000000000.0,
+  "dist_earth_ly": 13126.6
+ },
+ {
+  "t": 306.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "回眸远离",
+  "speed_km_s": 6369344272970203.0,
+  "c_multiple": 21245845594.1884,
+  "dist_target_km": 7551520000000000.0,
+  "dist_earth_ly": 14401.4
+ },
+ {
+  "t": 307.2,
+  "segment": "omega",
+  "target": "NGC 5139",
+  "state": "回眸远离",
+  "speed_km_s": 1.9018691046015344e+16,
+  "c_multiple": 63439524706.173,
+  "dist_target_km": 2.45303e+16,
+  "dist_earth_ly": 15800.0
+ },
+ {
+  "t": 307.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "巡航",
+  "speed_km_s": 8775007723934290.0,
+  "c_multiple": 29270275117.9094,
+  "dist_target_km": 5.67642e+16,
+  "dist_earth_ly": 15800.0
+ },
+ {
+  "t": 308.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "巡航",
+  "speed_km_s": 1.7435119145000066e+16,
+  "c_multiple": 58157297422.7393,
+  "dist_target_km": 3.88511e+16,
+  "dist_earth_ly": 16312.6
+ },
+ {
+  "t": 309.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "巡航",
+  "speed_km_s": 1.2556742238757322e+16,
+  "c_multiple": 41884783635.075,
+  "dist_target_km": 2.39538e+16,
+  "dist_earth_ly": 16841.9
+ },
+ {
+  "t": 310.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "巡航",
+  "speed_km_s": 7543773028858499.0,
+  "c_multiple": 25163318247.5141,
+  "dist_target_km": 1.42468e+16,
+  "dist_earth_ly": 17388.3
+ },
+ {
+  "t": 311.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "巡航",
+  "speed_km_s": 4064430006394342.0,
+  "c_multiple": 13557479175.7915,
+  "dist_target_km": 8753000000000000.0,
+  "dist_earth_ly": 17952.4
+ },
+ {
+  "t": 312.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "巡航",
+  "speed_km_s": 1956309168755415.5,
+  "c_multiple": 6525544978.0375,
+  "dist_target_km": 5948750000000000.0,
+  "dist_earth_ly": 18534.9
+ },
+ {
+  "t": 313.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "接近",
+  "speed_km_s": 3067220615634532.0,
+  "c_multiple": 10231146694.2725,
+  "dist_target_km": 4060220000000000.0,
+  "dist_earth_ly": 19136.2
+ },
+ {
+  "t": 314.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "掠过",
+  "speed_km_s": 1561687008716101.2,
+  "c_multiple": 5209227140.4509,
+  "dist_target_km": 1773880000000000.0,
+  "dist_earth_ly": 19757.0
+ },
+ {
+  "t": 315.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "掠过",
+  "speed_km_s": 1507649062185183.5,
+  "c_multiple": 5028975953.0414,
+  "dist_target_km": 1905770000000000.0,
+  "dist_earth_ly": 20398.0
+ },
+ {
+  "t": 316.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "掠过",
+  "speed_km_s": 1328275855540157.5,
+  "c_multiple": 4430651339.268,
+  "dist_target_km": 2199730000000000.0,
+  "dist_earth_ly": 21059.8
+ },
+ {
+  "t": 317.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "掠过",
+  "speed_km_s": 1166108225099223.5,
+  "c_multiple": 3889718350.0835,
+  "dist_target_km": 2507260000000000.0,
+  "dist_earth_ly": 21743.1
+ },
+ {
+  "t": 318.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "掠过",
+  "speed_km_s": 1050075530569830.0,
+  "c_multiple": 3502674942.4424,
+  "dist_target_km": 2751830000000000.0,
+  "dist_earth_ly": 22448.5
+ },
+ {
+  "t": 319.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "掠过",
+  "speed_km_s": 981767791066771.4,
+  "c_multiple": 3274824849.2188,
+  "dist_target_km": 2904750000000000.0,
+  "dist_earth_ly": 23176.8
+ },
+ {
+  "t": 320.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "回眸远离",
+  "speed_km_s": 1408655145279371.0,
+  "c_multiple": 4698767789.8133,
+  "dist_target_km": 2956470000000000.0,
+  "dist_earth_ly": 23928.8
+ },
+ {
+  "t": 321.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "回眸远离",
+  "speed_km_s": 2047012435141234.8,
+  "c_multiple": 6828098507.8725,
+  "dist_target_km": 3734530000000000.0,
+  "dist_earth_ly": 24705.1
+ },
+ {
+  "t": 322.2,
+  "segment": "galcenter",
+  "target": "Milky Way Central Black Hole",
+  "state": "回眸远离",
+  "speed_km_s": 7046967666688756.0,
+  "c_multiple": 23506153936.2967,
+  "dist_target_km": 7526520000000000.0,
+  "dist_earth_ly": 25506.7
+ },
+ {
+  "t": 322.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1871527842734959.5,
+  "c_multiple": 6242744915.0004,
+  "dist_target_km": 5.20339e+17,
+  "dist_earth_ly": 26000.0
+ },
+ {
+  "t": 323.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.8055991155167884e+16,
+  "c_multiple": 60228303525.7941,
+  "dist_target_km": 5.35176e+17,
+  "dist_earth_ly": 27745.2
+ },
+ {
+  "t": 324.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 2.1511457853935364e+16,
+  "c_multiple": 71754499754.4113,
+  "dist_target_km": 5.55058e+17,
+  "dist_earth_ly": 29607.6
+ },
+ {
+  "t": 325.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 2.429230292756196e+16,
+  "c_multiple": 81030400463.1163,
+  "dist_target_km": 5.77988e+17,
+  "dist_earth_ly": 31595.0
+ },
+ {
+  "t": 326.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 2.6870187900395492e+16,
+  "c_multiple": 89629299147.9976,
+  "dist_target_km": 6.03577e+17,
+  "dist_earth_ly": 33715.7
+ },
+ {
+  "t": 327.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 2.9406346179964664e+16,
+  "c_multiple": 98089012566.0355,
+  "dist_target_km": 6.31715e+17,
+  "dist_earth_ly": 35978.9
+ },
+ {
+  "t": 328.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 3.19799852669059e+16,
+  "c_multiple": 106673748500.057,
+  "dist_target_km": 6.62403e+17,
+  "dist_earth_ly": 38393.9
+ },
+ {
+  "t": 329.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 3.4639356649082212e+16,
+  "c_multiple": 115544456588.972,
+  "dist_target_km": 6.95703e+17,
+  "dist_earth_ly": 40971.1
+ },
+ {
+  "t": 330.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 3.741879076557342e+16,
+  "c_multiple": 124815650851.2747,
+  "dist_target_km": 7.31721e+17,
+  "dist_earth_ly": 43721.2
+ },
+ {
+  "t": 331.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 4.034577523914583e+16,
+  "c_multiple": 134579020127.1369,
+  "dist_target_km": 7.7059e+17,
+  "dist_earth_ly": 46655.9
+ },
+ {
+  "t": 332.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 4.3444361850372856e+16,
+  "c_multiple": 144914792520.8074,
+  "dist_target_km": 8.1247e+17,
+  "dist_earth_ly": 49787.7
+ },
+ {
+  "t": 333.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 4.673699968021319e+16,
+  "c_multiple": 155897850106.0663,
+  "dist_target_km": 8.57544e+17,
+  "dist_earth_ly": 53129.6
+ },
+ {
+  "t": 334.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 5.024561809687261e+16,
+  "c_multiple": 167601341381.5521,
+  "dist_target_km": 9.06016e+17,
+  "dist_earth_ly": 56695.9
+ },
+ {
+  "t": 335.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 5.399232358024329e+16,
+  "c_multiple": 180099005626.897,
+  "dist_target_km": 9.58114e+17,
+  "dist_earth_ly": 60501.5
+ },
+ {
+  "t": 336.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 5.79998865207481e+16,
+  "c_multiple": 193466796688.8883,
+  "dist_target_km": 1.01409e+18,
+  "dist_earth_ly": 64562.6
+ },
+ {
+  "t": 337.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 6.229210969312266e+16,
+  "c_multiple": 207784112077.705,
+  "dist_target_km": 1.07421e+18,
+  "dist_earth_ly": 68896.3
+ },
+ {
+  "t": 338.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 6.6894129185292856e+16,
+  "c_multiple": 223134796757.6051,
+  "dist_target_km": 1.13878e+18,
+  "dist_earth_ly": 73520.9
+ },
+ {
+  "t": 339.8,
+  "segment": "mw_lookback",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 7.183267748427375e+16,
+  "c_multiple": 239608020707.0244,
+  "dist_target_km": 1.20811e+18,
+  "dist_earth_ly": 78455.9
+ },
+ {
+  "t": 340.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 6244460698151286.0,
+  "c_multiple": 20829278827.7925,
+  "dist_target_km": 1.22989e+18,
+  "dist_earth_ly": 80000.0
+ },
+ {
+  "t": 341.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 5.436922021527363e+16,
+  "c_multiple": 181356197477.3683,
+  "dist_target_km": 1.2744e+18,
+  "dist_earth_ly": 88465.8
+ },
+ {
+  "t": 342.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 6.540212291257254e+16,
+  "c_multiple": 218157999533.7059,
+  "dist_target_km": 1.33456e+18,
+  "dist_earth_ly": 97827.6
+ },
+ {
+  "t": 343.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 7.465189599037584e+16,
+  "c_multiple": 249011921408.5627,
+  "dist_target_km": 1.40465e+18,
+  "dist_earth_ly": 108180.0
+ },
+ {
+  "t": 344.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 8.352555187912654e+16,
+  "c_multiple": 278611251384.8716,
+  "dist_target_km": 1.48375e+18,
+  "dist_earth_ly": 119628.0
+ },
+ {
+  "t": 345.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 9.251749696095946e+16,
+  "c_multiple": 308605151637.8022,
+  "dist_target_km": 1.57175e+18,
+  "dist_earth_ly": 132287.0
+ },
+ {
+  "t": 346.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.0188498000750504e+17,
+  "c_multiple": 339851711704.8523,
+  "dist_target_km": 1.66891e+18,
+  "dist_earth_ly": 146286.0
+ },
+ {
+  "t": 347.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.1179858516460562e+17,
+  "c_multiple": 372919939048.6522,
+  "dist_target_km": 1.7757e+18,
+  "dist_earth_ly": 161767.0
+ },
+ {
+  "t": 348.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.2239245464291296e+17,
+  "c_multiple": 408257283920.4413,
+  "dist_target_km": 1.89273e+18,
+  "dist_earth_ly": 178885.0
+ },
+ {
+  "t": 349.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.3378533330825238e+17,
+  "c_multiple": 446259836557.504,
+  "dist_target_km": 2.02075e+18,
+  "dist_earth_ly": 197816.0
+ },
+ {
+  "t": 350.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.4609093208612595e+17,
+  "c_multiple": 487306895779.6329,
+  "dist_target_km": 2.16061e+18,
+  "dist_earth_ly": 218749.0
+ },
+ {
+  "t": 351.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.5942376561053466e+17,
+  "c_multiple": 531780441289.6027,
+  "dist_target_km": 2.31327e+18,
+  "dist_earth_ly": 241898.0
+ },
+ {
+  "t": 352.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.7390287760101757e+17,
+  "c_multiple": 580077560193.3842,
+  "dist_target_km": 2.47984e+18,
+  "dist_earth_ly": 267496.0
+ },
+ {
+  "t": 353.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.896545214616718e+17,
+  "c_multiple": 632619388516.0107,
+  "dist_target_km": 2.6615e+18,
+  "dist_earth_ly": 295803.0
+ },
+ {
+  "t": 354.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 2.0681431565050698e+17,
+  "c_multiple": 689858300739.8638,
+  "dist_target_km": 2.85962e+18,
+  "dist_earth_ly": 327106.0
+ },
+ {
+  "t": 355.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 2.2552914835744803e+17,
+  "c_multiple": 752284263126.6195,
+  "dist_target_km": 3.07565e+18,
+  "dist_earth_ly": 361722.0
+ },
+ {
+  "t": 356.1,
+  "segment": "three_galaxies",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.2292613337454893e+17,
+  "c_multiple": 410037444552.8878,
+  "dist_target_km": 3.31125e+18,
+  "dist_earth_ly": 400000.0
+ },
+ {
+  "t": 356.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 2.7985127816978387e+17,
+  "c_multiple": 933483383927.5032,
+  "dist_target_km": 2.36234e+19,
+  "dist_earth_ly": 400000.0
+ },
+ {
+  "t": 357.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 3.603852251923133e+17,
+  "c_multiple": 1202115715640.5625,
+  "dist_target_km": 2.32261e+19,
+  "dist_earth_ly": 416257.0
+ },
+ {
+  "t": 358.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 2.8016137981259366e+17,
+  "c_multiple": 934517771666.5364,
+  "dist_target_km": 2.29353e+19,
+  "dist_earth_ly": 433175.0
+ },
+ {
+  "t": 359.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 2.2920760779568125e+17,
+  "c_multiple": 764554283068.9932,
+  "dist_target_km": 2.27326e+19,
+  "dist_earth_ly": 450781.0
+ },
+ {
+  "t": 360.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 2.0862099341489734e+17,
+  "c_multiple": 695884729077.7987,
+  "dist_target_km": 2.26008e+19,
+  "dist_earth_ly": 469102.0
+ },
+ {
+  "t": 361.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 2.130335592967977e+17,
+  "c_multiple": 710603464536.782,
+  "dist_target_km": 2.25244e+19,
+  "dist_earth_ly": 488167.0
+ },
+ {
+  "t": 362.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 2.3210464669512566e+17,
+  "c_multiple": 774217764661.4635,
+  "dist_target_km": 2.24882e+19,
+  "dist_earth_ly": 508008.0
+ },
+ {
+  "t": 363.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 2.5733368510018378e+17,
+  "c_multiple": 858372778344.4899,
+  "dist_target_km": 2.24775e+19,
+  "dist_earth_ly": 528655.0
+ },
+ {
+  "t": 364.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 2.8452648079251837e+17,
+  "c_multiple": 949078181254.7079,
+  "dist_target_km": 2.24777e+19,
+  "dist_earth_ly": 550141.0
+ },
+ {
+  "t": 365.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 3.127689110399397e+17,
+  "c_multiple": 1043284788171.488,
+  "dist_target_km": 2.24744e+19,
+  "dist_earth_ly": 572500.0
+ },
+ {
+  "t": 366.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 3.4315856498673824e+17,
+  "c_multiple": 1144653762392.976,
+  "dist_target_km": 2.24529e+19,
+  "dist_earth_ly": 595768.0
+ },
+ {
+  "t": 367.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 3.779074182965698e+17,
+  "c_multiple": 1260563460527.649,
+  "dist_target_km": 2.2399e+19,
+  "dist_earth_ly": 619982.0
+ },
+ {
+  "t": 368.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 4.1959107625026714e+17,
+  "c_multiple": 1399605177026.3918,
+  "dist_target_km": 2.22983e+19,
+  "dist_earth_ly": 645180.0
+ },
+ {
+  "t": 369.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 4.7043983587012966e+17,
+  "c_multiple": 1569218381971.8696,
+  "dist_target_km": 2.21373e+19,
+  "dist_earth_ly": 671402.0
+ },
+ {
+  "t": 370.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 5.3177396181597005e+17,
+  "c_multiple": 1773807004230.8071,
+  "dist_target_km": 2.19031e+19,
+  "dist_earth_ly": 698690.0
+ },
+ {
+  "t": 371.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 6.037196477481693e+17,
+  "c_multiple": 2013791980544.6519,
+  "dist_target_km": 2.15841e+19,
+  "dist_earth_ly": 727087.0
+ },
+ {
+  "t": 372.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 6.852126810438801e+17,
+  "c_multiple": 2285623479707.018,
+  "dist_target_km": 2.11704e+19,
+  "dist_earth_ly": 756637.0
+ },
+ {
+  "t": 373.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 7.741757932071572e+17,
+  "c_multiple": 2582372479854.571,
+  "dist_target_km": 2.06543e+19,
+  "dist_earth_ly": 787389.0
+ },
+ {
+  "t": 374.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 8.677482232941446e+17,
+  "c_multiple": 2894496509629.154,
+  "dist_target_km": 2.00308e+19,
+  "dist_earth_ly": 819391.0
+ },
+ {
+  "t": 375.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 9.62506611212796e+17,
+  "c_multiple": 3210576468914.3584,
+  "dist_target_km": 1.92979e+19,
+  "dist_earth_ly": 852694.0
+ },
+ {
+  "t": 376.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 1.0546690787718509e+18,
+  "c_multiple": 3517997369940.0103,
+  "dist_target_km": 1.84573e+19,
+  "dist_earth_ly": 887350.0
+ },
+ {
+  "t": 377.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 1.1402949073207542e+18,
+  "c_multiple": 3803614390195.0806,
+  "dist_target_km": 1.75142e+19,
+  "dist_earth_ly": 923414.0
+ },
+ {
+  "t": 378.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 1.2154910879987996e+18,
+  "c_multiple": 4054441849897.37,
+  "dist_target_km": 1.64777e+19,
+  "dist_earth_ly": 960944.0
+ },
+ {
+  "t": 379.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 1.2766281336363617e+18,
+  "c_multiple": 4258373083009.1855,
+  "dist_target_km": 1.53605e+19,
+  "dist_earth_ly": 1000000.0
+ },
+ {
+  "t": 380.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 1.3205583110813412e+18,
+  "c_multiple": 4404908381922.474,
+  "dist_target_km": 1.41787e+19,
+  "dist_earth_ly": 1040640.0
+ },
+ {
+  "t": 381.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 1.3448224943000566e+18,
+  "c_multiple": 4485844985133.204,
+  "dist_target_km": 1.29512e+19,
+  "dist_earth_ly": 1082940.0
+ },
+ {
+  "t": 382.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "巡航",
+  "speed_km_s": 1.347827834063991e+18,
+  "c_multiple": 4495869719524.402,
+  "dist_target_km": 1.16989e+19,
+  "dist_earth_ly": 1126950.0
+ },
+ {
+  "t": 383.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "接近",
+  "speed_km_s": 3.149752052092792e+18,
+  "c_multiple": 10506441933548.549,
+  "dist_target_km": 9.58302e+18,
+  "dist_earth_ly": 1172750.0
+ },
+ {
+  "t": 384.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "接近",
+  "speed_km_s": 3.327146196785828e+18,
+  "c_multiple": 11098165107228.375,
+  "dist_target_km": 6.19619e+18,
+  "dist_earth_ly": 1220420.0
+ },
+ {
+  "t": 385.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "接近",
+  "speed_km_s": 1.6722317895597558e+18,
+  "c_multiple": 5577964838460.865,
+  "dist_target_km": 3.98302e+18,
+  "dist_earth_ly": 1270020.0
+ },
+ {
+  "t": 386.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 1.4960851242638062e+18,
+  "c_multiple": 4990402808144.714,
+  "dist_target_km": 3.93939e+18,
+  "dist_earth_ly": 1321640.0
+ },
+ {
+  "t": 387.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 1.4536430795048374e+18,
+  "c_multiple": 4848831385560.865,
+  "dist_target_km": 4.08126e+18,
+  "dist_earth_ly": 1375350.0
+ },
+ {
+  "t": 388.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 1.3898988864799214e+18,
+  "c_multiple": 4636203644855.94,
+  "dist_target_km": 4.30576e+18,
+  "dist_earth_ly": 1431250.0
+ },
+ {
+  "t": 389.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 1.3166399271794877e+18,
+  "c_multiple": 4391838060113.8667,
+  "dist_target_km": 4.58144e+18,
+  "dist_earth_ly": 1489420.0
+ },
+ {
+  "t": 390.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 1.242700907587022e+18,
+  "c_multiple": 4145204038411.874,
+  "dist_target_km": 4.8796e+18,
+  "dist_earth_ly": 1549960.0
+ },
+ {
+  "t": 391.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 1.1732908471377733e+18,
+  "c_multiple": 3913676998297.847,
+  "dist_target_km": 5.17825e+18,
+  "dist_earth_ly": 1612950.0
+ },
+ {
+  "t": 392.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 1.1109784401270156e+18,
+  "c_multiple": 3705825181656.223,
+  "dist_target_km": 5.46199e+18,
+  "dist_earth_ly": 1678500.0
+ },
+ {
+  "t": 393.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 1.0568048466600749e+18,
+  "c_multiple": 3525121524771.897,
+  "dist_target_km": 5.72061e+18,
+  "dist_earth_ly": 1746720.0
+ },
+ {
+  "t": 394.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 1.011047750336179e+18,
+  "c_multiple": 3372492280430.147,
+  "dist_target_km": 5.94751e+18,
+  "dist_earth_ly": 1817720.0
+ },
+ {
+  "t": 395.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 9.736547448410826e+17,
+  "c_multiple": 3247762639983.033,
+  "dist_target_km": 6.13847e+18,
+  "dist_earth_ly": 1891590.0
+ },
+ {
+  "t": 396.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 9.444639581960223e+17,
+  "c_multiple": 3150392656629.215,
+  "dist_target_km": 6.29086e+18,
+  "dist_earth_ly": 1968470.0
+ },
+ {
+  "t": 397.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 9.23306424011239e+17,
+  "c_multiple": 3079818719159.503,
+  "dist_target_km": 6.40305e+18,
+  "dist_earth_ly": 2048480.0
+ },
+ {
+  "t": 398.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 9.100479615330872e+17,
+  "c_multiple": 3035593248757.0693,
+  "dist_target_km": 6.47407e+18,
+  "dist_earth_ly": 2131730.0
+ },
+ {
+  "t": 399.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "掠过",
+  "speed_km_s": 9.046026953743165e+17,
+  "c_multiple": 3017429795963.4346,
+  "dist_target_km": 6.50339e+18,
+  "dist_earth_ly": 2218370.0
+ },
+ {
+  "t": 400.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "回眸远离",
+  "speed_km_s": 3.368513227700949e+18,
+  "c_multiple": 11236150669610.738,
+  "dist_target_km": 7.39717e+18,
+  "dist_earth_ly": 2308540.0
+ },
+ {
+  "t": 401.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "回眸远离",
+  "speed_km_s": 9.244092981806807e+18,
+  "c_multiple": 30834975114039.75,
+  "dist_target_km": 1.25041e+19,
+  "dist_earth_ly": 2402360.0
+ },
+ {
+  "t": 402.1,
+  "segment": "andromeda",
+  "target": "M 31",
+  "state": "回眸远离",
+  "speed_km_s": 1.7426784319140942e+19,
+  "c_multiple": 58129495436275.93,
+  "dist_target_km": 3.1376e+19,
+  "dist_earth_ly": 2500000.0
+ },
+ {
+  "t": 402.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 1.9626071574371076e+16,
+  "c_multiple": 65465528069.9926,
+  "dist_target_km": 1.56102e+18,
+  "dist_earth_ly": 2500000.0
+ },
+ {
+  "t": 403.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 1.475311014611812e+17,
+  "c_multiple": 492110783724.8568,
+  "dist_target_km": 1.67957e+18,
+  "dist_earth_ly": 2603370.0
+ },
+ {
+  "t": 404.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 1.8635219669382147e+17,
+  "c_multiple": 621604018783.6262,
+  "dist_target_km": 1.84689e+18,
+  "dist_earth_ly": 2711020.0
+ },
+ {
+  "t": 405.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 2.2455563783042874e+17,
+  "c_multiple": 749036981545.5089,
+  "dist_target_km": 2.05217e+18,
+  "dist_earth_ly": 2823120.0
+ },
+ {
+  "t": 406.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 2.662532832568411e+17,
+  "c_multiple": 888125355231.0549,
+  "dist_target_km": 2.29718e+18,
+  "dist_earth_ly": 2939860.0
+ },
+ {
+  "t": 407.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 3.1347026545234656e+17,
+  "c_multiple": 1045624254671.3652,
+  "dist_target_km": 2.58652e+18,
+  "dist_earth_ly": 3061420.0
+ },
+ {
+  "t": 408.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 3.6784730517383955e+17,
+  "c_multiple": 1227006535213.903,
+  "dist_target_km": 2.92651e+18,
+  "dist_earth_ly": 3188010.0
+ },
+ {
+  "t": 409.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 4.31040082101642e+17,
+  "c_multiple": 1437794949803.7139,
+  "dist_target_km": 3.32515e+18,
+  "dist_earth_ly": 3319830.0
+ },
+ {
+  "t": 410.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 5.0488124740052205e+17,
+  "c_multiple": 1684102564716.695,
+  "dist_target_km": 3.79214e+18,
+  "dist_earth_ly": 3457100.0
+ },
+ {
+  "t": 411.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 5.914815487226127e+17,
+  "c_multiple": 1972970076260.6,
+  "dist_target_km": 4.33916e+18,
+  "dist_earth_ly": 3600050.0
+ },
+ {
+  "t": 412.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 6.933167037485777e+17,
+  "c_multiple": 2312655589716.5957,
+  "dist_target_km": 4.98017e+18,
+  "dist_earth_ly": 3748910.0
+ },
+ {
+  "t": 413.1,
+  "segment": "local_group",
+  "target": "M 31",
+  "state": "拉远回眸",
+  "speed_km_s": 8.133169623105471e+17,
+  "c_multiple": 2712933366424.272,
+  "dist_target_km": 5.73184e+18,
+  "dist_earth_ly": 3903930.0
+ },
+ {
+  "t": 413.7,
+  "segment": "m87",
+  "target": "M 87",
+  "state": "巡航",
+  "speed_km_s": 1.9367590912777244e+20,
+  "c_multiple": 646033293898849.4,
+  "dist_target_km": 5.01228e+20,
+  "dist_earth_ly": 4000000.0
+ },
+ {
+  "t": 414.7,
+  "segment": "m87",
+  "target": "M 87",
+  "state": "巡航",
+  "speed_km_s": 2.2482630549537892e+20,
+  "c_multiple": 749939831693093.9,
+  "dist_target_km": 1.70945e+20,
+  "dist_earth_ly": 5153250.0
+ },
+ {
+  "t": 415.7,
+  "segment": "m87",
+  "target": "M 87",
+  "state": "巡航",
+  "speed_km_s": 5.992894268990548e+19,
+  "c_multiple": 199901435445402.3,
+  "dist_target_km": 4.2541e+19,
+  "dist_earth_ly": 6638990.0
+ },
+ {
+  "t": 416.7,
+  "segment": "m87",
+  "target": "M 87",
+  "state": "巡航",
+  "speed_km_s": 1.2711192298915414e+19,
+  "c_multiple": 42399973580774.38,
+  "dist_target_km": 1.21404e+19,
+  "dist_earth_ly": 8553100.0
+ },
+ {
+  "t": 417.7,
+  "segment": "m87",
+  "target": "M 87",
+  "state": "接近",
+  "speed_km_s": 1.5002875761584054e+18,
+  "c_multiple": 5004420678783.071,
+  "dist_target_km": 6.24406e+18,
+  "dist_earth_ly": 11019100.0
+ },
+ {
+  "t": 418.7,
+  "segment": "m87",
+  "target": "M 87",
+  "state": "接近",
+  "speed_km_s": 3.367944772118432e+18,
+  "c_multiple": 11234254505890.31,
+  "dist_target_km": 3.04319e+18,
+  "dist_earth_ly": 14196000.0
+ },
+ {
+  "t": 419.7,
+  "segment": "m87",
+  "target": "M 87",
+  "state": "掠过",
+  "speed_km_s": 3.618270261408622e+18,
+  "c_multiple": 12069250459291.482,
+  "dist_target_km": 2.28692e+18,
+  "dist_earth_ly": 18288900.0
+ },
+ {
+  "t": 420.7,
+  "segment": "m87",
+  "target": "M 87",
+  "state": "掠过",
+  "speed_km_s": 2.798633246178738e+18,
+  "c_multiple": 9335235665530.78,
+  "dist_target_km": 3.00872e+18,
+  "dist_earth_ly": 23561800.0
+ },
+ {
+  "t": 421.7,
+  "segment": "m87",
+  "target": "M 87",
+  "state": "掠过",
+  "speed_km_s": 2.356225839217321e+18,
+  "c_multiple": 7859523401410.322,
+  "dist_target_km": 3.4857e+18,
+  "dist_earth_ly": 30354900.0
+ },
+ {
+  "t": 422.7,
+  "segment": "m87",
+  "target": "M 87",
+  "state": "回眸远离",
+  "speed_km_s": 3.0707875944077727e+18,
+  "c_multiple": 10243044854743.387,
+  "dist_target_km": 4.06603e+18,
+  "dist_earth_ly": 39106600.0
+ },
+ {
+  "t": 423.7,
+  "segment": "m87",
+  "target": "M 87",
+  "state": "回眸远离",
+  "speed_km_s": 1.97437451514174e+19,
+  "c_multiple": 65858044872554.48,
+  "dist_target_km": 1.21047e+19,
+  "dist_earth_ly": 50381600.0
+ },
+ {
+  "t": 423.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.9442590619194067e+17,
+  "c_multiple": 648535014819.9548,
+  "dist_target_km": 1.4191e+19,
+  "dist_earth_ly": 53000000.0
+ },
+ {
+  "t": 424.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.4531970598437663e+18,
+  "c_multiple": 4847343624114.008,
+  "dist_target_km": 1.53555e+19,
+  "dist_earth_ly": 59453400.0
+ },
+ {
+  "t": 425.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.8491296410569661e+18,
+  "c_multiple": 6168032556232.506,
+  "dist_target_km": 1.70099e+19,
+  "dist_earth_ly": 66692600.0
+ },
+ {
+  "t": 426.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 2.2464619709956703e+18,
+  "c_multiple": 7493390547522.281,
+  "dist_target_km": 1.90552e+19,
+  "dist_earth_ly": 74813300.0
+ },
+ {
+  "t": 427.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 2.6869583627707325e+18,
+  "c_multiple": 8962728351127.275,
+  "dist_target_km": 2.15173e+19,
+  "dist_earth_ly": 83922800.0
+ },
+ {
+  "t": 428.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 3.192636304393992e+18,
+  "c_multiple": 10649488401719.541,
+  "dist_target_km": 2.44509e+19,
+  "dist_earth_ly": 94141500.0
+ },
+ {
+  "t": 429.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 3.782435539761025e+18,
+  "c_multiple": 12616846884657.203,
+  "dist_target_km": 2.79306e+19,
+  "dist_earth_ly": 105604000.0
+ },
+ {
+  "t": 430.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 4.476244190224263e+18,
+  "c_multiple": 14931143431981.412,
+  "dist_target_km": 3.20504e+19,
+  "dist_earth_ly": 118463000.0
+ },
+ {
+  "t": 431.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 5.296662509646652e+18,
+  "c_multiple": 17667764376002.59,
+  "dist_target_km": 3.69253e+19,
+  "dist_earth_ly": 132888000.0
+ },
+ {
+  "t": 432.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 6.27022742434844e+18,
+  "c_multiple": 20915227374894.266,
+  "dist_target_km": 4.26947e+19,
+  "dist_earth_ly": 149068000.0
+ },
+ {
+  "t": 433.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 7.428561941552599e+18,
+  "c_multiple": 24779015426574.203,
+  "dist_target_km": 4.95272e+19,
+  "dist_earth_ly": 167219000.0
+ },
+ {
+  "t": 434.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 8.809628676978517e+18,
+  "c_multiple": 29385758186680.324,
+  "dist_target_km": 5.7626e+19,
+  "dist_earth_ly": 187580000.0
+ },
+ {
+  "t": 435.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.0459188300187884e+19,
+  "c_multiple": 34888096818592.695,
+  "dist_target_km": 6.72359e+19,
+  "dist_earth_ly": 210421000.0
+ },
+ {
+  "t": 436.9,
+  "segment": "laniakea",
+  "target": "Milky Way",
+  "state": "拉远回眸",
+  "speed_km_s": 1.2432543499158936e+19,
+  "c_multiple": 41470501233086.18,
+  "dist_target_km": 7.86522e+19,
+  "dist_earth_ly": 236042000.0
+ },
+ {
+  "t": 437.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 1.270272421371501e+18,
+  "c_multiple": 4237172708899.5054,
+  "dist_target_km": 8.51463e+19,
+  "dist_earth_ly": 250000000.0
+ },
+ {
+  "t": 438.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 9.453182551146381e+18,
+  "c_multiple": 31532422844161.016,
+  "dist_target_km": 9.26985e+19,
+  "dist_earth_ly": 299084000.0
+ },
+ {
+  "t": 439.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 1.2124610367066937e+19,
+  "c_multiple": 40443346867208.17,
+  "dist_target_km": 1.03504e+20,
+  "dist_earth_ly": 357804000.0
+ },
+ {
+  "t": 440.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 1.4860202620807952e+19,
+  "c_multiple": 49568300416710.125,
+  "dist_target_km": 1.16975e+20,
+  "dist_earth_ly": 428053000.0
+ },
+ {
+  "t": 441.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 1.7942389355192392e+19,
+  "c_multiple": 59849368709577.055,
+  "dist_target_km": 1.33341e+20,
+  "dist_earth_ly": 512095000.0
+ },
+ {
+  "t": 442.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 2.153150670919838e+19,
+  "c_multiple": 71821375537066.98,
+  "dist_target_km": 1.53029e+20,
+  "dist_earth_ly": 612637000.0
+ },
+ {
+  "t": 443.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 2.5773829483504767e+19,
+  "c_multiple": 85972241114567.22,
+  "dist_target_km": 1.76621e+20,
+  "dist_earth_ly": 732918000.0
+ },
+ {
+  "t": 444.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 3.0828770938614297e+19,
+  "c_multiple": 102833710842099.62,
+  "dist_target_km": 2.04847e+20,
+  "dist_earth_ly": 876815000.0
+ },
+ {
+  "t": 445.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 3.688200538994963e+19,
+  "c_multiple": 123025127569919.16,
+  "dist_target_km": 2.38611e+20,
+  "dist_earth_ly": 1048960000.0
+ },
+ {
+  "t": 446.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 4.415565579346333e+19,
+  "c_multiple": 147287413726276.38,
+  "dist_target_km": 2.79018e+20,
+  "dist_earth_ly": 1254910000.0
+ },
+ {
+  "t": 447.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 5.291864604254997e+19,
+  "c_multiple": 176517602862944.5,
+  "dist_target_km": 3.27418e+20,
+  "dist_earth_ly": 1501290000.0
+ },
+ {
+  "t": 448.4,
+  "segment": "cosmic_web",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 6.349853219229185e+19,
+  "c_multiple": 211808304371325.62,
+  "dist_target_km": 3.8546e+20,
+  "dist_earth_ly": 1796050000.0
+ },
+ {
+  "t": 449.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 3.435383738261136e+18,
+  "c_multiple": 11459206683115.21,
+  "dist_target_km": 4.25732e+20,
+  "dist_earth_ly": 2000000000.0
+ },
+ {
+  "t": 450.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 2.7181506134308876e+19,
+  "c_multiple": 90667744998137.61,
+  "dist_target_km": 4.47819e+20,
+  "dist_earth_ly": 2331760000.0
+ },
+ {
+  "t": 451.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 3.3341139575488217e+19,
+  "c_multiple": 111214070553730.27,
+  "dist_target_km": 4.78193e+20,
+  "dist_earth_ly": 2718560000.0
+ },
+ {
+  "t": 452.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 3.888902805706558e+19,
+  "c_multiple": 129719834569906.3,
+  "dist_target_km": 5.14318e+20,
+  "dist_earth_ly": 3169530000.0
+ },
+ {
+  "t": 453.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 4.453103325240132e+19,
+  "c_multiple": 148539538150760.72,
+  "dist_target_km": 5.56006e+20,
+  "dist_earth_ly": 3695290000.0
+ },
+ {
+  "t": 454.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 5.054115735618729e+19,
+  "c_multiple": 168587154237840.4,
+  "dist_target_km": 6.03503e+20,
+  "dist_earth_ly": 4308280000.0
+ },
+ {
+  "t": 455.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 5.708785661801489e+19,
+  "c_multiple": 190424592395899.75,
+  "dist_target_km": 6.57267e+20,
+  "dist_earth_ly": 5022950000.0
+ },
+ {
+  "t": 456.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 6.43068157813818e+19,
+  "c_multiple": 214504448211908.66,
+  "dist_target_km": 7.17903e+20,
+  "dist_earth_ly": 5856170000.0
+ },
+ {
+  "t": 457.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 7.232584890509776e+19,
+  "c_multiple": 241253063494671.9,
+  "dist_target_km": 7.86147e+20,
+  "dist_earth_ly": 6827600000.0
+ },
+ {
+  "t": 458.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 8.127611806418218e+19,
+  "c_multiple": 271107947832971.12,
+  "dist_target_km": 8.62865e+20,
+  "dist_earth_ly": 7960180000.0
+ },
+ {
+  "t": 459.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 9.129852671651575e+19,
+  "c_multiple": 304539104571188.9,
+  "dist_target_km": 9.49057e+20,
+  "dist_earth_ly": 9280640000.0
+ },
+ {
+  "t": 460.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 1.0254823895812668e+20,
+  "c_multiple": 342064105422314.1,
+  "dist_target_km": 1.04587e+21,
+  "dist_earth_ly": 10820100000.0
+ },
+ {
+  "t": 461.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 1.1519849940413315e+20,
+  "c_multiple": 384260832219245.4,
+  "dist_target_km": 1.15462e+21,
+  "dist_earth_ly": 12615000000.0
+ },
+ {
+  "t": 462.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 1.294442970926833e+20,
+  "c_multiple": 431779698382816.94,
+  "dist_target_km": 1.2768e+21,
+  "dist_earth_ly": 14707600000.0
+ },
+ {
+  "t": 463.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 1.4550616565624445e+20,
+  "c_multiple": 485356324928776.1,
+  "dist_target_km": 1.41411e+21,
+  "dist_earth_ly": 17147300000.0
+ },
+ {
+  "t": 464.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 1.636343051930549e+20,
+  "c_multiple": 545825289550996.3,
+  "dist_target_km": 1.5685e+21,
+  "dist_earth_ly": 19991800000.0
+ },
+ {
+  "t": 465.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 1.841131655793692e+20,
+  "c_multiple": 614135414905498.4,
+  "dist_target_km": 1.74217e+21,
+  "dist_earth_ly": 23308100000.0
+ },
+ {
+  "t": 466.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 2.072666138672826e+20,
+  "c_multiple": 691367005194248.8,
+  "dist_target_km": 1.93762e+21,
+  "dist_earth_ly": 27174500000.0
+ },
+ {
+  "t": 467.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 2.3346380616596813e+20,
+  "c_multiple": 778751432652679.1,
+  "dist_target_km": 2.15771e+21,
+  "dist_earth_ly": 31682200000.0
+ },
+ {
+  "t": 468.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 2.6312589089317283e+20,
+  "c_multiple": 877693497189888.8,
+  "dist_target_km": 2.4057e+21,
+  "dist_earth_ly": 36937800000.0
+ },
+ {
+  "t": 469.0,
+  "segment": "horizon",
+  "target": "Milky Way",
+  "state": "巡航",
+  "speed_km_s": 2.967336827241854e+20,
+  "c_multiple": 989797023927084.2,
+  "dist_target_km": 2.68528e+21,
+  "dist_earth_ly": 43065100000.0
+ }
+]
