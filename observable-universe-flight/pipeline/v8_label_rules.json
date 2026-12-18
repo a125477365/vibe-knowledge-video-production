@@ -1,0 +1,436 @@
+{
+ "basis": "v7 manifest/timeline/gen_v7.py; global times assume solar_lookback 45->60s and universe_recede 110->140s, all other segments unchanged. Total 889->934s.",
+ "bulk_labels": {
+  "labels_size": {
+   "default": 1.3,
+   "mw_universe": 1.15,
+   "solar_lookback": 1.1
+  },
+  "rule": "Keep ALL bulk labels false (ShowLabelsPlanets/Moons/Suns/Stars/Nebulae/Galaxies/Clusters/DwarfPlanets false, as gen_v7.py:500-501 forces). Overlap in v7 is waypoint neighbour sets, not bulk labels. Only waypoint labels, tiered by radius below."
+ },
+ "galaxy_density_extras": {
+  "probe_gate": "Before full record, render stills at r=5e6 / 5e8 / 5e10 / 1.6e11 ly with GalaxyMagnLimit 7/9.5/11 x DSOBrightness 1.0/1.35/1.6 and pick the densest setting that does not wash out or turn to noise; check whether SE procedural galaxies visibly terminate near the observable sphere at r=1.6e11. If the field is empty at every setting, the sphere must be carried by the post ring + narration, and that must be reported, not hidden.",
+  "rule": "Break the unified baseline only from mw_recede onward, in steps hidden at label-switch dissolves / the forward-facing hold. Bulk galaxy labels stay false, so density adds no label clutter. StarMagnLimit stays 7 in universe (stars would dilute the galaxy field).",
+  "steps": [
+   {
+    "extras": {
+     "BloomBright": 0.3,
+     "ClusterMagnLimit": 8,
+     "DSOBrightness": 1.0,
+     "ExposureComp": -0.4,
+     "GalaxyMagnLimit": 8,
+     "NebulaMagnLimit": 7,
+     "PointOverbright": 0.9,
+     "StarMagnLimit": 7
+    },
+    "segments": [
+     "mw_a"
+    ]
+   },
+   {
+    "extras": {
+     "BloomBright": 0.3,
+     "ClusterMagnLimit": 9,
+     "DSOBrightness": 1.0,
+     "ExposureComp": -0.4,
+     "GalaxyMagnLimit": 9.5,
+     "NebulaMagnLimit": 7,
+     "PointOverbright": 0.9,
+     "StarMagnLimit": 7
+    },
+    "segments": [
+     "mw_b",
+     "uni_a"
+    ]
+   },
+   {
+    "extras": {
+     "BloomBright": 0.3,
+     "ClusterMagnLimit": 9,
+     "DSOBrightness": 1.6,
+     "ExposureComp": 0.5,
+     "GalaxyMagnLimit": 11,
+     "NebulaMagnLimit": 7,
+     "PointOverbright": 1.5,
+     "StarMagnLimit": 7
+    },
+    "segments": [
+     "uni_b"
+    ]
+   },
+   {
+    "extras": {
+     "BloomBright": 0.3,
+     "ClusterMagnLimit": 9,
+     "DSOBrightness": 2.0,
+     "ExposureComp": 0.8,
+     "GalaxyMagnLimit": 12,
+     "NebulaMagnLimit": 7,
+     "PointOverbright": 1.8,
+     "StarMagnLimit": 7
+    },
+    "segments": [
+     "uni_c"
+    ]
+   }
+  ],
+  "v7_finding": "Yes, filtered: v7 BASE_EXTRAS unified every segment at GalaxyMagnLimit 7 / NebulaMagnLimit 7 / ClusterMagnLimit 7 / StarMagnLimit 7 / DSOBrightness 1.0 / ExposureComp -0.4 / PointOverbright 0.9 / BloomBright 0.3 (gen_v7.py:448-453). v6 universe had GalaxyMagnLimit 9 and the v2 galaxy shots GalaxyMagnLimit 9 + DSOBrightness 1.5 + PointOverbright 1.5. Higher MagnLimit = fainter objects shown; 7->10 admits ~16x fainter galaxies."
+ },
+ "galcenter_waypoints_trim": {
+  "keep": [
+   [
+    "欧米伽星团",
+    "NGC 5139"
+   ],
+   [
+    "银河系中心",
+    "Milky Way Central Black Hole"
+   ]
+  ],
+  "remove": [
+   "银河系",
+   "仙女座星系",
+   "大麦哲伦云",
+   "小麦哲伦云"
+  ],
+  "why": "v7 galcenter carries the full mw_wps set 40s before mw_recede; those labels sit at frame edge/cluster before their reveal."
+ },
+ "global_offsets_s": {
+  "film_end": 934,
+  "mw_recede_start": 724,
+  "solar_lookback_start": 384,
+  "universe_recede_start": 794
+ },
+ "implementation": {
+  "mechanism": "Split solar_lookback/mw_recede/universe_recede into the phase sub-segments above, each its own .se with its own waypoint set + extras, spline sampled from the SAME continuous pos/aim functions with a time offset. Compose with 12-frame (0.5s) dissolves at label switches instead of hard cuts so names fade rather than pop; position/aim/speed are identical across the switch, only labels/density change. This uses only proven v7 machinery (per-segment .se, preroll trim, hard-cut compose); no reliance on mid-spline script commands, which are unverified in this project.",
+  "record_overhead": "3 segments become 8 sub-segments; each extra sub-segment costs one preroll+record cycle."
+ },
+ "mw_recede": {
+  "duration_s": 70,
+  "nav": "galaxy until r=200000 ly (t_local 45.5s), then off (unchanged)",
+  "phases": [
+   {
+    "id": "mw_a",
+    "r_ly": [
+     10000,
+     180000
+    ],
+    "t_local_s": [
+     0,
+     44.3
+    ],
+    "waypoints": [
+     [
+      "银河系",
+      "Milky Way"
+     ],
+     [
+      "银河系中心",
+      "Milky Way Central Black Hole"
+     ],
+     [
+      "仙女座星系",
+      "M 31"
+     ],
+     [
+      "大麦哲伦云",
+      "LMC"
+     ],
+     [
+      "小麦哲伦云",
+      "SMC"
+     ]
+    ]
+   },
+   {
+    "id": "mw_b",
+    "r_ly": [
+     180000,
+     650000
+    ],
+    "t_local_s": [
+     44.3,
+     70
+    ],
+    "waypoints": [
+     [
+      "银河系",
+      "Milky Way"
+     ],
+     [
+      "仙女座星系",
+      "M 31"
+     ],
+     [
+      "大麦哲伦云",
+      "LMC"
+     ],
+     [
+      "小麦哲伦云",
+      "SMC"
+     ]
+    ],
+    "why": "银河系中心 coincides with the 银河系 waypoint at disk centre; once the disk is <~30 deg it is pure overlap. Drop it at r=180k ly."
+   }
+  ],
+  "profile": "unchanged from v7",
+  "r0_ly": 10000,
+  "r1_ly": 650000
+ },
+ "solar_lookback": {
+  "duration_s": 60,
+  "nav": "solar until r=0.3 ly (t_local 42.3s), then galaxy (unchanged threshold, time shifts with new profile)",
+  "orbits": "ShowOrbitsPlanets true + ShowOrbitsDwarfPlanets true whole segment (lines become subpixel after ~1000 AU, no switch pop)",
+  "phases": [
+   {
+    "id": "solar_a",
+    "r_AU": [
+     25,
+     55
+    ],
+    "t_local_s": [
+     0,
+     11.6
+    ],
+    "waypoints": [
+     [
+      "太阳",
+      "Sol"
+     ],
+     [
+      "木星",
+      "Jupiter"
+     ],
+     [
+      "土星",
+      "Saturn"
+     ],
+     [
+      "天王星",
+      "Uranus"
+     ],
+     [
+      "海王星",
+      "Neptune"
+     ],
+     [
+      "冥王星",
+      "Pluto"
+     ]
+    ],
+    "why": "Neptune-orbit angular diameter 100->57 deg; only outer orbits are separable. Inner planets are within ~1.5 AU of the Sun glare; labelling them here is the v7 overlap. Inner names remain on the HUD solar nav panel."
+   },
+   {
+    "id": "solar_b",
+    "r_AU": [
+     55,
+     220
+    ],
+    "t_local_s": [
+     11.6,
+     21.1
+    ],
+    "waypoints": [
+     [
+      "太阳",
+      "Sol"
+     ],
+     [
+      "地球",
+      "Earth"
+     ],
+     [
+      "火星",
+      "Mars"
+     ],
+     [
+      "木星",
+      "Jupiter"
+     ],
+     [
+      "土星",
+      "Saturn"
+     ],
+     [
+      "天王星",
+      "Uranus"
+     ],
+     [
+      "海王星",
+      "Neptune"
+     ],
+     [
+      "冥王星",
+      "Pluto"
+     ]
+    ],
+    "why": "Readable window: Neptune orbit 57->15 deg. Mercury/Venus still omitted in-frame (sub-degree from Sun at this range, would overlap 太阳/地球); they are named in narration/nav, not as SE labels."
+   },
+   {
+    "id": "solar_c",
+    "r_AU": [
+     220,
+     221343
+    ],
+    "t_local_s": [
+     21.1,
+     60
+    ],
+    "waypoints": [
+     [
+      "太阳系",
+      "Sol"
+     ]
+    ],
+    "why": "User rule: once the system shrinks (Neptune orbit <15 deg) drop every planet name, keep only 太阳系. Drop 比邻星 waypoint too (v7 had it; it is the next segment's target and only adds a stray label)."
+   }
+  ],
+  "profile": "recede_h_unit quintic hermite log-radius, m0h=0.293 (match Pluto cruise exit speed), m1h=0.667 (match Proxima entry speed = v7 solar vend)",
+  "r0_AU": 25,
+  "r1_ly": 3.5
+ },
+ "universe_recede": {
+  "aim_phases_local_s": [
+   {
+    "aim": "lookback at Milky Way",
+    "t": [
+     0,
+     72
+    ]
+   },
+   {
+    "aim": "turn forward, trap profile, peak 14.1 deg/s (same cap as v7)",
+    "t": [
+     72,
+     87
+    ]
+   },
+   {
+    "aim": "hold forward (dark / sparse ahead), 4s only, was 5s in v7 and 25s earlier",
+    "t": [
+     87,
+     91
+    ]
+   },
+   {
+    "aim": "turn back, trap profile, peak 14.1 deg/s",
+    "t": [
+     91,
+     106
+    ]
+   },
+   {
+    "aim": "lookback decelerating; observable sphere enters frame r>46.5e9 at t=104.3, fits 45 deg at t=119.2 (r=121e9), settles as a 33 deg region and stops",
+    "t": [
+     106,
+     140
+    ]
+   }
+  ],
+  "duration_s": 140,
+  "final_annotation_post": {
+   "what": "HUD/post overlay ring + label 可观测宇宙 · 直径约930亿光年, fading in t_local 119-126s, ring angular diameter = 2*asin(46.5e9 / r_ly) deg mapped through the 45 deg vertical FOV, centred on the Milky Way waypoint. 银河系 label stays at centre.",
+   "why": "SE has no observable-universe boundary object; if procedural galaxies do not visibly terminate at the sphere, the ring is an annotation of the real scale, not fake texture. Do not add a fake galaxy shell."
+  },
+  "hud": "target switches from 距可观测宇宙边缘 (counting down to 0 at r=46.5e9, t=104.3) to 可观测宇宙全貌 after crossing; dist_earth_ly continues to 1627.5亿光年. Narration must say the ship has passed the edge and turned back to see the whole observable sphere; the old line ending at 465亿光年 no longer matches the picture.",
+  "phases": [
+   {
+    "id": "uni_a",
+    "r_ly": [
+     650000,
+     1200000
+    ],
+    "t_local_s": [
+     0,
+     20.0
+    ],
+    "waypoints": [
+     [
+      "银河系",
+      "Milky Way"
+     ],
+     [
+      "仙女座星系",
+      "M 31"
+     ],
+     [
+      "大麦哲伦云",
+      "LMC"
+     ],
+     [
+      "小麦哲伦云",
+      "SMC"
+     ]
+    ],
+    "why": "Three-galaxy labelled moment. v7 kept these labels for the full 110s; at the user's 13:32 (v7 t=812, r=5.46e6 ly) they already cluster."
+   },
+   {
+    "id": "uni_b",
+    "r_ly": [
+     1200000,
+     8264000000
+    ],
+    "t_local_s": [
+     20.0,
+     89
+    ],
+    "waypoints": [
+     [
+      "银河系",
+      "Milky Way"
+     ]
+    ],
+    "why": "User rule: only 银河系 once galaxies merge. Switch at r=1.2e6 ly, well before the v7 13:32 overlap."
+   },
+   {
+    "id": "uni_c",
+    "r_ly": [
+     8264000000,
+     162750000000
+    ],
+    "t_local_s": [
+     89,
+     140
+    ],
+    "waypoints": [
+     [
+      "银河系",
+      "Milky Way"
+     ]
+    ],
+    "why": "Same label set as uni_b; split exists only to raise galaxy density while facing forward (t=87-91 hold), so the density step is hidden and revealed on the turn back."
+   }
+  ],
+  "profile": "recede_h_unit log-radius quintic hermite, m0h=0.201 (exact match to mw vend), m1h=0.0 (true stop, v_end=0). Angular shrink rate dlnr/dt peaks 0.158/s at t=72s then declines monotonically: 0.084 at t=106, 0.043 at 118, 0.022 at 125, 0.007 at 132, 0 at 140. Deceleration is therefore perceptible for the whole second half, ~35s before the sphere fits the frame.",
+  "r0_ly": 650000,
+  "r1_ly": 162750000000,
+  "r1_note": "3.5 x 46.5e9 ly. From inside/at the edge (r<=46.5e9) the observable sphere can never fit in frame (angular diameter >=180 deg at the edge); at 3.5R it subtends 33.2 deg, i.e. a region inside the 45 deg vertical FOV with margin above the HUD bar. At 3.0R it is 38.9 deg (usable, tighter); at 2.5R 47.2 deg (overflows vertically)."
+ },
+ "version": "v8-labels-universe-B",
+ "integrated": {
+  "note": "A+B integrated 2026-12-15, see design_v8_integrated.md. B thresholds above are inputs read by gen_v8.py; times/radii below are actuals on A global trajectory. B global_offsets_s/basis (934s, v7-based) superseded.",
+  "total_s": 929,
+  "units": 22,
+  "solar_tiers_global_s": {
+   "solar_a": [
+    302.0,
+    326.208
+   ],
+   "solar_b": [
+    326.208,
+    338.792
+   ],
+   "solar_c": [
+    338.792,
+    368.0
+   ]
+  },
+  "mw_split_global_s": 770.417,
+  "mw_split_r_ly": 180064,
+  "uni_label_switch_global_s": 809.0,
+  "uni_label_switch_r_ly": 1975855,
+  "uni_density_step_global_s": 878.0,
+  "universe_local_s": 140,
+  "universe_r1_ly": 162750000000
+ }
+}
