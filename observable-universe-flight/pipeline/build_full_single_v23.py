@@ -741,7 +741,38 @@ json.dump(dict(total_s=TOTAL, centres_km={k: v.tolist() for k, v in CENTRE.items
                timeline=tl),
           open(f'{BASE}/timeline_full_single23.json', 'w'))
 # ---- .se ----
-HEADER = ['Date "1982.03.31 00:00:00"', 'StopTime', 'PauseMusic', 'FOV 45',
+# RealTime guard first: with RealTime off (the default) script time advances
+# by a fixed step per frame, so the flight runs many times too fast on
+# high-FPS systems. Enabling it only takes effect on the next run.
+REALTIME_GUARD = [
+    '// The flight timing needs RealTime mode. With RealTime off, script time',
+    '// advances by a fixed step per rendered frame, so on high-FPS systems the',
+    '// flight would run many times too fast. Enabling RealTime only takes',
+    '// effect from the next script run, so ask the user to run it again.',
+    'if { RealTime == false }',
+    'SetForce RealTime true',
+    'WaitMessage "RealTime mode has been enabled for correct flight speed. '
+    'Please open the console again and run this script once more."',
+    'Break',
+    'endif',
+    '',
+]
+# Recording variant guard (reverse): frame-by-frame capture needs RealTime
+# OFF. If it is on (e.g. after running the buyer version), turn it off and
+# ask for one more run, so recording never silently uses wrong timing.
+RECORD_GUARD = [
+    '// Recording version: frame-by-frame capture needs RealTime OFF, so script',
+    '// time advances by a fixed step per rendered frame. If RealTime is on,',
+    '// turn it off and ask the user to run this script once more.',
+    'if { RealTime == true }',
+    'SetForce RealTime false',
+    'WaitMessage "RealTime mode has been disabled for frame-by-frame '
+    'recording. Please open the console again and run this script once more."',
+    'Break',
+    'endif',
+    '',
+]
+HEADER = REALTIME_GUARD + ['Date "1982.03.31 00:00:00"', 'StopTime', 'PauseMusic', 'FOV 45',
           'HideAllDialogs', 'HideAllToolbars', 'Hide SelPointer', 'Hide Vectors',
           'Show Markers', 'Show Labels', 'Set LabelsSize 2.0', 'Set MarkersSize 1.2']
 # In-game names on (user rule): planets/dwarf/moons/stars (Proxima)/
@@ -892,6 +923,9 @@ HEADER_NOPLANET = [l.replace('Set ShowLabelsPlanets true',
                               'Set ShowLabelsDwarfPlanets false')
                    for l in HEADER]
 emit(f'{BASE}/se_v9x/full_single23.se', build_segments('full_single23', 0.0, TOTAL))
+HEADER_RECORD = RECORD_GUARD + HEADER[len(REALTIME_GUARD):]
+emit(f'{BASE}/se_v9x/full_single23_record.se',
+     build_segments('full_single23', 0.0, TOTAL), header=HEADER_RECORD)
 emit(f'{BASE}/se_v9x/probe_solar_v23.se',
      build_segments('probe_solar_v23', 357.0, 479.0))
 for nm, lo, hi in (('probe_solar_v23', 357.0, 479.0), ('full23', 0.0, TOTAL)):
