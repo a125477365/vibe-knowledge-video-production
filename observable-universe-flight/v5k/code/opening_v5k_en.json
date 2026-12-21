@@ -1,0 +1,18 @@
+{
+ "lang": "en",
+ "version": "v5k v2 opening (replaces title_voice)",
+ "text": "In May 2025, the Webb telescope, looking toward Sextans, captured the most distant galaxy humans have ever seen: MoM-z14. Its light traveled 13.5 billion years to reach Earth, and with space itself expanding, it now lies 33.8 billion light-years away. Today, we set out from Earth in one continuous flight, faster than light, toward MoM-z14 — to feel just how big the universe is.",
+ "voice": "TruthTeller",
+ "speed": 95,
+ "source_mp3": "/home/hatch/workspace/vibe-knowledge/work-v6/v4/narr_en_v5k/opening.mp3",
+ "voice_dur": 33.148,
+ "fade_out_tail": 1.0,
+ "segment_dur": 34.148,
+ "flight_dur": 1316.16,
+ "total_dur": 1350.308,
+ "audio_wav": "/home/hatch/workspace/vibe-knowledge/work-v6/v4/opening_v5k_en.wav",
+ "audio_m4a": "/home/hatch/workspace/vibe-knowledge/work-v6/v4/opening_v5k_en.m4a",
+ "subtitles": "/home/hatch/workspace/vibe-knowledge/work-v6/v4/subtitles_opening_v5k_en.ass",
+ "subtitle_cues": 10,
+ "note": "Opening picture push-in adapts to segment_dur per language; flight timeline starts at 0 after this segment."
+}

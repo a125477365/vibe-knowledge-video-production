@@ -1,0 +1,18 @@
+{
+ "lang": "zh",
+ "version": "v5k v2 opening (replaces title_voice)",
+ "text": "2025年5月，韦伯望远镜在六分仪座方向，拍到了人类目前看到的最远的星系，编号MoM-z14。它发出的光走了135亿年才到地球，算上空间膨胀，它现在距我们338亿光年。今天，我们从地球出发，一镜到底，超光速飞向MoM-z14所在的位置，亲身体验宇宙到底有多大。",
+ "voice": "avocado_v2:vd_c8_zh_cn_615dc010f130",
+ "speed": 94,
+ "source_mp3": "/home/hatch/workspace/vibe-knowledge/work-v6/v4/narr_zh_v5k/opening.mp3",
+ "voice_dur": 30.606,
+ "fade_out_tail": 1.0,
+ "segment_dur": 31.606,
+ "flight_dur": 1316.16,
+ "total_dur": 1347.766,
+ "audio_wav": "/home/hatch/workspace/vibe-knowledge/work-v6/v4/opening_v5k_zh.wav",
+ "audio_m4a": "/home/hatch/workspace/vibe-knowledge/work-v6/v4/opening_v5k_zh.m4a",
+ "subtitles": "/home/hatch/workspace/vibe-knowledge/work-v6/v4/subtitles_opening_v5k_zh.ass",
+ "subtitle_cues": 6,
+ "note": "Opening picture push-in adapts to segment_dur per language; flight timeline starts at 0 after this segment."
+}

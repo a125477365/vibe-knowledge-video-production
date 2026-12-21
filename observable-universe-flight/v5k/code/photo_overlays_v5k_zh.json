@@ -1,0 +1,317 @@
+[
+ {
+  "key": "moon",
+  "file": "01b_moon_apollo11_surface.jpg",
+  "caption": "月球表面 · 阿波罗11号奥尔德林 · 1969（阿姆斯特朗拍摄）",
+  "start": 0.0,
+  "end": 8.457,
+  "narration_start": 0.0,
+  "narration_end": 7.457,
+  "subject_window": [
+   0.0,
+   9.6
+  ],
+  "final_film_start": 31.606,
+  "final_film_end": 40.063
+ },
+ {
+  "key": "earth",
+  "file": "02_earth_blue_marble.jpg",
+  "caption": "地球「蓝色弹珠」· 阿波罗17号 · 1972",
+  "start": 20.2,
+  "end": 44.392,
+  "narration_start": 39.13,
+  "narration_end": 43.992,
+  "subject_window": [
+   22.4,
+   51.6
+  ],
+  "final_film_start": 51.806,
+  "final_film_end": 75.998
+ },
+ {
+  "key": "mars",
+  "file": "03b_mars_perseverance_surface.jpg",
+  "caption": "火星表面杰泽罗陨石坑 · 毅力号 · 2021",
+  "start": 91.2,
+  "end": 101.0,
+  "narration_start": 99.697,
+  "narration_end": 108.133,
+  "subject_window": [
+   83.0,
+   112.9
+  ],
+  "final_film_start": 122.806,
+  "final_film_end": 132.606
+ },
+ {
+  "key": "zhurong",
+  "file": "03c_mars_zhurong_lander_cnsa_2021.jpg",
+  "caption": "祝融号与着陆平台合影 · 天问一号 · CNSA · 2021",
+  "start": 101.2,
+  "end": 118.198,
+  "narration_start": 108.383,
+  "narration_end": 117.798,
+  "subject_window": [
+   101.2,
+   108.7
+  ],
+  "final_film_start": 132.806,
+  "final_film_end": 149.804
+ },
+ {
+  "key": "jupiter",
+  "file": "04_jupiter_cassini.jpg",
+  "caption": "木星 · 卡西尼号 · 2000",
+  "start": 156.7,
+  "end": 176.686,
+  "narration_start": 170.446,
+  "narration_end": 176.286,
+  "subject_window": [
+   147.4,
+   177.3
+  ],
+  "final_film_start": 188.306,
+  "final_film_end": 208.292
+ },
+ {
+  "key": "saturn",
+  "file": "05_saturn_cassini.jpg",
+  "caption": "土星 · 卡西尼号 · 2008",
+  "start": 220.3,
+  "end": 239.1,
+  "narration_start": 233.541,
+  "narration_end": 238.7,
+  "subject_window": [
+   209.3,
+   241.2
+  ],
+  "final_film_start": 251.906,
+  "final_film_end": 270.706
+ },
+ {
+  "key": "uranus",
+  "file": "06_uranus_voyager2.jpg",
+  "caption": "天王星 · 旅行者2号 · 1986",
+  "start": 280.1,
+  "end": 297.706,
+  "narration_start": 289.423,
+  "narration_end": 297.306,
+  "subject_window": [
+   272.4,
+   301.3
+  ],
+  "final_film_start": 311.706,
+  "final_film_end": 329.312
+ },
+ {
+  "key": "neptune",
+  "file": "07_neptune_voyager2.jpg",
+  "caption": "海王星 · 旅行者2号 · 1989",
+  "start": 349.2,
+  "end": 364.617,
+  "narration_start": 357.781,
+  "narration_end": 364.217,
+  "subject_window": [
+   335.3,
+   369.2
+  ],
+  "final_film_start": 380.806,
+  "final_film_end": 396.223
+ },
+ {
+  "key": "pluto",
+  "file": "08_pluto_new_horizons.jpg",
+  "caption": "冥王星 · 新视野号 · 2015",
+  "start": 414.7,
+  "end": 428.217,
+  "narration_start": 421.296,
+  "narration_end": 427.817,
+  "subject_window": [
+   401.7,
+   437.1
+  ],
+  "final_film_start": 446.306,
+  "final_film_end": 459.823
+ },
+ {
+  "key": "voyager",
+  "file": "09_voyager_testing_1977.jpg",
+  "caption": "旅行者 · NASA/JPL地面测试 · 1977（非太空实拍）",
+  "start": 461.3,
+  "end": 469.298,
+  "narration_start": 462.334,
+  "narration_end": 468.898,
+  "subject_window": [
+   449.3,
+   483.8
+  ],
+  "final_film_start": 492.906,
+  "final_film_end": 500.904
+ },
+ {
+  "key": "proxima",
+  "file": "10_proxima_centauri_hubble.jpg",
+  "caption": "比邻星 · 哈勃望远镜 · 2013公布",
+  "start": 553.4,
+  "end": 560.142,
+  "narration_start": 553.6,
+  "narration_end": 559.142,
+  "subject_window": [
+   540.8,
+   572.7
+  ],
+  "final_film_start": 585.006,
+  "final_film_end": 591.748
+ },
+ {
+  "key": "orion",
+  "file": "11_orion_nebula_hubble.jpg",
+  "caption": "猎户座大星云 · 哈勃望远镜 · 2006",
+  "start": 623.752,
+  "end": 633.846,
+  "narration_start": 626.329,
+  "narration_end": 633.446,
+  "subject_window": [
+   608.4,
+   640.3
+  ],
+  "final_film_start": 655.358,
+  "final_film_end": 665.452
+ },
+ {
+  "key": "horsehead",
+  "file": "12_horsehead_nebula_hubble.jpg",
+  "caption": "马头星云 · 哈勃红外 · 2012",
+  "start": 694.522,
+  "end": 702.237,
+  "narration_start": 695.656,
+  "narration_end": 701.837,
+  "subject_window": [
+   677.5,
+   709.4
+  ],
+  "final_film_start": 726.128,
+  "final_film_end": 733.843
+ },
+ {
+  "key": "lagoon",
+  "file": "13_lagoon_nebula_hubble.jpg",
+  "caption": "礁湖星云 · 哈勃望远镜 · 2018",
+  "start": 760.815,
+  "end": 768.153,
+  "narration_start": 761.015,
+  "narration_end": 767.153,
+  "subject_window": [
+   745.7,
+   777.6
+  ],
+  "final_film_start": 792.421,
+  "final_film_end": 799.759
+ },
+ {
+  "key": "pillars_hubble",
+  "file": "14_pillars_of_creation_hubble.jpg",
+  "caption": "创生之柱 · 哈勃望远镜 · 2014重拍",
+  "start": 828.429,
+  "end": 839.852,
+  "narration_start": 828.429,
+  "narration_end": 850.78,
+  "subject_window": [
+   813.8,
+   865.7
+  ],
+  "final_film_start": 860.035,
+  "final_film_end": 871.458
+ },
+ {
+  "key": "pillars_webb",
+  "file": "14b_pillars_of_creation_webb_2022.jpg",
+  "caption": "创生之柱 · 韦伯望远镜红外 · 2022",
+  "start": 840.052,
+  "end": 851.58,
+  "narration_start": 828.429,
+  "narration_end": 850.78,
+  "subject_window": [
+   813.8,
+   865.7
+  ],
+  "final_film_start": 871.658,
+  "final_film_end": 883.186
+ },
+ {
+  "key": "omega",
+  "file": "15_omega_centauri_hubble.jpg",
+  "caption": "欧米伽星团 · 哈勃望远镜 · 2024公布",
+  "start": 903.1,
+  "end": 910.481,
+  "narration_start": 903.3,
+  "narration_end": 909.481,
+  "subject_window": [
+   895.8,
+   931.8
+  ],
+  "final_film_start": 934.706,
+  "final_film_end": 942.087
+ },
+ {
+  "key": "sgra",
+  "file": "16_sagittarius_a_eht.jpg",
+  "caption": "人马座A* · 事件视界望远镜 · 2022公布",
+  "start": 972.4,
+  "end": 995.163,
+  "narration_start": 977.987,
+  "narration_end": 994.763,
+  "subject_window": [
+   964.0,
+   995.9
+  ],
+  "final_film_start": 1004.006,
+  "final_film_end": 1026.769
+ },
+ {
+  "key": "andromeda",
+  "file": "17b_andromeda_full_galaxy_alt.jpg",
+  "caption": "仙女座星系 · 地面天文摄影 Adam Evans · 2010",
+  "start": 1042.802,
+  "end": 1050.438,
+  "narration_start": 1043.002,
+  "narration_end": 1049.438,
+  "subject_window": [
+   996.0,
+   1083.0
+  ],
+  "final_film_start": 1074.408,
+  "final_film_end": 1082.044
+ },
+ {
+  "key": "virgo",
+  "file": "19_virgo_cluster_markarian_2022.jpg",
+  "caption": "室女座星系团·马卡良链 · 地面望远镜 Taavi Niittee · 2022",
+  "start": 1100.966,
+  "end": 1109.9,
+  "narration_start": 1101.166,
+  "narration_end": 1108.964,
+  "subject_window": [
+   1095.0,
+   1109.0
+  ],
+  "final_film_start": 1132.572,
+  "final_film_end": 1141.506
+ },
+ {
+  "key": "mom_hold",
+  "file": "18_mom_z14_naidu_2025_clean_crop_enlarged.jpg",
+  "caption": "MoM-z14 · 韦伯望远镜 · 2025（裁切放大）",
+  "start": 1217.035,
+  "end": 1316.16,
+  "narration_start": 1215.839,
+  "narration_end": 1285.376,
+  "subject_window": [
+   1217.035,
+   1316.16
+  ],
+  "final_film_start": 1248.641,
+  "final_film_end": 1347.766
+ }
+]

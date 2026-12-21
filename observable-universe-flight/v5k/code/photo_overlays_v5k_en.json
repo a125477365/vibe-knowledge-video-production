@@ -1,0 +1,317 @@
+[
+ {
+  "key": "moon",
+  "file": "01b_moon_apollo11_surface.jpg",
+  "caption": "Lunar surface · Apollo 11, Aldrin · 1969 (photographed by Armstrong)",
+  "start": 0.0,
+  "end": 8.758,
+  "narration_start": 0.0,
+  "narration_end": 7.758,
+  "subject_window": [
+   0.0,
+   9.6
+  ],
+  "final_film_start": 34.148,
+  "final_film_end": 42.906
+ },
+ {
+  "key": "earth",
+  "file": "02_earth_blue_marble.jpg",
+  "caption": "Earth, the Blue Marble · Apollo 17 · 1972",
+  "start": 20.2,
+  "end": 50.966,
+  "narration_start": 45.418,
+  "narration_end": 50.566,
+  "subject_window": [
+   22.4,
+   51.6
+  ],
+  "final_film_start": 54.348,
+  "final_film_end": 85.114
+ },
+ {
+  "key": "mars",
+  "file": "03b_mars_perseverance_surface.jpg",
+  "caption": "Martian surface, Jezero Crater · Perseverance rover · 2021",
+  "start": 91.2,
+  "end": 101.2,
+  "narration_start": 97.269,
+  "narration_end": 105.911,
+  "subject_window": [
+   83.0,
+   112.9
+  ],
+  "final_film_start": 125.348,
+  "final_film_end": 135.348
+ },
+ {
+  "key": "zhurong",
+  "file": "03c_mars_zhurong_lander_cnsa_2021.jpg",
+  "caption": "Zhurong with its landing platform · Tianwen-1 · CNSA · 2021",
+  "start": 101.4,
+  "end": 116.972,
+  "narration_start": 106.161,
+  "narration_end": 116.572,
+  "subject_window": [
+   101.4,
+   108.9
+  ],
+  "final_film_start": 135.548,
+  "final_film_end": 151.12
+ },
+ {
+  "key": "jupiter",
+  "file": "04_jupiter_cassini.jpg",
+  "caption": "Jupiter · Cassini · 2000",
+  "start": 156.7,
+  "end": 171.681,
+  "narration_start": 163.733,
+  "narration_end": 171.281,
+  "subject_window": [
+   147.4,
+   177.3
+  ],
+  "final_film_start": 190.848,
+  "final_film_end": 205.829
+ },
+ {
+  "key": "saturn",
+  "file": "05_saturn_cassini.jpg",
+  "caption": "Saturn · Cassini · 2008",
+  "start": 220.3,
+  "end": 232.411,
+  "narration_start": 225.6,
+  "narration_end": 232.011,
+  "subject_window": [
+   209.3,
+   241.2
+  ],
+  "final_film_start": 254.448,
+  "final_film_end": 266.559
+ },
+ {
+  "key": "uranus",
+  "file": "06_uranus_voyager2.jpg",
+  "caption": "Uranus · Voyager 2 · 1986",
+  "start": 280.1,
+  "end": 291.3,
+  "narration_start": 284.7,
+  "narration_end": 290.9,
+  "subject_window": [
+   272.4,
+   301.3
+  ],
+  "final_film_start": 314.248,
+  "final_film_end": 325.448
+ },
+ {
+  "key": "neptune",
+  "file": "07_neptune_voyager2.jpg",
+  "caption": "Neptune · Voyager 2 · 1989",
+  "start": 349.2,
+  "end": 359.827,
+  "narration_start": 352.258,
+  "narration_end": 359.427,
+  "subject_window": [
+   335.3,
+   369.2
+  ],
+  "final_film_start": 383.348,
+  "final_film_end": 393.975
+ },
+ {
+  "key": "pluto",
+  "file": "08_pluto_new_horizons.jpg",
+  "caption": "Pluto · New Horizons · 2015",
+  "start": 414.7,
+  "end": 429.626,
+  "narration_start": 421.847,
+  "narration_end": 429.226,
+  "subject_window": [
+   401.7,
+   437.1
+  ],
+  "final_film_start": 448.848,
+  "final_film_end": 463.774
+ },
+ {
+  "key": "voyager",
+  "file": "09_voyager_testing_1977.jpg",
+  "caption": "Voyager · NASA/JPL ground testing · 1977 (not in space)",
+  "start": 461.3,
+  "end": 470.258,
+  "narration_start": 461.5,
+  "narration_end": 469.258,
+  "subject_window": [
+   449.3,
+   483.8
+  ],
+  "final_film_start": 495.448,
+  "final_film_end": 504.406
+ },
+ {
+  "key": "proxima",
+  "file": "10_proxima_centauri_hubble.jpg",
+  "caption": "Proxima Centauri · Hubble · released 2013",
+  "start": 553.4,
+  "end": 564.295,
+  "narration_start": 553.6,
+  "narration_end": 563.295,
+  "subject_window": [
+   540.8,
+   572.7
+  ],
+  "final_film_start": 587.548,
+  "final_film_end": 598.443
+ },
+ {
+  "key": "orion",
+  "file": "11_orion_nebula_hubble.jpg",
+  "caption": "Orion Nebula · Hubble Telescope · 2006",
+  "start": 619.415,
+  "end": 628.499,
+  "narration_start": 619.615,
+  "narration_end": 627.499,
+  "subject_window": [
+   608.4,
+   640.3
+  ],
+  "final_film_start": 653.563,
+  "final_film_end": 662.647
+ },
+ {
+  "key": "horsehead",
+  "file": "12_horsehead_nebula_hubble.jpg",
+  "caption": "Horsehead Nebula · Hubble infrared · 2012",
+  "start": 691.914,
+  "end": 699.988,
+  "narration_start": 692.114,
+  "narration_end": 698.988,
+  "subject_window": [
+   677.5,
+   709.4
+  ],
+  "final_film_start": 726.062,
+  "final_film_end": 734.136
+ },
+ {
+  "key": "lagoon",
+  "file": "13_lagoon_nebula_hubble.jpg",
+  "caption": "Lagoon Nebula · Hubble Telescope · 2018",
+  "start": 755.795,
+  "end": 765.637,
+  "narration_start": 755.995,
+  "narration_end": 764.637,
+  "subject_window": [
+   745.7,
+   777.6
+  ],
+  "final_film_start": 789.943,
+  "final_film_end": 799.785
+ },
+ {
+  "key": "pillars_hubble",
+  "file": "14_pillars_of_creation_hubble.jpg",
+  "caption": "Pillars of Creation · Hubble · 2014",
+  "start": 827.806,
+  "end": 838.625,
+  "narration_start": 827.806,
+  "narration_end": 848.996,
+  "subject_window": [
+   813.8,
+   865.7
+  ],
+  "final_film_start": 861.954,
+  "final_film_end": 872.773
+ },
+ {
+  "key": "pillars_webb",
+  "file": "14b_pillars_of_creation_webb_2022.jpg",
+  "caption": "Pillars of Creation · Webb infrared · 2022",
+  "start": 838.825,
+  "end": 849.796,
+  "narration_start": 827.806,
+  "narration_end": 848.996,
+  "subject_window": [
+   813.8,
+   865.7
+  ],
+  "final_film_start": 872.973,
+  "final_film_end": 883.944
+ },
+ {
+  "key": "omega",
+  "file": "15_omega_centauri_hubble.jpg",
+  "caption": "Omega Centauri · Hubble · released 2024",
+  "start": 903.1,
+  "end": 912.9,
+  "narration_start": 903.3,
+  "narration_end": 911.9,
+  "subject_window": [
+   895.8,
+   931.8
+  ],
+  "final_film_start": 937.248,
+  "final_film_end": 947.048
+ },
+ {
+  "key": "sgra",
+  "file": "16_sagittarius_a_eht.jpg",
+  "caption": "Sagittarius A* · Event Horizon Telescope · 2022",
+  "start": 972.4,
+  "end": 993.429,
+  "narration_start": 977.987,
+  "narration_end": 993.029,
+  "subject_window": [
+   964.0,
+   995.9
+  ],
+  "final_film_start": 1006.548,
+  "final_film_end": 1027.577
+ },
+ {
+  "key": "andromeda",
+  "file": "17b_andromeda_full_galaxy_alt.jpg",
+  "caption": "Andromeda Galaxy · Adam Evans, ground-based · 2010",
+  "start": 1040.825,
+  "end": 1047.594,
+  "narration_start": 1041.025,
+  "narration_end": 1046.594,
+  "subject_window": [
+   996.0,
+   1083.0
+  ],
+  "final_film_start": 1074.973,
+  "final_film_end": 1081.742
+ },
+ {
+  "key": "virgo",
+  "file": "19_virgo_cluster_markarian_2022.jpg",
+  "caption": "Virgo Cluster, Markarian's Chain · Taavi Niittee · 2022",
+  "start": 1095.625,
+  "end": 1106.015,
+  "narration_start": 1095.825,
+  "narration_end": 1105.015,
+  "subject_window": [
+   1095.0,
+   1109.0
+  ],
+  "final_film_start": 1129.773,
+  "final_film_end": 1140.163
+ },
+ {
+  "key": "mom_hold",
+  "file": "18_mom_z14_naidu_2025_clean_crop_enlarged.jpg",
+  "caption": "MoM-z14 · Webb Telescope · 2025 (crop, enlarged)",
+  "start": 1217.334,
+  "end": 1316.16,
+  "narration_start": 1215.895,
+  "narration_end": 1285.376,
+  "subject_window": [
+   1217.334,
+   1316.16
+  ],
+  "final_film_start": 1251.482,
+  "final_film_end": 1350.308
+ }
+]
