@@ -1,0 +1,416 @@
+[Script Info]
+Title: universe flight v5k vertical subtitles en
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,2,36,36,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.99,Default,,0,0,0,,Apollo 11 landed on the Moon in 1969;
+Dialogue: 0,0:00:02.99,0:00:05.33,Default,,0,0,0,,Armstrong photographed Aldrin
+Dialogue: 0,0:00:05.33,0:00:07.76,Default,,0,0,0,,standing on the lunar surface.
+Dialogue: 0,0:00:08.16,0:00:10.81,Default,,0,0,0,,The Moon is right in front of us,
+Dialogue: 0,0:00:10.81,0:00:14.18,Default,,0,0,0,,and Earth is 380,000 kilometers beyond it.
+Dialogue: 0,0:00:14.18,0:00:17.15,Default,,0,0,0,,Light makes that trip in 1.3 seconds,
+Dialogue: 0,0:00:17.15,0:00:19.56,Default,,0,0,0,,but a passenger jet would need
+Dialogue: 0,0:00:19.56,0:00:21.81,Default,,0,0,0,,almost 18 days. We begin our
+Dialogue: 0,0:00:21.81,0:00:24.46,Default,,0,0,0,,journey from this familiar place.
+Dialogue: 0,0:00:24.96,0:00:26.33,Default,,0,0,0,,Seen from the Moon,
+Dialogue: 0,0:00:26.33,0:00:28.64,Default,,0,0,0,,Earth looks almost four times as
+Dialogue: 0,0:00:28.64,0:00:31.16,Default,,0,0,0,,large as the Moon looks from Earth.
+Dialogue: 0,0:00:31.76,0:00:35.09,Default,,0,0,0,,Earth is 12,742 kilometers across,
+Dialogue: 0,0:00:35.09,0:00:37.43,Default,,0,0,0,,and averages 150 million
+Dialogue: 0,0:00:37.43,0:00:39.77,Default,,0,0,0,,kilometers from the Sun.
+Dialogue: 0,0:00:40.37,0:00:42.23,Default,,0,0,0,,So far, it is the only
+Dialogue: 0,0:00:42.23,0:00:44.60,Default,,0,0,0,,place we know that has life.
+Dialogue: 0,0:00:45.42,0:00:47.39,Default,,0,0,0,,In 1972, Apollo 17
+Dialogue: 0,0:00:47.39,0:00:50.57,Default,,0,0,0,,photographed the Blue Marble.
+Dialogue: 0,0:00:58.80,0:01:00.48,Default,,0,0,0,,Our next stop is Mars.
+Dialogue: 0,0:01:00.48,0:01:03.15,Default,,0,0,0,,Earth and Mars come within about 55
+Dialogue: 0,0:01:03.15,0:01:06.28,Default,,0,0,0,,million kilometers of each other. A probe
+Dialogue: 0,0:01:06.28,0:01:09.19,Default,,0,0,0,,needs six to nine months to get there,
+Dialogue: 0,0:01:09.19,0:01:12.32,Default,,0,0,0,,and signals take 3 to 22 minutes one way,
+Dialogue: 0,0:01:12.32,0:01:15.53,Default,,0,0,0,,so engineers send instructions in advance.
+Dialogue: 0,0:01:16.61,0:01:19.74,Default,,0,0,0,,Mars orbits about 228 million kilometers
+Dialogue: 0,0:01:19.74,0:01:22.63,Default,,0,0,0,,from the Sun. Its sunlight is only 43
+Dialogue: 0,0:01:22.63,0:01:25.37,Default,,0,0,0,,percent as strong as Earth's, so it
+Dialogue: 0,0:01:25.37,0:01:28.58,Default,,0,0,0,,averages more than 60 degrees below zero.
+Dialogue: 0,0:01:28.58,0:01:31.47,Default,,0,0,0,,Probes found dry riverbeds from three
+Dialogue: 0,0:01:31.47,0:01:33.97,Default,,0,0,0,,to four billion years ago, so we
+Dialogue: 0,0:01:33.97,0:01:36.87,Default,,0,0,0,,keep asking: did Mars once have life?
+Dialogue: 0,0:01:37.27,0:01:40.23,Default,,0,0,0,,Perseverance landed in Jezero Crater
+Dialogue: 0,0:01:40.23,0:01:42.95,Default,,0,0,0,,in 2021; this panorama is what it
+Dialogue: 0,0:01:42.95,0:01:45.91,Default,,0,0,0,,saw standing on the Martian surface.
+Dialogue: 0,0:01:46.16,0:01:49.49,Default,,0,0,0,,That same year, China's Tianwen-1 landed
+Dialogue: 0,0:01:49.49,0:01:52.57,Default,,0,0,0,,the Zhurong rover on Utopia Planitia;
+Dialogue: 0,0:01:52.57,0:01:54.41,Default,,0,0,0,,this is Zhurong posing
+Dialogue: 0,0:01:54.41,0:01:56.57,Default,,0,0,0,,with its landing platform.
+Dialogue: 0,0:01:56.82,0:01:59.15,Default,,0,0,0,,Mars, 6,779 kilometers across,
+Dialogue: 0,0:01:59.15,0:02:01.78,Default,,0,0,0,,is half Earth's diameter. Its iron
+Dialogue: 0,0:02:01.78,0:02:04.42,Default,,0,0,0,,rusted red over billions of years.
+Dialogue: 0,0:02:04.67,0:02:07.63,Default,,0,0,0,,Mars has two irregular moons, Phobos,
+Dialogue: 0,0:02:07.63,0:02:10.75,Default,,0,0,0,,about 22 kilometers across, and Deimos,
+Dialogue: 0,0:02:10.75,0:02:13.47,Default,,0,0,0,,about 12, like captured asteroids.
+Dialogue: 0,0:02:13.72,0:02:16.65,Default,,0,0,0,,From Mars to Jupiter is another 500
+Dialogue: 0,0:02:16.65,0:02:20.09,Default,,0,0,0,,million kilometers, because the gaps grow
+Dialogue: 0,0:02:20.09,0:02:23.61,Default,,0,0,0,,wider farther out. A jet at 900 kilometers
+Dialogue: 0,0:02:23.61,0:02:26.46,Default,,0,0,0,,an hour would need about 70 years;
+Dialogue: 0,0:02:26.46,0:02:28.80,Default,,0,0,0,,even light needs 31 minutes.
+Dialogue: 0,0:02:29.05,0:02:32.59,Default,,0,0,0,,Jupiter averages 778 million kilometers
+Dialogue: 0,0:02:32.59,0:02:36.31,Default,,0,0,0,,from the Sun, so its sunlight is only 3.7
+Dialogue: 0,0:02:36.31,0:02:39.76,Default,,0,0,0,,percent as strong as Earth's. In 1610,
+Dialogue: 0,0:02:39.76,0:02:43.48,Default,,0,0,0,,Galileo saw four large moons circling it.
+Dialogue: 0,0:02:43.73,0:02:46.04,Default,,0,0,0,,In 2000, Cassini photographed
+Dialogue: 0,0:02:46.04,0:02:48.34,Default,,0,0,0,,Jupiter on its way to Saturn,
+Dialogue: 0,0:02:48.34,0:02:51.28,Default,,0,0,0,,cloud bands and Great Red Spot clear.
+Dialogue: 0,0:02:51.53,0:02:53.95,Default,,0,0,0,,Beneath the ice of one, Europa,
+Dialogue: 0,0:02:53.95,0:02:57.24,Default,,0,0,0,,may lie more water than in Earth's oceans.
+Dialogue: 0,0:02:57.49,0:02:59.66,Default,,0,0,0,,Jupiter, the largest planet,
+Dialogue: 0,0:02:59.66,0:03:02.38,Default,,0,0,0,,is about 140,000 kilometers across,
+Dialogue: 0,0:03:02.38,0:03:05.02,Default,,0,0,0,,with room for 1,300 Earths inside.
+Dialogue: 0,0:03:05.27,0:03:08.17,Default,,0,0,0,,The Great Red Spot is a storm watched
+Dialogue: 0,0:03:08.17,0:03:11.00,Default,,0,0,0,,for at least 190 years, about 16,000
+Dialogue: 0,0:03:11.00,0:03:13.83,Default,,0,0,0,,kilometers across, wider than Earth.
+Dialogue: 0,0:03:14.08,0:03:16.81,Default,,0,0,0,,Another 650 million kilometers brings
+Dialogue: 0,0:03:16.81,0:03:19.47,Default,,0,0,0,,us to Saturn, where sunlight arrives
+Dialogue: 0,0:03:19.47,0:03:22.28,Default,,0,0,0,,after 1 hour 20 minutes. Looking back,
+Dialogue: 0,0:03:22.28,0:03:24.72,Default,,0,0,0,,the Sun spans only a tenth of its
+Dialogue: 0,0:03:24.72,0:03:27.15,Default,,0,0,0,,width from Earth, and shines with
+Dialogue: 0,0:03:27.15,0:03:29.37,Default,,0,0,0,,a hundredth of the brightness.
+Dialogue: 0,0:03:29.84,0:03:33.11,Default,,0,0,0,,Saturn's rings are not solid, but
+Dialogue: 0,0:03:33.11,0:03:37.27,Default,,0,0,0,,countless ice particles in orbit. Its moon
+Dialogue: 0,0:03:37.27,0:03:41.34,Default,,0,0,0,,Titan is wider than Mercury, with a thick
+Dialogue: 0,0:03:41.34,0:03:45.20,Default,,0,0,0,,atmosphere and lakes of liquid methane.
+Dialogue: 0,0:03:45.60,0:03:48.81,Default,,0,0,0,,Cassini photographed Saturn in 2008,
+Dialogue: 0,0:03:48.81,0:03:52.01,Default,,0,0,0,,its rings nearly edge-on to the Sun.
+Dialogue: 0,0:03:52.41,0:03:53.61,Default,,0,0,0,,Enceladus sprays ice from
+Dialogue: 0,0:03:53.61,0:03:54.81,Default,,0,0,0,,cracks at its south pole,
+Dialogue: 0,0:03:54.81,0:03:56.01,Default,,0,0,0,,hinting at a global ocean under its ice.
+Dialogue: 0,0:03:56.24,0:03:58.92,Default,,0,0,0,,Saturn's main rings span 270,000
+Dialogue: 0,0:03:58.92,0:04:01.34,Default,,0,0,0,,kilometers but are only about
+Dialogue: 0,0:04:01.34,0:04:03.43,Default,,0,0,0,,10 meters thick, thinner,
+Dialogue: 0,0:04:03.43,0:04:05.68,Default,,0,0,0,,at record size, than paper.
+Dialogue: 0,0:04:07.06,0:04:09.48,Default,,0,0,0,,Saturn is only 0.69 times as
+Dialogue: 0,0:04:09.48,0:04:11.81,Default,,0,0,0,,dense as water, so in a big
+Dialogue: 0,0:04:11.81,0:04:14.31,Default,,0,0,0,,enough ocean, it would float.
+Dialogue: 0,0:04:14.71,0:04:18.10,Default,,0,0,0,,Our next stop is Uranus. It is another
+Dialogue: 0,0:04:18.10,0:04:21.40,Default,,0,0,0,,1.4 billion kilometers beyond Saturn,
+Dialogue: 0,0:04:21.40,0:04:24.34,Default,,0,0,0,,averaging 2.87 billion kilometers
+Dialogue: 0,0:04:24.34,0:04:27.10,Default,,0,0,0,,from the Sun, where sunlight is
+Dialogue: 0,0:04:27.10,0:04:30.13,Default,,0,0,0,,about 1/370 as strong as on Earth.
+Dialogue: 0,0:04:32.49,0:04:35.60,Default,,0,0,0,,Uranus is far from the Sun and releases
+Dialogue: 0,0:04:35.60,0:04:38.24,Default,,0,0,0,,almost no heat of its own, so its
+Dialogue: 0,0:04:38.24,0:04:41.51,Default,,0,0,0,,atmosphere has reached minus 224 degrees,
+Dialogue: 0,0:04:41.51,0:04:44.30,Default,,0,0,0,,the coldest measured on any planet.
+Dialogue: 0,0:04:44.70,0:04:47.59,Default,,0,0,0,,Voyager 2 flew past Uranus in 1986,
+Dialogue: 0,0:04:47.59,0:04:50.90,Default,,0,0,0,,still our only close look at the planet.
+Dialogue: 0,0:04:51.30,0:04:53.52,Default,,0,0,0,,Methane absorbs red light,
+Dialogue: 0,0:04:53.52,0:04:56.34,Default,,0,0,0,,leaving Uranus a pale blue-green.
+Dialogue: 0,0:05:00.24,0:05:03.53,Default,,0,0,0,,Uranus was knocked onto its side, tilted
+Dialogue: 0,0:05:03.53,0:05:06.99,Default,,0,0,0,,98 degrees, so each season lasts 21 years.
+Dialogue: 0,0:05:09.52,0:05:12.80,Default,,0,0,0,,One Uranian year lasts 84 Earth years.
+Dialogue: 0,0:05:12.80,0:05:15.39,Default,,0,0,0,,Since 1781, we have watched it
+Dialogue: 0,0:05:15.39,0:05:18.24,Default,,0,0,0,,complete fewer than three orbits.
+Dialogue: 0,0:05:18.64,0:05:21.44,Default,,0,0,0,,Our next stop is Neptune, another
+Dialogue: 0,0:05:21.44,0:05:24.57,Default,,0,0,0,,1.6 billion kilometers beyond Uranus.
+Dialogue: 0,0:05:24.57,0:05:27.96,Default,,0,0,0,,It is the farthest of the eight planets,
+Dialogue: 0,0:05:27.96,0:05:30.67,Default,,0,0,0,,averaging 4.5 billion kilometers
+Dialogue: 0,0:05:30.67,0:05:33.29,Default,,0,0,0,,from the Sun, where sunlight is
+Dialogue: 0,0:05:33.29,0:05:36.17,Default,,0,0,0,,about 1/900 as strong as on Earth.
+Dialogue: 0,0:05:36.42,0:05:39.13,Default,,0,0,0,,Even light needs time. Sunlight takes
+Dialogue: 0,0:05:39.13,0:05:41.76,Default,,0,0,0,,4 hours 10 minutes to reach Neptune,
+Dialogue: 0,0:05:41.76,0:05:44.69,Default,,0,0,0,,and about as long from Neptune to Earth.
+Dialogue: 0,0:05:44.69,0:05:47.18,Default,,0,0,0,,So we always see Neptune as it was
+Dialogue: 0,0:05:47.18,0:05:49.67,Default,,0,0,0,,over four hours ago, and a command
+Dialogue: 0,0:05:49.67,0:05:52.01,Default,,0,0,0,,and reply take over eight hours.
+Dialogue: 0,0:05:52.26,0:05:55.84,Default,,0,0,0,,Voyager 2 flew past Neptune in 1989 and
+Dialogue: 0,0:05:55.84,0:05:59.43,Default,,0,0,0,,photographed its Great Dark Spot storm.
+Dialogue: 0,0:06:03.31,0:06:05.86,Default,,0,0,0,,Heat escaping from Neptune's interior
+Dialogue: 0,0:06:05.86,0:06:08.13,Default,,0,0,0,,stirs its atmosphere. Winds reach
+Dialogue: 0,0:06:08.13,0:06:10.26,Default,,0,0,0,,about 2,100 kilometers an hour,
+Dialogue: 0,0:06:10.26,0:06:12.32,Default,,0,0,0,,more than twice a jet's speed,
+Dialogue: 0,0:06:12.32,0:06:14.87,Default,,0,0,0,,and faster than sound in Earth's air.
+Dialogue: 0,0:06:16.75,0:06:19.16,Default,,0,0,0,,Triton orbits Neptune backwards.
+Dialogue: 0,0:06:19.16,0:06:22.02,Default,,0,0,0,,Moons do not form that way, so Neptune
+Dialogue: 0,0:06:22.02,0:06:25.18,Default,,0,0,0,,probably captured it from the Kuiper Belt.
+Dialogue: 0,0:06:25.58,0:06:28.74,Default,,0,0,0,,Our next stop is Pluto, averaging 5.9
+Dialogue: 0,0:06:28.74,0:06:32.25,Default,,0,0,0,,billion kilometers from the Sun; sunlight
+Dialogue: 0,0:06:32.25,0:06:35.84,Default,,0,0,0,,takes about five and a half hours to reach
+Dialogue: 0,0:06:35.84,0:06:39.43,Default,,0,0,0,,it. Discovered in 1930, it takes 248 years
+Dialogue: 0,0:06:39.43,0:06:42.94,Default,,0,0,0,,per orbit and has not finished one since.
+Dialogue: 0,0:06:43.19,0:06:46.68,Default,,0,0,0,,Pluto is only 2,377 kilometers across,
+Dialogue: 0,0:06:46.68,0:06:48.71,Default,,0,0,0,,smaller than the Moon.
+Dialogue: 0,0:06:48.71,0:06:51.84,Default,,0,0,0,,Its orbit is tilted and stretched,
+Dialogue: 0,0:06:51.84,0:06:54.69,Default,,0,0,0,,so for 20 years it comes closer
+Dialogue: 0,0:06:54.69,0:06:58.01,Default,,0,0,0,,to the Sun than Neptune. So far out,
+Dialogue: 0,0:06:58.01,0:07:01.60,Default,,0,0,0,,its surface is about minus 229 degrees.
+Dialogue: 0,0:07:01.85,0:07:04.81,Default,,0,0,0,,New Horizons flew past Pluto in 2015,
+Dialogue: 0,0:07:04.81,0:07:06.90,Default,,0,0,0,,revealing its heart-shaped
+Dialogue: 0,0:07:06.90,0:07:09.23,Default,,0,0,0,,ice plain for the first time.
+Dialogue: 0,0:07:09.52,0:07:11.77,Default,,0,0,0,,Pluto's heart-shaped region is
+Dialogue: 0,0:07:11.77,0:07:14.32,Default,,0,0,0,,a nitrogen-ice glacier about 1,000
+Dialogue: 0,0:07:14.32,0:07:16.88,Default,,0,0,0,,kilometers across. Its moon Charon
+Dialogue: 0,0:07:16.88,0:07:19.20,Default,,0,0,0,,is about half Pluto's diameter.
+Dialogue: 0,0:07:19.60,0:07:21.92,Default,,0,0,0,,Far beyond Pluto, two spacecraft
+Dialogue: 0,0:07:21.92,0:07:23.87,Default,,0,0,0,,sent from Earth, one north,
+Dialogue: 0,0:07:23.87,0:07:26.48,Default,,0,0,0,,one south, are still flying outward.
+Dialogue: 0,0:07:29.86,0:07:33.30,Default,,0,0,0,,By the end of 2026, Voyager 1 will be
+Dialogue: 0,0:07:33.30,0:07:37.20,Default,,0,0,0,,about 173 astronomical units from the Sun,
+Dialogue: 0,0:07:37.20,0:07:41.10,Default,,0,0,0,,nearly six times Neptune's orbital radius.
+Dialogue: 0,0:07:41.50,0:07:43.89,Default,,0,0,0,,This is Voyager during ground
+Dialogue: 0,0:07:43.89,0:07:46.53,Default,,0,0,0,,testing in 1977; no camera could
+Dialogue: 0,0:07:46.53,0:07:49.26,Default,,0,0,0,,photograph it like this in space.
+Dialogue: 0,0:07:49.66,0:07:51.81,Default,,0,0,0,,Sunlight needs almost 24 hours
+Dialogue: 0,0:07:51.81,0:07:53.74,Default,,0,0,0,,to reach it, and its signal
+Dialogue: 0,0:07:53.74,0:07:56.03,Default,,0,0,0,,takes a full day to reach Earth.
+Dialogue: 0,0:07:57.42,0:08:00.68,Default,,0,0,0,,Voyager 1 left in 1977 and crossed
+Dialogue: 0,0:08:00.68,0:08:03.75,Default,,0,0,0,,the heliopause into interstellar
+Dialogue: 0,0:08:03.75,0:08:06.62,Default,,0,0,0,,space in 2012, after 35 years.
+Dialogue: 0,0:08:12.65,0:08:15.36,Default,,0,0,0,,Voyager 1 now flies outward at about
+Dialogue: 0,0:08:15.36,0:08:18.30,Default,,0,0,0,,17 kilometers a second. After nearly 50
+Dialogue: 0,0:08:18.30,0:08:21.09,Default,,0,0,0,,years, it is our farthest spacecraft.
+Dialogue: 0,0:08:21.49,0:08:24.35,Default,,0,0,0,,Looking back, the eight planets' orbits
+Dialogue: 0,0:08:24.35,0:08:27.22,Default,,0,0,0,,fill only a small circle in the middle,
+Dialogue: 0,0:08:27.22,0:08:30.09,Default,,0,0,0,,because the Voyagers have flown so far.
+Dialogue: 0,0:08:30.09,0:08:31.70,Default,,0,0,0,,Voyager 2 is about 145
+Dialogue: 0,0:08:31.70,0:08:34.06,Default,,0,0,0,,astronomical units from the Sun.
+Dialogue: 0,0:08:38.83,0:08:40.81,Default,,0,0,0,,Beyond the heliosphere,
+Dialogue: 0,0:08:40.81,0:08:44.26,Default,,0,0,0,,real emptiness begins. The nearest star,
+Dialogue: 0,0:08:44.26,0:08:47.46,Default,,0,0,0,,Proxima Centauri, is 4.24 light-years
+Dialogue: 0,0:08:47.46,0:08:50.48,Default,,0,0,0,,away, about 40 trillion kilometers.
+Dialogue: 0,0:08:50.48,0:08:53.67,Default,,0,0,0,,At its current speed, Voyager 1 would
+Dialogue: 0,0:08:53.67,0:08:56.86,Default,,0,0,0,,need about 75,000 years to get there.
+Dialogue: 0,0:08:58.83,0:09:01.08,Default,,0,0,0,,A jet at 900 kilometers an hour
+Dialogue: 0,0:09:01.08,0:09:03.19,Default,,0,0,0,,would need about five million
+Dialogue: 0,0:09:03.19,0:09:04.93,Default,,0,0,0,,years for that distance.
+Dialogue: 0,0:09:13.60,0:09:17.04,Default,,0,0,0,,In this Hubble image released in 2013,
+Dialogue: 0,0:09:17.04,0:09:20.03,Default,,0,0,0,,Proxima is only a point of light;
+Dialogue: 0,0:09:20.03,0:09:23.29,Default,,0,0,0,,even the nearest star shows no disk.
+Dialogue: 0,0:09:23.70,0:09:26.77,Default,,0,0,0,,Proxima has only an eighth of the Sun's
+Dialogue: 0,0:09:26.77,0:09:29.13,Default,,0,0,0,,mass, and its surface is about
+Dialogue: 0,0:09:29.13,0:09:31.97,Default,,0,0,0,,3,000 degrees. Its rocky planet lies
+Dialogue: 0,0:09:31.97,0:09:34.57,Default,,0,0,0,,in the habitable zone, but strong
+Dialogue: 0,0:09:34.57,0:09:37.10,Default,,0,0,0,,flares may strip its atmosphere.
+Dialogue: 0,0:09:39.78,0:09:42.77,Default,,0,0,0,,Proxima is a dim red dwarf, invisible
+Dialogue: 0,0:09:42.77,0:09:45.43,Default,,0,0,0,,to the naked eye. It burns slowly
+Dialogue: 0,0:09:45.43,0:09:48.34,Default,,0,0,0,,and may live for trillions of years.
+Dialogue: 0,0:09:48.74,0:09:51.89,Default,,0,0,0,,Leaving Proxima, we fly on to the Orion
+Dialogue: 0,0:09:51.89,0:09:54.80,Default,,0,0,0,,Nebula, about 1,300 light-years from
+Dialogue: 0,0:09:54.80,0:09:57.55,Default,,0,0,0,,Earth. Its light takes 1,300 years
+Dialogue: 0,0:09:57.55,0:10:00.62,Default,,0,0,0,,to reach us, so the light we see today
+Dialogue: 0,0:10:00.62,0:10:03.53,Default,,0,0,0,,set out around China's Tang dynasty.
+Dialogue: 0,0:10:07.50,0:10:09.91,Default,,0,0,0,,It spans about 24 light-years,
+Dialogue: 0,0:10:09.91,0:10:12.88,Default,,0,0,0,,with four young stars, the Trapezium,
+Dialogue: 0,0:10:12.88,0:10:15.92,Default,,0,0,0,,at its center. On clear winter nights,
+Dialogue: 0,0:10:15.92,0:10:19.22,Default,,0,0,0,,it is the fuzzy patch below Orion's belt.
+Dialogue: 0,0:10:19.62,0:10:22.27,Default,,0,0,0,,In 2006, Hubble stitched together
+Dialogue: 0,0:10:22.27,0:10:24.60,Default,,0,0,0,,the Orion Nebula, hiding over
+Dialogue: 0,0:10:24.60,0:10:27.50,Default,,0,0,0,,a thousand young stars in one image.
+Dialogue: 0,0:10:32.24,0:10:34.96,Default,,0,0,0,,Hundreds of stars are forming here.
+Dialogue: 0,0:10:34.96,0:10:37.77,Default,,0,0,0,,Gravity pulls gas tighter and hotter
+Dialogue: 0,0:10:37.77,0:10:39.95,Default,,0,0,0,,until it ignites into a star
+Dialogue: 0,0:10:39.95,0:10:42.29,Default,,0,0,0,,like the Sun. Our Sun was born
+Dialogue: 0,0:10:42.29,0:10:44.71,Default,,0,0,0,,this way 4.6 billion years ago.
+Dialogue: 0,0:10:48.44,0:10:50.89,Default,,0,0,0,,Young stars' radiation and winds
+Dialogue: 0,0:10:50.89,0:10:53.65,Default,,0,0,0,,blow the gas away, so a star-forming
+Dialogue: 0,0:10:53.65,0:10:56.41,Default,,0,0,0,,cloud is dispersed by its own stars.
+Dialogue: 0,0:10:56.81,0:10:59.95,Default,,0,0,0,,Leaving Orion, we fly to the Horsehead
+Dialogue: 0,0:10:59.95,0:11:03.00,Default,,0,0,0,,Nebula, about 1,280 light-years away.
+Dialogue: 0,0:11:03.00,0:11:05.89,Default,,0,0,0,,It shines with no light of its own;
+Dialogue: 0,0:11:05.89,0:11:08.62,Default,,0,0,0,,cold dust blocks glowing hydrogen
+Dialogue: 0,0:11:08.62,0:11:11.26,Default,,0,0,0,,behind it, and that shadow makes
+Dialogue: 0,0:11:11.26,0:11:13.49,Default,,0,0,0,,the horse's head stand out.
+Dialogue: 0,0:11:18.52,0:11:21.57,Default,,0,0,0,,The dust stands about 3.5 light-years
+Dialogue: 0,0:11:21.57,0:11:23.72,Default,,0,0,0,,tall. Where it is densest,
+Dialogue: 0,0:11:23.72,0:11:26.69,Default,,0,0,0,,gravity squeezes gas into new stars,
+Dialogue: 0,0:11:26.69,0:11:29.24,Default,,0,0,0,,while radiation from nearby hot
+Dialogue: 0,0:11:29.24,0:11:31.71,Default,,0,0,0,,stars slowly erodes its edges.
+Dialogue: 0,0:11:32.11,0:11:34.46,Default,,0,0,0,,In 2012, Hubble used infrared
+Dialogue: 0,0:11:34.46,0:11:36.32,Default,,0,0,0,,light on the Horsehead,
+Dialogue: 0,0:11:36.32,0:11:38.99,Default,,0,0,0,,making its dust half-transparent.
+Dialogue: 0,0:11:42.00,0:11:44.62,Default,,0,0,0,,The horse's head is a trick of viewpoint,
+Dialogue: 0,0:11:44.62,0:11:47.17,Default,,0,0,0,,seen from Earth. From another direction,
+Dialogue: 0,0:11:47.17,0:11:49.73,Default,,0,0,0,,this dust might resemble nothing at all.
+Dialogue: 0,0:11:49.73,0:11:51.78,Default,,0,0,0,,Shape depends on where we stand.
+Dialogue: 0,0:11:56.65,0:11:58.90,Default,,0,0,0,,Many Orion nebulae belong
+Dialogue: 0,0:11:58.90,0:12:01.50,Default,,0,0,0,,to one giant molecular cloud.
+Dialogue: 0,0:12:05.48,0:12:08.33,Default,,0,0,0,,Leaving the Horsehead, we fly to the
+Dialogue: 0,0:12:08.33,0:12:11.33,Default,,0,0,0,,Lagoon Nebula, about 4,300 light-years
+Dialogue: 0,0:12:11.33,0:12:13.87,Default,,0,0,0,,away and 110 light-years across.
+Dialogue: 0,0:12:13.87,0:12:16.71,Default,,0,0,0,,It is large and bright enough to see
+Dialogue: 0,0:12:16.71,0:12:19.56,Default,,0,0,0,,with the naked eye under dark skies.
+Dialogue: 0,0:12:23.67,0:12:26.98,Default,,0,0,0,,Ultraviolet light from young stars makes
+Dialogue: 0,0:12:26.98,0:12:29.88,Default,,0,0,0,,hydrogen glow pink. The dark clumps
+Dialogue: 0,0:12:29.88,0:12:32.78,Default,,0,0,0,,are Bok globules, dense and opaque,
+Dialogue: 0,0:12:32.78,0:12:35.59,Default,,0,0,0,,perhaps cradling new stars inside.
+Dialogue: 0,0:12:36.00,0:12:39.09,Default,,0,0,0,,For Hubble's 28th anniversary in 2018,
+Dialogue: 0,0:12:39.09,0:12:42.03,Default,,0,0,0,,it photographed the Lagoon's center,
+Dialogue: 0,0:12:42.03,0:12:44.64,Default,,0,0,0,,where young stars blow gas away.
+Dialogue: 0,0:12:50.06,0:12:52.90,Default,,0,0,0,,The Lagoon's light set out long ago,
+Dialogue: 0,0:12:52.90,0:12:55.34,Default,,0,0,0,,around the beginning of China's
+Dialogue: 0,0:12:55.34,0:12:57.47,Default,,0,0,0,,Xia dynasty. In its center,
+Dialogue: 0,0:12:57.47,0:13:00.00,Default,,0,0,0,,the Hourglass region is densest,
+Dialogue: 0,0:13:00.00,0:13:02.36,Default,,0,0,0,,where stars form most thickly.
+Dialogue: 0,0:13:04.71,0:13:07.42,Default,,0,0,0,,By now the Sun is completely lost
+Dialogue: 0,0:13:07.42,0:13:10.53,Default,,0,0,0,,among the stars. At 4,300 light-years,
+Dialogue: 0,0:13:10.53,0:13:13.65,Default,,0,0,0,,we are still only at our own doorstep.
+Dialogue: 0,0:13:14.05,0:13:17.24,Default,,0,0,0,,Leaving the Lagoon, we fly to the Eagle
+Dialogue: 0,0:13:17.24,0:13:20.19,Default,,0,0,0,,Nebula, about 5,700 light-years away
+Dialogue: 0,0:13:20.19,0:13:23.06,Default,,0,0,0,,and 70 light-years across. When its
+Dialogue: 0,0:13:23.06,0:13:26.09,Default,,0,0,0,,light set out, humans had no writing,
+Dialogue: 0,0:13:26.09,0:13:28.63,Default,,0,0,0,,and cities were just appearing.
+Dialogue: 0,0:13:31.81,0:13:34.76,Default,,0,0,0,,The Pillars of Creation stand about
+Dialogue: 0,0:13:34.76,0:13:37.64,Default,,0,0,0,,five light-years tall. Light needs
+Dialogue: 0,0:13:37.64,0:13:40.85,Default,,0,0,0,,five years from base to top, more than
+Dialogue: 0,0:13:40.85,0:13:44.06,Default,,0,0,0,,the 4.24 light-years to Proxima. About
+Dialogue: 0,0:13:44.06,0:13:47.27,Default,,0,0,0,,460 stars cluster in the Eagle Nebula.
+Dialogue: 0,0:13:47.81,0:13:50.40,Default,,0,0,0,,Hubble photographed the Pillars
+Dialogue: 0,0:13:50.40,0:13:53.17,Default,,0,0,0,,of Creation in 1995; this sharper
+Dialogue: 0,0:13:53.17,0:13:56.27,Default,,0,0,0,,view is its 2014 retake, with newborn
+Dialogue: 0,0:13:56.27,0:13:59.36,Default,,0,0,0,,stars hiding in the finger-like tips.
+Dialogue: 0,0:13:59.36,0:14:02.63,Default,,0,0,0,,In 2022, Webb looked again in infrared,
+Dialogue: 0,0:14:02.63,0:14:05.98,Default,,0,0,0,,which passes through the dust, revealing
+Dialogue: 0,0:14:05.98,0:14:09.00,Default,,0,0,0,,more young stars behind the pillars.
+Dialogue: 0,0:14:10.81,0:14:13.55,Default,,0,0,0,,Young stars' radiation is evaporating
+Dialogue: 0,0:14:13.55,0:14:15.86,Default,,0,0,0,,the Pillars. In the same place,
+Dialogue: 0,0:14:15.86,0:14:18.61,Default,,0,0,0,,stars are born as the pillars shrink.
+Dialogue: 0,0:14:36.04,0:14:39.05,Default,,0,0,0,,Leaving the Eagle, we fly to Omega
+Dialogue: 0,0:14:39.05,0:14:42.58,Default,,0,0,0,,Centauri, about 17,300 light-years away.
+Dialogue: 0,0:14:42.58,0:14:46.30,Default,,0,0,0,,It is not a nebula but a globular cluster,
+Dialogue: 0,0:14:46.30,0:14:49.57,Default,,0,0,0,,a ball of stars. Ancients saw it with
+Dialogue: 0,0:14:49.57,0:14:53.02,Default,,0,0,0,,the naked eye and took it for one star.
+Dialogue: 0,0:14:57.37,0:15:00.31,Default,,0,0,0,,About ten million stars crowd into
+Dialogue: 0,0:15:00.31,0:15:02.90,Default,,0,0,0,,a ball 150 light-years across.
+Dialogue: 0,0:15:03.30,0:15:06.37,Default,,0,0,0,,Hubble released this Omega Centauri
+Dialogue: 0,0:15:06.37,0:15:09.36,Default,,0,0,0,,mosaic in 2024, stitching together
+Dialogue: 0,0:15:09.36,0:15:11.90,Default,,0,0,0,,twenty years of observations.
+Dialogue: 0,0:15:12.30,0:15:14.74,Default,,0,0,0,,From Earth it covers more sky than
+Dialogue: 0,0:15:14.74,0:15:17.47,Default,,0,0,0,,the full Moon, but its light is spread
+Dialogue: 0,0:15:17.47,0:15:19.92,Default,,0,0,0,,so thin that it hardly stands out.
+Dialogue: 0,0:15:21.12,0:15:23.76,Default,,0,0,0,,Most of its stars are about 12 billion
+Dialogue: 0,0:15:23.76,0:15:26.20,Default,,0,0,0,,years old, over seven billion years
+Dialogue: 0,0:15:26.20,0:15:28.99,Default,,0,0,0,,older than the Sun. When they were born,
+Dialogue: 0,0:15:28.99,0:15:31.15,Default,,0,0,0,,the Milky Way itself was young.
+Dialogue: 0,0:15:31.55,0:15:34.21,Default,,0,0,0,,The galactic center is about 28,000
+Dialogue: 0,0:15:34.21,0:15:36.96,Default,,0,0,0,,light-years away. The closer we get,
+Dialogue: 0,0:15:36.96,0:15:39.85,Default,,0,0,0,,the more densely stars crowd together.
+Dialogue: 0,0:15:42.14,0:15:44.91,Default,,0,0,0,,Leaving Omega Centauri, we fly toward
+Dialogue: 0,0:15:44.91,0:15:47.91,Default,,0,0,0,,the galactic center. Dust blocks visible
+Dialogue: 0,0:15:47.91,0:15:50.83,Default,,0,0,0,,light almost completely, so astronomers
+Dialogue: 0,0:15:50.83,0:15:53.60,Default,,0,0,0,,use infrared and radio waves to watch
+Dialogue: 0,0:15:53.60,0:15:56.59,Default,,0,0,0,,stars racing around an invisible center.
+Dialogue: 0,0:16:01.99,0:16:05.50,Default,,0,0,0,,That invisible center is Sagittarius A*,
+Dialogue: 0,0:16:05.50,0:16:08.92,Default,,0,0,0,,about 4.3 million times the Sun's mass.
+Dialogue: 0,0:16:08.92,0:16:12.17,Default,,0,0,0,,The black hole itself emits no light;
+Dialogue: 0,0:16:12.17,0:16:14.54,Default,,0,0,0,,we see gas around it heated
+Dialogue: 0,0:16:14.54,0:16:16.65,Default,,0,0,0,,to extreme temperatures.
+Dialogue: 0,0:16:17.99,0:16:20.56,Default,,0,0,0,,In 2022, humans photographed
+Dialogue: 0,0:16:20.56,0:16:23.67,Default,,0,0,0,,Sagittarius A* for the first time.
+Dialogue: 0,0:16:23.67,0:16:27.16,Default,,0,0,0,,A nearby star, gripped by its gravity,
+Dialogue: 0,0:16:27.16,0:16:29.73,Default,,0,0,0,,circles it in just 16 years,
+Dialogue: 0,0:16:29.73,0:16:33.03,Default,,0,0,0,,reaching 2.5 percent of light speed.
+Dialogue: 0,0:16:35.17,0:16:38.72,Default,,0,0,0,,Our Milky Way is about 100,000 light-years
+Dialogue: 0,0:16:38.72,0:16:41.93,Default,,0,0,0,,across, with 100 to 400 billion stars.
+Dialogue: 0,0:16:41.93,0:16:44.21,Default,,0,0,0,,The Sun rides a spiral arm,
+Dialogue: 0,0:16:44.21,0:16:46.91,Default,,0,0,0,,circling the center in about 230
+Dialogue: 0,0:16:46.91,0:16:50.04,Default,,0,0,0,,million years. Last time it was here,
+Dialogue: 0,0:16:50.04,0:16:52.57,Default,,0,0,0,,dinosaurs were just appearing.
+Dialogue: 0,0:17:02.68,0:17:05.68,Default,,0,0,0,,The Large and Small Magellanic Clouds
+Dialogue: 0,0:17:05.68,0:17:09.01,Default,,0,0,0,,lie about 160,000 and 200,000 light-years
+Dialogue: 0,0:17:09.01,0:17:11.61,Default,,0,0,0,,away, satellite galaxies held by
+Dialogue: 0,0:17:11.61,0:17:14.45,Default,,0,0,0,,the Milky Way's gravity. Andromeda,
+Dialogue: 0,0:17:14.45,0:17:17.70,Default,,0,0,0,,2.5 million light-years away, approaches
+Dialogue: 0,0:17:17.70,0:17:20.62,Default,,0,0,0,,us at about 110 kilometers a second.
+Dialogue: 0,0:17:21.03,0:17:23.56,Default,,0,0,0,,This full view of Andromeda was
+Dialogue: 0,0:17:23.56,0:17:26.59,Default,,0,0,0,,photographed from the ground in 2010.
+Dialogue: 0,0:17:34.53,0:17:37.32,Default,,0,0,0,,Astronomers once predicted Andromeda
+Dialogue: 0,0:17:37.32,0:17:40.58,Default,,0,0,0,,would collide with us in about 4.5 billion
+Dialogue: 0,0:17:40.58,0:17:43.69,Default,,0,0,0,,years. A 2025 study counting surrounding
+Dialogue: 0,0:17:43.69,0:17:46.25,Default,,0,0,0,,galaxies' gravity puts the chance
+Dialogue: 0,0:17:46.25,0:17:49.27,Default,,0,0,0,,within ten billion years at about half,
+Dialogue: 0,0:17:49.27,0:17:52.07,Default,,0,0,0,,and almost none within five billion.
+Dialogue: 0,0:17:52.07,0:17:54.55,Default,,0,0,0,,The Milky Way and neighbors like
+Dialogue: 0,0:17:54.55,0:17:56.96,Default,,0,0,0,,Andromeda form the Local Group,
+Dialogue: 0,0:17:56.96,0:18:00.06,Default,,0,0,0,,which belongs to the Virgo Supercluster.
+Dialogue: 0,0:18:00.06,0:18:02.47,Default,,0,0,0,,We are now leaving that system;
+Dialogue: 0,0:18:02.47,0:18:04.79,Default,,0,0,0,,its center, the Virgo Cluster,
+Dialogue: 0,0:18:04.79,0:18:07.35,Default,,0,0,0,,lies about 54 million light-years
+Dialogue: 0,0:18:07.35,0:18:10.07,Default,,0,0,0,,away with over a thousand galaxies.
+Dialogue: 0,0:18:10.07,0:18:12.48,Default,,0,0,0,,We are not flying there; we are
+Dialogue: 0,0:18:12.48,0:18:15.42,Default,,0,0,0,,flying out of the system we belong to.
+Dialogue: 0,0:18:15.83,0:18:18.70,Default,,0,0,0,,This photo shows the Virgo Cluster,
+Dialogue: 0,0:18:18.70,0:18:21.57,Default,,0,0,0,,taken by ground telescopes in 2022;
+Dialogue: 0,0:18:21.57,0:18:25.01,Default,,0,0,0,,its galaxies line up as Markarian's Chain.
+Dialogue: 0,0:18:26.41,0:18:29.83,Default,,0,0,0,,By now, the solar system is already about
+Dialogue: 0,0:18:29.83,0:18:32.84,Default,,0,0,0,,three million light-years behind us.
+Dialogue: 0,0:18:32.84,0:18:36.09,Default,,0,0,0,,We keep flying faster than light toward
+Dialogue: 0,0:18:36.09,0:18:39.18,Default,,0,0,0,,MoM-z14, our destination 33.8 billion
+Dialogue: 0,0:18:39.18,0:18:42.68,Default,,0,0,0,,light-years away. We are on our way there.
+Dialogue: 0,0:18:49.74,0:18:52.55,Default,,0,0,0,,Every point of light sweeping past us
+Dialogue: 0,0:18:52.55,0:18:55.60,Default,,0,0,0,,on this leg is not a star, but a galaxy.
+Dialogue: 0,0:18:55.60,0:18:58.34,Default,,0,0,0,,Each spans tens of thousands to over
+Dialogue: 0,0:18:58.34,0:19:01.30,Default,,0,0,0,,a hundred thousand light-years, holding
+Dialogue: 0,0:19:01.30,0:19:04.27,Default,,0,0,0,,tens to hundreds of billions of stars —
+Dialogue: 0,0:19:04.27,0:19:07.39,Default,,0,0,0,,the same scale as the Milky Way. Galaxies
+Dialogue: 0,0:19:07.39,0:19:10.20,Default,,0,0,0,,typically sit millions of light-years
+Dialogue: 0,0:19:10.20,0:19:13.25,Default,,0,0,0,,apart, with almost nothing between them.
+Dialogue: 0,0:19:13.25,0:19:15.91,Default,,0,0,0,,The Milky Way is no longer special;
+Dialogue: 0,0:19:15.91,0:19:18.95,Default,,0,0,0,,it is one galaxy among countless others.
+Dialogue: 0,0:19:18.95,0:19:21.69,Default,,0,0,0,,The observable universe may hold 200
+Dialogue: 0,0:19:21.69,0:19:24.20,Default,,0,0,0,,billion to two trillion galaxies.
+Dialogue: 0,0:19:24.20,0:19:26.18,Default,,0,0,0,,Even a cluster like Virgo,
+Dialogue: 0,0:19:26.18,0:19:29.07,Default,,0,0,0,,on a scale of 100 million light-years,
+Dialogue: 0,0:19:29.07,0:19:31.73,Default,,0,0,0,,is just one knot in the cosmic web.
+Dialogue: 0,0:19:38.79,0:19:42.00,Default,,0,0,0,,The universe is about 13.8 billion years
+Dialogue: 0,0:19:42.00,0:19:44.89,Default,,0,0,0,,old, yet the observable universe has
+Dialogue: 0,0:19:44.89,0:19:48.19,Default,,0,0,0,,a radius of 46.5 billion light-years. The
+Dialogue: 0,0:19:48.19,0:19:51.40,Default,,0,0,0,,extra comes from space itself expanding,
+Dialogue: 0,0:19:51.40,0:19:54.69,Default,,0,0,0,,carrying galaxies ever farther apart. The
+Dialogue: 0,0:19:54.69,0:19:57.90,Default,,0,0,0,,farther a galaxy, the faster it recedes:
+Dialogue: 0,0:19:57.90,0:20:00.79,Default,,0,0,0,,every extra 3.26 million light-years
+Dialogue: 0,0:20:00.79,0:20:03.52,Default,,0,0,0,,adds about 70 kilometers a second.
+Dialogue: 0,0:20:03.52,0:20:06.41,Default,,0,0,0,,Their light is stretched and dimmed,
+Dialogue: 0,0:20:06.41,0:20:09.14,Default,,0,0,0,,some almost beyond our telescopes.
+Dialogue: 0,0:20:09.14,0:20:12.27,Default,,0,0,0,,The boundary is not the universe's end,
+Dialogue: 0,0:20:12.27,0:20:15.65,Default,,0,0,0,,only the limit of light that can reach us.
+Dialogue: 0,0:20:15.89,0:20:18.72,Default,,0,0,0,,We are here. The photo at upper left
+Dialogue: 0,0:20:18.72,0:20:21.31,Default,,0,0,0,,is MoM-z14 as Webb really saw it.
+Dialogue: 0,0:20:21.31,0:20:24.37,Default,,0,0,0,,It is astonishingly small: an effective
+Dialogue: 0,0:20:24.37,0:20:27.27,Default,,0,0,0,,radius of only about 241 light-years,
+Dialogue: 0,0:20:27.27,0:20:30.17,Default,,0,0,0,,less than one two-hundredth the Milky
+Dialogue: 0,0:20:30.17,0:20:33.00,Default,,0,0,0,,Way's diameter, with about a hundred
+Dialogue: 0,0:20:33.00,0:20:36.06,Default,,0,0,0,,million suns' worth of stars. Yet it is
+Dialogue: 0,0:20:36.06,0:20:39.35,Default,,0,0,0,,unusually bright, forming stars furiously,
+Dialogue: 0,0:20:39.35,0:20:42.10,Default,,0,0,0,,richer in nitrogen than astronomers
+Dialogue: 0,0:20:42.10,0:20:45.00,Default,,0,0,0,,expected — galaxies were not supposed
+Dialogue: 0,0:20:45.00,0:20:47.75,Default,,0,0,0,,to grow this fast when the universe
+Dialogue: 0,0:20:47.75,0:20:50.18,Default,,0,0,0,,was only 280 million years old.
+Dialogue: 0,0:20:50.43,0:20:52.72,Default,,0,0,0,,Then it was only about 2.2 billion
+Dialogue: 0,0:20:52.72,0:20:55.29,Default,,0,0,0,,light-years from us; as its light flew
+Dialogue: 0,0:20:55.29,0:20:57.58,Default,,0,0,0,,toward Earth, space kept expanding
+Dialogue: 0,0:20:57.58,0:20:59.81,Default,,0,0,0,,and the road kept growing longer,
+Dialogue: 0,0:20:59.81,0:21:02.10,Default,,0,0,0,,so by the time it reached Earth it
+Dialogue: 0,0:21:02.10,0:21:04.26,Default,,0,0,0,,had traveled 13.5 billion years.
+Dialogue: 0,0:21:04.26,0:21:06.89,Default,,0,0,0,,The expansion of space has since pushed
+Dialogue: 0,0:21:06.89,0:21:09.32,Default,,0,0,0,,the whole galaxy out to where we now
+Dialogue: 0,0:21:09.32,0:21:11.82,Default,,0,0,0,,stand, 33.8 billion light-years away,
+Dialogue: 0,0:21:11.82,0:21:14.65,Default,,0,0,0,,and here we stop. The edge of the universe
+Dialogue: 0,0:21:14.65,0:21:17.28,Default,,0,0,0,,humans can currently observe is another
+Dialogue: 0,0:21:17.28,0:21:19.98,Default,,0,0,0,,12.7 billion light-years beyond, with no
+Dialogue: 0,0:21:19.98,0:21:22.68,Default,,0,0,0,,galaxies, only the Big Bang's afterglow,
+Dialogue: 0,0:21:22.68,0:21:25.38,Default,,0,0,0,,detectable only by microwave telescopes.
+Dialogue: 0,0:21:25.63,0:21:29.05,Default,,0,0,0,,Behind MoM-z14, 33.8 billion light-years
+Dialogue: 0,0:21:29.05,0:21:32.48,Default,,0,0,0,,away, one ordinary point among countless
+Dialogue: 0,0:21:32.48,0:21:36.07,Default,,0,0,0,,galaxies is the Milky Way. Earth, the Sun,
+Dialogue: 0,0:21:36.07,0:21:39.41,Default,,0,0,0,,and everyone we know are in that point.
+Dialogue: 0,0:21:39.41,0:21:41.47,Default,,0,0,0,,How big is the universe?
+Dialogue: 0,0:21:41.47,0:21:44.29,Default,,0,0,0,,Big enough to make us this small.
+Dialogue: 0,0:21:44.29,0:21:47.72,Default,,0,0,0,,All we have loved, every road we walked,
+Dialogue: 0,0:21:47.72,0:21:50.97,Default,,0,0,0,,all we cannot let go of, is there. How
+Dialogue: 0,0:21:50.97,0:21:54.48,Default,,0,0,0,,many other places hold stories like ours?
