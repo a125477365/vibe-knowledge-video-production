@@ -1,5 +1,17 @@
 # Vibe Knowledge Video Production
 
+## Pick the format by topic first
+
+This skill holds several formats for different topics. Choose by topic, open that format's detail file, and never cross-apply another format's rules. Shared rules are only voice, no background music, subtitles, titles, covers and the upload checklist.
+
+- Physics, maths, concepts and reasoning: blackboard format, rules in the visual system below plus `blackboard-detail.md`.
+- History, territory and geography over time: map and timeline format, rules in the map sections below.
+- A journey through space on a route with waypoints and look-backs: 3D flight film, rules in `flight-films-detail.md`. The observable universe one-take production is a separate skill in the `observable-universe-flight/` folder of the same repository, not this skill.
+- A machine, vehicle or engineered system whose value is internal structure and working process: teardown 3D animation, declared and deliberately not photo-real, rules in `teardown-3d-detail.md`.
+- A real event such as a launch or recovery explained from real video: real footage main line with formula and data overlays, rules in the real-event section below.
+
+When a topic could fit two formats, propose both with the trade-off and let the user choose at trial approval; do not default to the hardest realism route.
+
 ## Learn the method before you build
 
 - Make no video without the user's explicit approval first (user 2026-12-24): do not start, remake, fix or continue any video on your own initiative, including a fix version for a known flaw. Approval covers only the video, version and action the user named. Silence, approval of an earlier version, a known flaw, an approaching publish slot and a proactive or scheduled look none of them authorize building. Propose the idea or the fix first and wait for the user to agree. A version already made without approval stays frozen, unpublished and unedited, until the user says what to do with it.

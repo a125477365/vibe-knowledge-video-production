@@ -1,0 +1,33 @@
+# Vibe Knowledge Video Production
+
+This repository holds **two separate skills**. Identify a skill by name, title and path before downloading, updating or installing anything; the newest commit in this repository may belong to the other skill.
+
+## 1. Vibe Knowledge Video Production (repository root)
+
+`SKILL.md` plus detail files. One science-explainer skill with several formats; pick the format by topic, then open that format's detail file. Formats do not cross-apply. Shared rules are voice, no background music, subtitles, titles, covers and the upload checklist.
+
+| Topic | Format | Rules live in |
+| --- | --- | --- |
+| Physics, maths, concepts, reasoning | Blackboard, horizontal 16:9 | `SKILL.md` visual system + `blackboard-detail.md` |
+| History, territory, geography over time | Map and timeline | `SKILL.md` map sections |
+| Journey through space, route with waypoints and look-backs | 3D flight film | `flight-films-detail.md` |
+| Machine, vehicle, engineered system, internal structure | Teardown 3D animation, declared, not photo-real | `teardown-3d-detail.md` |
+| Real event such as a launch or recovery, from real video | Real footage main line, formula and data overlays | `SKILL.md` real-event section |
+
+Cross-cutting detail files, all formats:
+
+- `research-and-formula-detail.md`: sources, verified numbers, live formulas, scale anchors.
+- `production-lessons-detail.md`: rendering, audio, subtitle and assembly lessons, including borrowed production methods.
+- `publishing-detail.md`: titles, covers, collections, scheduling, upload checklist, multi-platform rules.
+- `skill-maintenance-detail.md`: how this skill itself is updated, synced and verified.
+- `assets/`: blackboard style reference, pure background texture only.
+
+## 2. Observable Universe Flight (`observable-universe-flight/`)
+
+A different skill: one-take SpaceEngine flight from Earth to the edge of the observable universe, with its own `SKILL.md`, `code/`, `pipeline/`, `v5k/` and `v5k-vertical/`. It is not part of the root skill and its rules never overwrite the root skill. The root skill's `flight-films-detail.md` covers journey films in general; this folder covers that one specific production.
+
+## Standing rules that govern everything here
+
+- No video is started, remade, fixed or continued without the user's explicit approval for that video, version and action.
+- Learn continuously from good videos elsewhere, analyse why they work, adopt only what fits these topics, and record the adoption in the relevant detail file.
+- No credentials, passwords, tokens, server addresses or private details in any file in this repository.
