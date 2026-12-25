@@ -13,3 +13,13 @@ Open this file before downloading, updating, installing or pushing this skill. T
 - After pushing, read back the main file, every detail file and every referenced asset from the remote and confirm the copies now converge. Scan every pushed file for credentials before pushing and report the scan result with the commit.
 
 - Check whether the push route accepts binary assets before promising an image upload. When it accepts text only, say so plainly, keep the original image in the local skill folder, and use a text form that renders as the image, such as an SVG embedding the image, only after verifying the remote copy matches the local file byte for byte (2026-12-24, the pure blackboard reference image).
+
+## Continuous learning loop, per format
+
+Standing instruction from the user, 2026-12-26: keep learning good video methods from outside, choose what fits each kind of video in this repository, and optimise it into the relevant video rules. Learning and skill updates may be done proactively and reported; making a specific video still needs the user's explicit approval first.
+
+- Learn per format, not in general. This repository's formats are blackboard, map and timeline, 3D flight, machine-teardown 3D, and real-event footage, plus the separate observable universe flight skill. A method borrowed for one format goes into that format's detail file or section, never spread across all formats, and never across into a different skill.
+- For every good reference video, whether the user sends it or it is found while patrolling, analyse before adopting: what pipeline made it, which parts are real capability, which are topic choice, and which are weaknesses hidden by framing, cutting or annotation. State plainly what will not be borrowed and why.
+- Adopt only what fits our topics, tools and quality gate. A borrowed method that conflicts with a standing user rule, such as consent before making, one voice, no background music, or a format's realism standard, is proposed to the user first, not written in over the rule.
+- Write the adoption into the relevant detail file with its source and date, generalise it beyond the single reference video, deduplicate against existing rules, push to GitHub, read back, and report the commit. When a borrowed method is a whole new format rather than a technique, give it its own detail file and a routing entry, as teardown 3D was given on 2026-12-26.
+- After a borrowed method is first used in a real video, record whether it worked at the user's standard; a method that failed in production is revised or removed, not left as decoration.
