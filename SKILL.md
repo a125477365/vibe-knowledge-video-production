@@ -2,7 +2,7 @@
 
 ## Learn the method before you build
 
-- Make no video without the user's explicit approval first (user 2026-12-24): do not start, remake, fix or continue any video on your own initiative, including a fix version for a known flaw. Propose the idea or the fix first and wait for the user to agree before you build anything.
+- Make no video without the user's explicit approval first (user 2026-12-24): do not start, remake, fix or continue any video on your own initiative, including a fix version for a known flaw. Approval covers only the video, version and action the user named. Silence, approval of an earlier version, a known flaw, an approaching publish slot and a proactive or scheduled look none of them authorize building. Propose the idea or the fix first and wait for the user to agree. A version already made without approval stays frozen, unpublished and unedited, until the user says what to do with it.
 
 - Verify every named tutorial or reference source before you render anything longer than a trial and list what you took from each source.
 
@@ -34,9 +34,9 @@
 
 ## Format and voice
 
-- Visual system (going forward, except for a space or astronomy topic, which uses 3D animation instead, and except for a real-event film built from real footage, which follows the real-event footage section below). Horizontal chalkboard format: black board background; diagrams and formulas drawn in white chalk in step with the narration; text (titles, hook lines, subtitles, labels) appears all at once as a whole line or sentence, never written character by character (user 2026-12-12); key numbers and words in red chalk; huge bold titles top-centre; bottom-centre subtitles, one line per spoken clause; elements draw themselves in one by one inside a persistent scene; hard cuts mainly at chapter changes. Horizontal 16:9 (orientation user 2026-11-28, replacing the earlier short-vertical and long-horizontal split). Blackboard style reference image: `assets/blackboard-style-reference.jpg` in this skill folder (same image in the GitHub repo as `assets/blackboard-style-reference.svg`, which renders in the browser) (pure blackboard texture only: black board surface with chalk dust and smudges, no diagram lines, no text). Open and look at it before making a blackboard video and align the style to it.
+- Visual system (going forward, except for a space or astronomy topic, which uses 3D animation instead, and except for a real-event film built from real footage, which follows the real-event footage section below). Horizontal chalkboard format: black board background; diagrams and formulas drawn in white chalk in step with the narration; text (titles, hook lines, subtitles, labels) appears all at once as a whole line or sentence, never written character by character (user 2026-12-12); key numbers and words in red chalk; huge bold titles top-centre; bottom-centre subtitles, one line per spoken clause; elements draw themselves in one by one inside a persistent scene; hard cuts mainly at chapter changes. Horizontal 16:9 (orientation user 2026-11-28, replacing the earlier short-vertical and long-horizontal split). Blackboard style reference image: `assets/blackboard-style-reference.jpg` in this skill folder (same image in the GitHub repo as `assets/blackboard-style-reference.svg`, which renders in the browser). It is the pure background texture only, black board surface with chalk dust and smudges, no diagram lines and no text (user 2026-12-24). It is not a cover and not a finished frame, so never show a cover or a frame with diagrams in its place when the user asks for the style image. Open and look at it before making a blackboard video and align the style to it.
 
-- The blackboard format and the 3D flight format are separate formats inside this skill and must never conflict or cross-apply (user 2026-12-13). Blackboard rules (chalk drawing, static camera, diagrams drawn step by step, realistic chalk assets) apply only to blackboard videos; flight rules (continuous flight, real imagery, telemetry HUD, route with waypoints and look-backs) apply only to flight videos. Shared rules are only the common ones: voice, no background music, subtitles, titles, covers, upload checklist. When a rule is format-specific, it says so; if two rules seem to conflict, the format of the current video decides.
+- The blackboard format and the 3D flight format are separate formats inside this skill and must never conflict or cross-apply (user 2026-12-13). Blackboard rules (chalk drawing, static camera, diagrams drawn step by step, realistic chalk assets) apply only to blackboard videos; flight rules (continuous flight, real imagery, telemetry HUD, route with waypoints and look-backs) apply only to flight videos. Shared rules are only the common ones: voice, no background music, subtitles, titles, covers, upload checklist. For a flight film, open `flight-films-detail.md` before designing the route and follow it instead of the blackboard shot rules.
 
 - Voice. MAI_03 at speed 95 is the standing voice for tech and science videos (user 2026-12-12, replacing the cloned voice, which the user said does not sound good). Synthesize locally with the tts tool, language zh, speed 95; narration needs no GPU and no server. Strip any ID3 header from the output before ffmpeg reads it and verify PCM 16-bit mono 24 kHz. One voice through the whole video.
 
@@ -44,11 +44,7 @@
 
 ## Keep this skill separate when updating it
 
-- Identify a skill by name, title and path before downloading, updating or installing it. One repository can hold several skills, and its newest commit may belong to a different one (user correction 2026-12-23). This skill and the observable universe flight skill are different skills in the same repository: the root `SKILL.md` is this skill, `observable-universe-flight/SKILL.md` is the universe flight skill. Never update one with the other or merge their rules.
-
-- Before replacing any local skill file, read the title and opening lines of the downloaded file, diff it against the local file, and back the local file up. If the download would drop a local rule that is not in the downloaded version, name that rule to the user instead of silently losing it or silently merging it back.
-
-- Install a new skill in its own folder, verify skill search finds it, and report which skill changed, which did not, and the commit each matches.
+- Identify a skill by name, title and path before downloading, updating, installing or pushing it. This skill and the observable universe flight skill are different skills in the same repository: the root `SKILL.md` is this skill, `observable-universe-flight/SKILL.md` is the universe flight skill. Never update one with the other or merge their rules. Before pushing, inventory the installed local folder, any staging folder and the remote, report any divergence to the user in the same message, and push one authoritative structure whole instead of patching each divergent copy. Full procedure in `skill-maintenance-detail.md` in this skill folder. Open it with `muse.read` before any skill download, update or push.
 
 ## Real-event footage, realism and scale anchors
 
@@ -102,10 +98,6 @@
 
 - Audio finishing, chapter scoring and frame quality-control detail lives in `production-lessons-detail.md` in this skill folder. Open it with `muse.read` before mixing audio or scoring chapters.
 
-## Flight films
-
-- For a journey or flight film, open `flight-films-detail.md` in this skill folder with `muse.read` before designing the route or recording, and follow it instead of the blackboard shot rules.
-
 ## Check text and publish only after approval
 
 - Put no black background behind on screen text and use no punctuation in subtitles unless the user asked for it and keep labels inset from the frame edge by at least 140 pixels.
@@ -114,7 +106,7 @@
 
 - Send the finished video for user review and publish only after the user approves it and report only what you verified by measurement and what remains unverified.
 
-- Self-accept before presenting (agent-handbook, adopted by the user 2026-12-20): check the picture frame by frame, check speech timing and subtitles against word level timestamps, and listen through the whole film for abnormal sound where playback is available. Where it is not, measure the audio and check the transcript instead and say plainly that you did not hear it. Never claim a check you did not do, and reject a film that fails instead of presenting it. If the first frame fails, redo the still frame first, do not rescue a film by stretching or blurring it. Read this skill in full before writing a script and check the finished script against it item by item.
+- Self-accept before presenting (agent-handbook, adopted by the user 2026-12-20): check the picture frame by frame, check speech timing and subtitles against word level timestamps, and listen through the whole film for abnormal sound where playback is available. Where it is not, measure the audio and check the transcript instead and say plainly that you did not hear it. Never claim a check you did not do, and reject a film that fails instead of presenting it. If the first frame fails, redo the still frame first, do not rescue a film by stretching or blurring it. Read this skill and the detail file for the format in full before writing a script, then check the script against them item by item.
 
 - Publish through the Douyin checklist in `publishing-detail.md` in this skill folder. Open it with `muse.read` before any upload, cover, topic, chapter, collection or scheduling step.
 
@@ -136,7 +128,7 @@
 
 ## Supervise delegated work instead of waiting for it
 
-- Check every delegated agent every 5 minutes while its step runs and ask it for a progress report when it has been quiet. When the user sets a reporting cadence for a long task, such as every 10 minutes, set a real scheduled watch at that cadence and report verified state each time, what is done, what is running, what remains and the exact next step. Do not make the user ask why it is taking so long.
+- Check every delegated agent every 5 minutes while its step runs. When the user sets a reporting cadence, set a real scheduled watch at that cadence and report verified state each time, what is done, running and remaining, and the exact next step. Do not make the user ask why it is taking so long.
 
 - Treat 15 minutes with no new output file, log line or progress report as stuck, not as slow work.
 
@@ -158,16 +150,18 @@
 
 ## Alternatives for better results
 
-- Ask the user to confirm whether omitted campaigns belong in this video or in a follow up before you render the full version.
+- Ask whether omitted campaigns belong in this video or a follow up before rendering it.
 
-- Reuse an approved map style and text style across videos in a series and change only the story, the dates and the frames.
+- Reuse an approved map and text style across a series, changing only story, dates and frames.
 
 ## Reference detail files
 
-- `flight-films-detail.md` in this skill folder holds whole-trajectory design, the four planet-pass constraints, one continuous trajectory and camera in one take, orbit lines, exposure and labels, telemetry HUD, continuity checks, engine recording pitfalls, per-shot audit, the real-imagery and no-procedural-stand-ins rule, and exclusive desktop control during recording. Open it with `muse.read` before designing or recording any journey or flight film.
+- `flight-films-detail.md`: trajectory, planet-pass, one-take, HUD, recording and per-shot audit rules. Open with `muse.read` before designing or recording any journey or flight film.
 
-- `publishing-detail.md` in this skill folder holds the Douyin title, cover, topic, chapter, collection, upload and scheduling rules. Open it with `muse.read` before any upload or publish step.
+- `publishing-detail.md`: Douyin title, cover, topic, chapter, collection, upload and scheduling rules. Open before any upload or publish step.
 
-- `research-and-formula-detail.md` in this skill folder holds the community research notes, adopted practices, hook-first explainer formula and derived-formula teaching method. Open it with `muse.read` when choosing a method, researching references or structuring an explainer.
+- `research-and-formula-detail.md`: community research, adopted practices and explainer formula. Open when choosing a method or structuring an explainer.
 
-- `production-lessons-detail.md` in this skill folder holds the motion, counter, subtitle, font, frozen-shot, assembly and encoding lessons, audio finishing and chapter quality control, and the GPU and CPU split, batch, transcription and model-location detail. Open it with `muse.read` before rendering, subtitling, assembling, mixing audio, scoring chapters or routing work to the server.
+- `production-lessons-detail.md`: motion, subtitle, assembly, encoding, audio finishing, chapter quality control and GPU or CPU routing. Open before rendering, subtitling, assembling, mixing audio or routing work to the server.
+
+- `skill-maintenance-detail.md`: identity, divergence and push read-back. Open before updating this skill.
