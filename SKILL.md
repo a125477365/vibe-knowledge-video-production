@@ -40,6 +40,8 @@
 
 - The blackboard format and the 3D flight format are separate formats inside this skill and must never conflict or cross-apply (user 2026-12-13). Blackboard rules (chalk drawing, static camera, diagrams drawn step by step, realistic chalk assets) apply only to blackboard videos; flight rules (continuous flight, real imagery, telemetry HUD, route with waypoints and look-backs) apply only to flight videos. Shared rules are only the common ones: voice, no background music, subtitles, titles, covers, upload checklist. For a flight film, open `flight-films-detail.md` before designing the route and follow it instead of the blackboard shot rules.
 
+- A third format, machine-teardown 3D animation (adopted 2026-12-26), covers machines and engineered systems explained by cutaway model, colour-coded fluids, exact annotation overlay and a full working sequence, declared as 3D animation and deliberately not photo-real. It is separate from blackboard and flight and their rules do not cross-apply; it does not replace real-event footage when the user asks for that, and choosing it over realism is the user's per-film decision at trial approval. Open `teardown-3d-detail.md` before designing such a film.
+
 - Voice. MAI_03 at speed 95 is the standing voice for tech and science videos (user 2026-12-12, replacing the cloned voice, which the user said does not sound good). Synthesize locally with the tts tool, language zh, speed 95; narration needs no GPU and no server. Strip any ID3 header from the output before ffmpeg reads it and verify PCM 16-bit mono 24 kHz. One voice through the whole video.
 
 - Cadence. Publish days (user 2026-11-22): every video publishes only on Monday, Wednesday or Friday, at 18:00, this applies to all videos, short and long, series episodes and one-offs alike.
@@ -171,3 +173,5 @@
 - `skill-maintenance-detail.md`: identity, divergence and push read-back. Open before updating this skill.
 
 - `blackboard-detail.md`: causal-chain narration, plain-word terms, evidence grades, one-condition-at-a-time ordering, three visual layers and chalk texture, merged 2026-12-25 from the former `blackboard-explainer/` skill in this repository, which no longer exists as a separate skill. Open before writing a blackboard script or rendering a blackboard film. This repository holds two skills only: this one at the root, and the observable universe flight skill in its own folder.
+
+- `teardown-3d-detail.md`: machine-teardown 3D animation format, cutaway model from published dimensions, colour-coded fluids, annotation layer, dismantle-then-run structure, adopted 2026-12-26. Open before designing a machine, vehicle or engineered-system explainer.
