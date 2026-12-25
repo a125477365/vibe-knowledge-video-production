@@ -169,3 +169,5 @@
 - `production-lessons-detail.md`: motion, subtitle, assembly, encoding, audio finishing, chapter quality control and GPU or CPU routing. Open before rendering, subtitling, assembling, mixing audio or routing work to the server.
 
 - `skill-maintenance-detail.md`: identity, divergence and push read-back. Open before updating this skill.
+
+- `blackboard-detail.md`: causal-chain narration, plain-word terms, evidence grades, one-condition-at-a-time ordering, three visual layers and chalk texture, merged 2026-12-25 from the former `blackboard-explainer/` skill in this repository, which no longer exists as a separate skill. Open before writing a blackboard script or rendering a blackboard film. This repository holds two skills only: this one at the root, and the observable universe flight skill in its own folder.
