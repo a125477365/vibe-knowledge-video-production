@@ -28,6 +28,8 @@
 
 - Keep narration in Chinese when the user asked for Chinese narration and keep one voice through the whole video unless the user approved a change and set length by story completeness.
 
+- Guide the audience through the reasoning, never drop them into a concept, test or conclusion without its context (user 2026-12-25). Before every new idea, say in plain words why we are looking at it, how it connects to what came before, and what question to listen with; give the reason for a method before using it, for example why changing the situation distinguishes memorised answers from real understanding. Write narration the way a person explains to a friend: concrete example first, conclusion after, no AI-sounding parallel summaries or stacked abstract nouns. Audit every chapter opening for this before recording.
+
 - Keep narration to verifiable time, place, parties, movements and outcomes and leave out political evaluation.
 
 - Give each shot one idea and one concrete visual metaphor and keep at most three subject groups on screen and rotate compositions so consecutive shots do not repeat the same framing.
@@ -65,6 +67,8 @@
 - Verify any enlarged inset of a comparison object separately for aspect ratio and recognisability. If the object cannot be drawn recognisably at the right proportion, delete that comparison and use a fixed landmark or another anchor the user picks. Do not keep a distorted or unrecognisable object in the frame to preserve the number.
 
 - When the user cancels or replaces an anchor, remove it from the trial, the script, the narration and every chapter, not only from the trial clip. When the user sends rapid successive corrections, the latest one supersedes the earlier ones, so stop or merge intermediate renders and send only the latest version.
+
+- Borrow the AI short-drama pipeline where it helps a science film, without changing the format (analysed 2026-12-25): lock every recurring figure or realistic asset with one approved reference image fed to every generated shot, generate voice and lips in one pass for any on-screen speaking character instead of pasting lips onto separate speech, keep generated realistic inserts to a few seconds and hard-cut on sentence boundaries before drift shows, and keep hands gripping objects, readable in-picture text and precise mechanisms out of the generated layer, with every word, number and formula as exact code-drawn overlay. The blackboard format, MAI_03 narration, no background music and real-footage-first for real events are unchanged. Full rules in `production-lessons-detail.md`, section "Borrowed from AI short-drama production".
 
 ## Check the map across the whole film
 
