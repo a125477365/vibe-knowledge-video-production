@@ -1,5 +1,7 @@
 # Research and Formula Detail
 
+> 解说规则以通用解说 skill `narration-writing/` 为准；本文件钩子、证据等旧说法与之冲突时，以 `narration-writing` 为准。
+
 ## Community research - 2026-11-15
 
 - Win-Hao knowledge-video, MIT: 6-step skill, sourced research article, first screen is the question, PD/CC0 images first, beat-synced storyboard, review, render opening about 10 seconds first. Hard rules: every fact sourced, every asset licensed, no AI-drawn faces of real people, deterministic frames.

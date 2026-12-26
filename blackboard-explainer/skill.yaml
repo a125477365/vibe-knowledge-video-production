@@ -1,5 +1,5 @@
 name: "blackboard_explainer"
 title: "Blackboard Explainer Video"
-description: "Write and produce blackboard chalk science explainer videos: hook-first narration with full causal context, plain-language terms, ordered condition-by-condition exploration, mechanism explanation, evidence grades, chalk apparatus animation with live counters and side-by-side comparison. Analyze and get script approval before rendering."
+description: "Write and produce blackboard chalk science explainer videos: narration per the narration_writing skill, ordered condition-by-condition exploration, mechanism explanation, chalk apparatus animation with live counters and side-by-side comparison. Analyze and get script approval before rendering."
 category: "Media"
 include_in_prompt: true

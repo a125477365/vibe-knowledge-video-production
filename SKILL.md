@@ -1,5 +1,7 @@
 # Vibe Knowledge Video Production
 
+> 解说规则以通用解说 skill `narration-writing/` 为准；本文件钩子、证据等旧说法与之冲突时，以 `narration-writing` 为准。
+
 ## Pick the format by topic first
 
 This skill holds several formats for different topics. Choose by topic, open that format's detail file, and never cross-apply another format's rules. Shared rules are only voice, no background music, subtitles, titles, covers and the upload checklist.

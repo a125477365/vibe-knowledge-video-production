@@ -1,5 +1,7 @@
 # Blackboard Detail
 
+> 解说规则以通用解说 skill `narration-writing/` 为准；本文件钩子、证据等旧说法与之冲突时，以 `narration-writing` 为准。
+
 Merged 2026-12-25 from the former `blackboard-explainer/` skill in this repository, at the user's direction, so blackboard rules live in one place. Source: the Universe Meaning and twin-paradox blackboard episodes, plus the user's line-by-line corrections on the carbon-based life episode of 2026-12-24. Rules already in `SKILL.md` and `research-and-formula-detail.md` (hook first, guess-measure-explain chapters, live counters and formulas, MAI_03 voice, no music, subtitle timing, upload checklist) are not repeated here.
 
 ## Analyse first, build after (user 2026-12-24)
