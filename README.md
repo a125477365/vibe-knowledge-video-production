@@ -1,6 +1,10 @@
 # Vibe Knowledge Video Production
 
-This repository holds **four separate skills**. Identify a skill by name, title and path before downloading, updating or installing anything; the newest commit in this repository may belong to the other skill.
+This repository holds **five separate skills**. Start at `master-skill/SKILL.md`, the routing entry: it says which format fits the topic and which files to open in full before writing a script. Identify a skill by name, title and path before downloading, updating or installing anything; the newest commit in this repository may belong to the other skill.
+
+## 0. Master Skill (`master-skill/`) — routing entry, read first
+
+Topic to format to files: narration always from `narration-writing/` in full, then the format detail file, then cross-cutting files by stage. It holds no rules of its own.
 
 ## 1. Vibe Knowledge Video Production (repository root)
 

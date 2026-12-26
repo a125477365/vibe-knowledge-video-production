@@ -1,5 +1,7 @@
 # Skill Maintenance Detail
 
+> 总入口 `master-skill/SKILL.md`：先读它按题材路由，再全文读 `narration-writing/`（共用解说，宇宙意义范本标准），然后读本文件。本文件只管本格式，不复述解说条文。
+
 Open this file before downloading, updating, installing or pushing this skill. The main `SKILL.md` keeps the core identity and convergence rules. This file holds the full procedure.
 
 - Identify a skill by name, title and path before downloading, updating or installing it. One repository can hold several skills, and its newest commit may belong to a different one (user correction 2026-12-23). This skill and the observable universe flight skill are different skills in the same repository: the root `SKILL.md` is this skill, `observable-universe-flight/SKILL.md` is the universe flight skill. Never update one with the other or merge their rules.

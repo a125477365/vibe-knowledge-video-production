@@ -1,6 +1,6 @@
 # Vibe Knowledge Video Production
 
-> 解说规则以通用解说 skill `narration-writing/` 为准；本文件钩子、证据等旧说法与之冲突时，以 `narration-writing` 为准。
+> 总入口 `master-skill/SKILL.md`：先读它按题材路由。解说规则以通用解说 skill `narration-writing/` 为准（全文先读，宇宙意义范本标准）；本文件钩子、证据等旧说法与之冲突时，以 `narration-writing` 为准。
 
 ## Pick the format by topic first
 
@@ -138,6 +138,6 @@ When a topic could fit two formats, propose both with the trade-off and let the 
 
 - `skill-maintenance-detail.md`: identity, divergence and push read-back. Open before updating this skill.
 
-- `blackboard-detail.md`: blackboard ordering, visual layers and chalk texture; narration rules are in `narration-writing/`, not restated there. Open before writing a blackboard script or rendering a blackboard film. This repository holds four skills: this one at the root, `narration-writing/` (shared narration), `blackboard-explainer/` (kept separate, carbon-episode specific rules retained), and `observable-universe-flight/` (separate flight production). Identify each by name, title and path before updating or installing; never overwrite one with another.
+- `blackboard-detail.md`: blackboard ordering, visual layers and chalk texture; narration rules are in `narration-writing/`, not restated there. Open before writing a blackboard script or rendering a blackboard film. This repository holds five skills: `master-skill/` (routing entry, read first), this one at the root, `narration-writing/` (shared narration), `blackboard-explainer/` (kept separate, carbon-episode specific rules retained), and `observable-universe-flight/` (separate flight production). Identify each by name, title and path before updating or installing; never overwrite one with another.
 
 - `teardown-3d-detail.md`: machine-teardown 3D animation format, cutaway model from published dimensions, colour-coded fluids, annotation layer, dismantle-then-run structure, adopted 2026-12-26. Open before designing a machine, vehicle or engineered-system explainer.

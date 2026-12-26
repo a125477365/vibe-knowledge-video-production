@@ -1,0 +1,5 @@
+name: "master_skill"
+title: "Science Video Master Skill (Routing Entry)"
+description: "Routing entry for all science explainer video work in this repository: read this first, then open narration-writing in full for narration rules, then the format detail file for the topic (blackboard, map timeline, flight, teardown 3D, real event, carbon episode, universe flight), then cross-cutting research, production, publishing and maintenance files by stage. Use before drafting any explainer script or starting any video task."
+category: "Media"
+include_in_prompt: true

@@ -1,5 +1,7 @@
 # Blackboard Detail
 
+> 总入口 `master-skill/SKILL.md`：先读它按题材路由，再全文读 `narration-writing/`（共用解说，宇宙意义范本标准），然后读本文件。本文件只管本格式，不复述解说条文。
+
 > 解说规则以通用解说 skill `narration-writing/` 为准；本文件钩子、证据等旧说法与之冲突时，以 `narration-writing` 为准。
 
 General blackboard format detail. The separate `blackboard-explainer/` skill in this repository is retained as-is, including its carbon-episode specific rules, and is not merged into this file (user, 2026-12-26). Source: the Universe Meaning and twin-paradox blackboard episodes, plus the user's line-by-line corrections on the carbon-based life episode of 2026-12-24. Rules already in `SKILL.md` and `research-and-formula-detail.md` (hook first, guess-measure-explain chapters, live counters and formulas, MAI_03 voice, no music, subtitle timing, upload checklist) are not repeated here.

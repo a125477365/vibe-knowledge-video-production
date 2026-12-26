@@ -1,5 +1,7 @@
 # Publishing Detail
 
+> 总入口 `master-skill/SKILL.md`：先读它按题材路由，再全文读 `narration-writing/`（共用解说，宇宙意义范本标准），然后读本文件。本文件只管本格式，不复述解说条文。
+
 - Douyin publish rules (user 2026-11-18/19): the title must not use book-title marks and must fit the 30-character limit; the cover must be manually chosen and must carry text explanation, a plain picture frame is not acceptable; topics must be selected via the # picker so they become linked topics, not just typed as plain text. When editing a scheduled post, keep its identity and scheduled time unless the user asks to change them.
 
 - Upload checklist, all verified before clicking publish (user 2026-12-13): title, description, linked topics, both covers, chapters, AI-content declaration, collection, and scheduled time. Every item is checked in the filled form before submitting; if any item is missing or wrong, do not publish and fix it first. A scheduled or under-review video cannot be edited in the web creator centre afterwards, so everything must be right at the first submission; if something was missed, delete the scheduled post and re-upload complete rather than leaving it to fix after publishing.

@@ -1,5 +1,7 @@
 # Teardown 3D Detail
 
+> 总入口 `master-skill/SKILL.md`：先读它按题材路由，再全文读 `narration-writing/`（共用解说，宇宙意义范本标准），然后读本文件。本文件只管本格式，不复述解说条文。
+
 > 解说规则共用 `narration-writing/`（通用解说 skill，所有格式共用，范本为宇宙意义视频解说稿）：解说句子怎么写以它为准，本文件只管本格式的画面与制作，不复述解说条文；冲突时以 `narration-writing/` 为准。
 
 Machine-teardown 3D animation format, adopted 2026-12-26 after analysing a Douyin Starship teardown video (熵序析理, "星舰高124米，两级全部回收，全拆给你看", 2026-12-25, vertical, 2 minutes 25 seconds, declared 3D animation with AI narration) at the user's request. This is a separate format inside this skill, beside blackboard and flight: blackboard rules and flight rules do not cross-apply to it. Shared rules remain the shared `narration-writing/` narration skill, voice, no background music, subtitles, titles, covers and the upload checklist. A new detail file rather than a section in an existing one, because the format has its own model, camera, annotation and data rules that would otherwise bloat the main skill and collide with flight-film realism rules.
