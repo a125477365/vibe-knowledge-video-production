@@ -9,14 +9,14 @@ This repository holds **two separate skills**. Identify a skill by name, title a
 | Topic | Format | Rules live in |
 | --- | --- | --- |
 | Physics, maths, concepts, reasoning | Blackboard, horizontal 16:9 | `SKILL.md` visual system + `blackboard-detail.md` |
-| History, territory, geography over time | Map and timeline | `SKILL.md` map sections |
+| History, territory, geography over time | Map and timeline | `production-lessons-detail.md`, Map and timeline checks |
 | Journey through space, route with waypoints and look-backs | 3D flight film | `flight-films-detail.md` |
 | Machine, vehicle, engineered system, internal structure | Teardown 3D animation, declared, not photo-real | `teardown-3d-detail.md` |
-| Real event such as a launch or recovery, from real video | Real footage main line, formula and data overlays | `SKILL.md` real-event section |
+| Real event such as a launch or recovery, from real video | Real footage main line, formula and data overlays | `real-event-detail.md` |
 
 Cross-cutting detail files, all formats:
 
-- `research-and-formula-detail.md`: sources, verified numbers, live formulas, scale anchors.
+- `research-and-formula-detail.md`: sources, verified numbers, live formulas, theme and series hooks, script-first rules.
 - `production-lessons-detail.md`: rendering, audio, subtitle and assembly lessons, including borrowed production methods.
 - `publishing-detail.md`: titles, covers, collections, scheduling, upload checklist, multi-platform rules.
 - `skill-maintenance-detail.md`: how this skill itself is updated, synced and verified.

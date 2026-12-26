@@ -64,3 +64,39 @@ Reference analysed at the user's request: a Douyin AI historical-dialogue short 
 - Transcription is fast when CUDA is already warm. When faster-whisper runs right after narration in the same server session, CUDA is already warm: the model loads in seconds rather than about 50 s, and each chunk transcribes in about 1 s. Batch narration and transcription together in one server session when possible.
 
 - Model work: image and video generation run in the cloud; CosyVoice, XTTS, LatentSync, Wav2Lip and faster-whisper run on the Windows server, where they are installed.
+
+## Map and timeline checks
+
+- Clip every front line and arrow to the landmass it describes and keep fronts and arrows out of neighbouring countries and out of the sea.
+
+- Check border lines against a reference for every segment and do not draw a straight line where the real line bends and check that the timeline moves forward through the whole film.
+
+- Check for omitted campaigns or turning points and ask the user whether to add them and zoom out far enough that the whole theatre stays visible.
+
+- When the user points out one map error, self check every analogous segment across the whole film to the same standard before you report the fix.
+
+## Narration synthesis and wording checks
+
+- Before full synthesis, list every polyphonic or tone critical word and synthesize each one alone and send each isolated sample to the user for ear approval.
+
+- Do not use a spelling trick inside a word to fix a tone and keep the approved voice and tone sample as the reference for the full narration.
+
+- Before presenting a title or script, re-read every modifier as a viewer who has never seen the term. Replace technical or awkward wording with plainer wording, and give every noun in a title its owner and context: whose it is, around what, of what. If the answer is not in the title, add it.
+
+- Synthesize narration in as few calls as you can while keeping each call reliable and keep one voice and one speed and add short crossfades between segments.
+
+- Measure silence and flag any gap longer than 1.2 seconds and check that no segment is truncated and anchor every sound effect to its naming word.
+
+## Motion and cue timing
+
+- Sample two frames 0.8 seconds apart in each shot and fix any shot with no pixel change. Do not add a camera push or pull to every shot, a slow push is only for videos where the user explicitly approved it, not a default; on the blackboard a static camera is the default and movement comes from the animated elements in the frame, while flight films follow the flight detail file.
+
+- Give every shot a carrying image from its opening to its first cue and move any cue that would land inside the last 0.7 seconds of a shot.
+
+- Show each graphic element on its naming word 0.1 to 0.2 seconds early and keep it fully invisible before that word and ease entrances with a spring and stagger them by 3 to 6 frames and make exits faster than entrances.
+
+## Supervision detail
+
+- Before delegating a long recording or render, write down the last progress evidence and next check time, and set an actual scheduled watch when the turn may end first. A promise to keep an eye on it is not a watch. Each check reads output size and modification time or process state directly, and one named agent recovers a stuck step. When the user asks for shutdown after completion, verify no desktop or GPU task remains, then shut down or report the exact blocker and alternative in the same message. Never claim either without evidence.
+
+- For a long render on the user machine, estimate the total time from one still frame net render time, excluding startup and shader compile time, and report frames done out of the total at each check even when no segment has finished. Still-frame iteration counts as work that needs reporting. The user should never have to ask whether it is done yet. Stop the render promptly when its still frame fails the realism gate or the user changes route, verify the GPU is idle afterwards, and do not let a rejected version render to completion in the background.

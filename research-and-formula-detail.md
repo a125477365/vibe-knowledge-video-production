@@ -28,9 +28,7 @@
 
 - Segment-parallel rendering. Render per shot and re-render only the changed shot plus its neighbours instead of re-rendering the whole film. Keep one shared dependency install per project instead of one per episode.
 
-- Text-only shots must carry a line drawing. A shot that is only text gets an icon plus box plus arrow schematic as a companion picture; text never sits bare on the canvas. Every sentence must produce at least one visible change on screen.
-
-- Camera movement is decided per video, not a default. A slow push or pull is only for videos where the user explicitly approved it, do not add a camera move to every scene. A static camera is the default and movement comes from the animated elements in the frame.
+- Text-only shots must carry a line drawing. A shot that is only text gets a box plus arrow schematic as a companion picture; text never sits bare on the canvas, and a schematic never substitutes for a real subject, which uses a realistic asset. Every sentence must produce at least one visible change on screen.
 
 - Review in rounds, capped. After the machine gates pass, do one independent review round, fix P0/P1, and deliver; further rounds only on request, capped at three total. Do not loop to perfection. Fix plus re-render only the changed shots plus reassemble plus re-verify after each round. P2 minors do not block publish, record them honestly for the user final call.
 
@@ -42,9 +40,9 @@
 
 Learn the method from a reference explainer video. Learn the method only, never copy the original video, footage, caption or script.
 
-- Hook = conclusion first. A surprising number plus an unfair same-condition comparison plus a visible speed difference, all within 3 seconds, no definition upfront.
+- Hook = conclusion first. A surprising number plus an unfair same-condition comparison plus a visible speed difference, all within 3 seconds, no definition upfront. This number hook fits a measurable comparison topic. For a conceptual theme, and always inside a series, the theme hook below governs instead: the theme is named in the first seconds, because a clever hook that hides the theme was rejected on 2026-12-25.
 
-- The opening pays off the cover. The cover earned the click with one number or question, put that same number or question in the first 3 seconds, before any setup or background.
+- The opening pays off the cover. The cover earned the click with one number or question, put that same number or question in the first 3 seconds, before any setup or background. In a series, the cover and opening both carry the theme and episode number, and the shared theme hook is that payoff.
 
 - If the topic has no strong number contrast, open with a relatable everyday question instead. Start from an experience the viewer has had, then lead it into the concept. This is the loopback, not the default: when a surprising number exists, the number opens the video.
 
@@ -83,3 +81,15 @@ Learn the method from a reference explainer video. Learn the method only, never 
 - Cut narration that repeats a point already made and keep only the first clear statement of it.
 
 - Use real source footage at its normal speed and cut a longer original clip when you need more time instead of slowing the footage down.
+
+## Theme, series hooks and script first (user 2026-12-25)
+
+- Start from the user's own question and intent, restated in one sentence. The film answers that question from several angles if useful, but every example, test and chapter must visibly serve it. A hook or chapter that could belong to a different topic fails, however catchy it is, and a chain of tests with no stated purpose reads as an exam paper, not an explanation.
+
+- In a same-theme series of shorts, every episode opens with the same hook sentence pattern naming the theme, then that episode's case, so a viewer knows the theme within a few seconds of any episode. Do not invent a different hook style per episode, and do not let the case question replace the theme question.
+
+- Series episodes are continuous, not independent: each episode takes up the previous episode's open question, and ends by leaving the next episode's question open. Only the final episode assembles the complete answer. Title and cover both carry the episode number.
+
+- A short episode still finishes its knowledge points. Length follows completeness: when points are being cut off to fit a target duration, extend the episode, about two minutes in the 2026-12-25 case, rather than leaving points half said. Never pad with slower pacing or repetition to reach a length either.
+
+- When a long film and shorts are planned together, deliver the long script and the short scripts as separate documents before rendering, so the user can circulate them for outside opinions. Feedback on the scripts is analysed and either adopted or answered with reasons before the script version is settled, and rendering follows the settled version.
