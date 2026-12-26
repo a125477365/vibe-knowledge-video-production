@@ -1,6 +1,8 @@
 # Teardown 3D Detail
 
-Machine-teardown 3D animation format, adopted 2026-12-26 after analysing a Douyin Starship teardown video (熵序析理, "星舰高124米，两级全部回收，全拆给你看", 2026-12-25, vertical, 2 minutes 25 seconds, declared 3D animation with AI narration) at the user's request. This is a separate format inside this skill, beside blackboard and flight: blackboard rules and flight rules do not cross-apply to it. Shared rules remain voice, no background music, subtitles, titles, covers and the upload checklist. A new detail file rather than a section in an existing one, because the format has its own model, camera, annotation and data rules that would otherwise bloat the main skill and collide with flight-film realism rules.
+> 解说规则共用 `narration-writing/`（通用解说 skill，所有格式共用，范本为宇宙意义视频解说稿）：解说句子怎么写以它为准，本文件只管本格式的画面与制作，不复述解说条文；冲突时以 `narration-writing/` 为准。
+
+Machine-teardown 3D animation format, adopted 2026-12-26 after analysing a Douyin Starship teardown video (熵序析理, "星舰高124米，两级全部回收，全拆给你看", 2026-12-25, vertical, 2 minutes 25 seconds, declared 3D animation with AI narration) at the user's request. This is a separate format inside this skill, beside blackboard and flight: blackboard rules and flight rules do not cross-apply to it. Shared rules remain the shared `narration-writing/` narration skill, voice, no background music, subtitles, titles, covers and the upload checklist. A new detail file rather than a section in an existing one, because the format has its own model, camera, annotation and data rules that would otherwise bloat the main skill and collide with flight-film realism rules.
 
 ## When this format is the right choice
 
@@ -33,7 +35,7 @@ Machine-teardown 3D animation format, adopted 2026-12-26 after analysing a Douyi
 
 ## Voice, sound and acceptance
 
-- MAI_03 at speed 95, one voice, no background music, narration numbers in Chinese characters for synthesis and digits on screen, as everywhere in this skill.
+- Voice, music, subtitle and narration-number rules follow the main skill and `narration-writing/`; not restated here.
 - Self-accept before presenting, as the main skill requires, plus format checks: every count and dimension on screen matches its source, fluid colours never swap, labels point at the component they name in every sampled frame, counters reach and hold their target, timer and trajectory diagram agree with the narration time, and the animation declaration is present.
 - Trial first: opening plus one subsystem chapter, about 10 to 20 seconds, approved by the user before the full render, because format choice itself is what the trial proves.
 

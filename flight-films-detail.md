@@ -1,5 +1,7 @@
 # Flight Films Detail
 
+> 解说规则共用 `narration-writing/`（通用解说 skill，所有格式共用，范本为宇宙意义视频解说稿）：解说句子怎么写以它为准，本文件只管本格式的画面与制作，不复述解说条文；冲突时以 `narration-writing/` 为准。
+
 ## Design the whole flight before recording
 
 - Treat a flight film as a large engineering project, not as shots improvised while recording (user 2026-12-15). Fix the complete trajectory from departure to the final boundary first. The ship is flying toward a named target at every moment, never arriving at a point and only then choosing the next point. Only after the trajectory is fixed, decide when the camera looks back, when it turns forward and which bodies enter the frame.
@@ -18,7 +20,7 @@
 
 - Only solar-system planets get a pass around them. Stars, nebulae, clusters and galaxies are self-luminous, so fly straight past them, slow down at the pass so the viewer can see and hear the introduction, then accelerate away. Do not add orbiting motion at galaxy scale and do not hurry the pass.
 
-- Set each flyby duration from its narration length, not from a fixed circle time. Cruise legs are compressed and fast, far faster than light between galaxies where the narration needs it, passes are slower, and narration runs continuously through cruise so the viewer always hears where the ship is going and how far remains. Never leave long silent flying, and do not narrate every speed change, at most one brief line when the scale jumps. Narration is substantial and deeper rather than thin (user 2026-12-16), and it must match the picture speed and content at every timestamp. Narration follows the picture and never names or introduces the next body before the ship reaches it.
+- Set each flyby duration from its narration length, not from a fixed circle time. Cruise legs are compressed and fast, far faster than light between galaxies where the narration needs it, passes are slower, and narration runs continuously through cruise so the viewer always hears where the ship is going and how far remains. Never leave long silent flying, and do not narrate every speed change, at most one brief line when the scale jumps. Narration sentence writing follows the shared `narration-writing/` skill; flight-specific sync stays here: narration is substantial and deeper rather than thin (user 2026-12-16), matches picture speed and content at every timestamp, follows the picture and never names or introduces the next body before the ship reaches it.
 
 - The approved universe flight has no separate Moon leg (user 2026-12-15), but the opening starts far enough from Earth that Earth, lit and recognisable, and the Moon are both discs in frame, not points of light (user 2026-12-17). Too far fails the same way as too close: a probe that opened with Earth and Moon as small dots was rejected. Depart from beside Earth, round toward the anti-sun side, give Earth a longer look-back and turn toward the next planet only once Earth, Moon and Sun share the frame. Then fly continuously to Mars. Do not fly toward the Sun as the departure move, and do not restore a cancelled Moon segment from an older design. Earth gets the same pass standard and frame audit as every other planet, it is not exempt because it is the start.
 

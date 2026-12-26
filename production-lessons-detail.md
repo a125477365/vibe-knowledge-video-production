@@ -1,5 +1,7 @@
 # Production Lessons Detail
 
+> 解说规则共用 `narration-writing/`（通用解说 skill，所有格式共用，范本为宇宙意义视频解说稿）：解说句子怎么写以它为准，本文件只管本格式的画面与制作，不复述解说条文；冲突时以 `narration-writing/` 为准。
+
 ## Motion, counters, subtitles and assembly - production lessons
 
 - Ball speed: never more than about 1 ball diameter per frame. A ball moving faster strobes/teleports instead of rolling. Fix: slow the lane to about 600 px/s, 25 px/frame, at most 1 diameter, spawn every 0.5 s, add a fading motion trail. A literal large speed ratio is unwatchable at 24 fps, the ratio lives in the loopback counter and the narration only, not in the pixel speed.
@@ -75,13 +77,13 @@ Reference analysed at the user's request: a Douyin AI historical-dialogue short 
 
 - When the user points out one map error, self check every analogous segment across the whole film to the same standard before you report the fix.
 
-## Narration synthesis and wording checks
+## Narration synthesis checks (wording rules: `narration-writing/`)
 
 - Before full synthesis, list every polyphonic or tone critical word and synthesize each one alone and send each isolated sample to the user for ear approval.
 
 - Do not use a spelling trick inside a word to fix a tone and keep the approved voice and tone sample as the reference for the full narration.
 
-- Before presenting a title or script, re-read every modifier as a viewer who has never seen the term. Replace technical or awkward wording with plainer wording, and give every noun in a title its owner and context: whose it is, around what, of what. If the answer is not in the title, add it.
+- Wording, title and script language checks follow `narration-writing/`; not restated here. This section keeps only synthesis mechanics.
 
 - Synthesize narration in as few calls as you can while keeping each call reliable and keep one voice and one speed and add short crossfades between segments.
 

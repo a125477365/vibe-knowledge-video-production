@@ -22,9 +22,9 @@ Cross-cutting detail files, all formats:
 - `skill-maintenance-detail.md`: how this skill itself is updated, synced and verified.
 - `assets/`: blackboard style reference, pure background texture only.
 
-## 2. Narration Writing (`narration-writing/`)
+## 2. Narration Writing (`narration-writing/`) — shared by all skills here
 
-The shared narration skill for every explainer format: first sentence names the topic, standard before judgement, complete grammar and causal logic in every sentence, plain-language terms, mechanism not slogans. Format skills keep only their own picture, texture, recording and encoding rules; where a format file repeats or conflicts with narration rules, `narration-writing/` wins and the format file should reference it instead of restating it.
+The one shared narration skill for every format in this repository: blackboard (root skill and `blackboard-explainer/`), map and timeline, 3D flight, teardown 3D, real-event footage, and the observable universe flight. How narration sentences are written lives only here, benchmarked against the Universe Meaning episode script (user hard standard, 2026-12-26): first sentence names the topic, complete grammar and causal logic in every sentence, misconception corrected before definition, metaphor boundaries stated, explicit connectives, layered questions answered one by one, plain-language terms, mechanism not slogans. Format files keep only their own picture, texture, recording, sync and encoding rules and reference this skill instead of restating narration rules; where a format file repeats or conflicts with it, `narration-writing/` wins. The first-person history skill lives in its own repository and is outside this shared arrangement.
 
 ## 3. Blackboard Explainer (`blackboard-explainer/`)
 

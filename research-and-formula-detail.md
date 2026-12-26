@@ -1,6 +1,6 @@
 # Research and Formula Detail
 
-> 解说规则以通用解说 skill `narration-writing/` 为准；本文件钩子、证据等旧说法与之冲突时，以 `narration-writing` 为准。
+> 解说规则共用 `narration-writing/`（通用解说 skill，所有格式共用，范本为宇宙意义视频解说稿）：解说句子怎么写以它为准，本文件只管本格式的画面与制作，不复述解说条文；冲突时以 `narration-writing/` 为准。
 
 ## Community research - 2026-11-15
 
@@ -38,32 +38,14 @@
 
 - Do not import a repo sample numbers. vibe-knowledge-interactive own README warns its sample films contain demonstrative values and disputed concepts, verify every number before it goes on screen, same as any other source.
 
-## Explainer formula - the hook-first method
+## Hooks, theme and series narration: see `narration-writing/`
 
-Learn the method from a reference explainer video. Learn the method only, never copy the original video, footage, caption or script.
-
-- Hook = conclusion first. A surprising number plus an unfair same-condition comparison plus a visible speed difference, all within 3 seconds, no definition upfront. This number hook fits a measurable comparison topic. For a conceptual theme, and always inside a series, the theme hook below governs instead: the theme is named in the first seconds, because a clever hook that hides the theme was rejected on 2026-12-25.
-
-- The opening pays off the cover. The cover earned the click with one number or question, put that same number or question in the first 3 seconds, before any setup or background. In a series, the cover and opening both carry the theme and episode number, and the shared theme hook is that payoff.
-
-- If the topic has no strong number contrast, open with a relatable everyday question instead. Start from an experience the viewer has had, then lead it into the concept. This is the loopback, not the default: when a surprising number exists, the number opens the video.
-
-- Hook-first applies to the video opening, not to the Douyin title. The hook-first rule above governs the first seconds of the video. The Douyin title follows the topic-first rule in the Check text section: name the topic first, then the hook, so a viewer can tell what the video is about without opening it.
-
-- Question-first framing. When the film itself shows the same side winning sometimes, frame the hook as the question, not the assertion.
-
-- Chapters run guess, measure, explain. One live experiment per chapter; live counters are the evidence. Define the thing in the middle, not at the start. Close each chapter with a summary graphic; end the film with one line when not to use it plus an echo of the hook number.
-
-- Layered progression: each chapter answer becomes the next chapter premise. Break complex knowledge into clear segments, one sub-question per chapter, and build the opening segment first, never a flat list of parallel points.
-
-- Numbers are the animation. Counters tick live; the diagram is a machine with balls rolling through it and the balls speed IS the message. Time magnification / slow-motion is the core device.
+Hook, first-sentence, theme, series-continuity and script-first narration rules are shared rules in `narration-writing/` and are not restated here. What stays in this file is the research and formula layer: sourced numbers, live formulas whose variables move with the picture, and measured-not-cited values.
 
 - Formulas are live, not static. For tech/science videos, use formulas in the narration wherever a formula exists, do not explain the concept in words alone. The formula on screen must be a live formula: its variables change in real time with the picture. The viewer should see the formula and the reality move together, so the relationship between the formula and the physical change is felt directly, not just stated.
-
 - Place the formula where the frame stays empty. If an area of the frame stays empty throughout the shot, put the formula panel there rather than crowding it into an already-busy band. Check the frame before placing: a formula in a busy band competes with the diagram, while the same formula in the empty area reads cleanly. The safe-area rule still applies wherever the formula goes.
-
+- Numbers are the animation. Counters tick live; the diagram is a machine with balls rolling through it and the balls speed IS the message. Time magnification / slow-motion is the core device.
 - Follow the method in substance, not just the surface. The chalkboard background, red emphasis and bottom subtitles are only the surface. Every shot must have what makes the method work: a side-by-side comparison that shows the difference, a machine or apparatus whose moving parts ARE the message, live counters, and detailed assets. If a shot picture does not by itself show the conclusion, it is too simple, however correct the colors are. Check every shot against the reference frames before rendering, not after.
-
 - Measured numbers, not cited numbers. Benchmark the claims on the same machine before writing them into the script, and replace every cited number with the measured value.
 
 ## Teach with derived formulas and a complete task map
@@ -72,26 +54,13 @@ Learn the method from a reference explainer video. Learn the method only, never 
 
 - Pair every theoretical value with the actual measured value for the same case and state both before you draw the conclusion from them.
 
-- Give a plain language why for every conclusion and cut any conclusion that has no plain why behind it.
-
-- Start every new topic with a small interrogative hook and cover one topic at a time in chronological order from the start of the process to its end.
-
 - Build the teaching diagram as one complete task map that covers the whole process on a single diagram and move the camera to the relevant segment as the narration reaches it.
 
 - Keep every on-screen formula short and simple and split a long formula into short steps instead of showing one long complex formula.
 
-- Cut narration that repeats a point already made and keep only the first clear statement of it.
 
 - Use real source footage at its normal speed and cut a longer original clip when you need more time instead of slowing the footage down.
 
-## Theme, series hooks and script first (user 2026-12-25)
+## Theme, series hooks and script first: see `narration-writing/`
 
-- Start from the user's own question and intent, restated in one sentence. The film answers that question from several angles if useful, but every example, test and chapter must visibly serve it. A hook or chapter that could belong to a different topic fails, however catchy it is, and a chain of tests with no stated purpose reads as an exam paper, not an explanation.
-
-- In a same-theme series of shorts, every episode opens with the same hook sentence pattern naming the theme, then that episode's case, so a viewer knows the theme within a few seconds of any episode. Do not invent a different hook style per episode, and do not let the case question replace the theme question.
-
-- Series episodes are continuous, not independent: each episode takes up the previous episode's open question, and ends by leaving the next episode's question open. Only the final episode assembles the complete answer. Title and cover both carry the episode number.
-
-- A short episode still finishes its knowledge points. Length follows completeness: when points are being cut off to fit a target duration, extend the episode, about two minutes in the 2026-12-25 case, rather than leaving points half said. Never pad with slower pacing or repetition to reach a length either.
-
-- When a long film and shorts are planned together, deliver the long script and the short scripts as separate documents before rendering, so the user can circulate them for outside opinions. Feedback on the scripts is analysed and either adopted or answered with reasons before the script version is settled, and rendering follows the settled version.
+Theme restatement, shared series hook pattern, continuous episodes, completeness over target duration, and long/short scripts delivered separately before rendering are narration rules in `narration-writing/`; not restated here.
