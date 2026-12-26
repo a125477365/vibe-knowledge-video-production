@@ -1,6 +1,6 @@
 # Vibe Knowledge Video Production
 
-This repository holds **two separate skills**. Identify a skill by name, title and path before downloading, updating or installing anything; the newest commit in this repository may belong to the other skill.
+This repository holds **four separate skills**. Identify a skill by name, title and path before downloading, updating or installing anything; the newest commit in this repository may belong to the other skill.
 
 ## 1. Vibe Knowledge Video Production (repository root)
 
@@ -22,7 +22,15 @@ Cross-cutting detail files, all formats:
 - `skill-maintenance-detail.md`: how this skill itself is updated, synced and verified.
 - `assets/`: blackboard style reference, pure background texture only.
 
-## 2. Observable Universe Flight (`observable-universe-flight/`)
+## 2. Narration Writing (`narration-writing/`)
+
+The shared narration skill for every explainer format: first sentence names the topic, standard before judgement, complete grammar and causal logic in every sentence, plain-language terms, mechanism not slogans. Format skills keep only their own picture, texture, recording and encoding rules; where a format file repeats or conflicts with narration rules, `narration-writing/` wins and the format file should reference it instead of restating it.
+
+## 3. Blackboard Explainer (`blackboard-explainer/`)
+
+A separate blackboard skill kept as its own folder, including the carbon-based life episode's specific rules, molecular 3D and platform versioning. It is retained as-is and not merged into the root skill's `blackboard-detail.md` (user, 2026-12-26); the root detail file holds the general blackboard format rules, this folder holds that episode line's specific rules. Narration in both follows `narration-writing/`.
+
+## 4. Observable Universe Flight (`observable-universe-flight/`)
 
 A different skill: one-take SpaceEngine flight from Earth to the edge of the observable universe, with its own `SKILL.md`, `code/`, `pipeline/`, `v5k/` and `v5k-vertical/`. It is not part of the root skill and its rules never overwrite the root skill. The root skill's `flight-films-detail.md` covers journey films in general; this folder covers that one specific production.
 

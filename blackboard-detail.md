@@ -2,7 +2,7 @@
 
 > 解说规则以通用解说 skill `narration-writing/` 为准；本文件钩子、证据等旧说法与之冲突时，以 `narration-writing` 为准。
 
-Merged 2026-12-25 from the former `blackboard-explainer/` skill in this repository, at the user's direction, so blackboard rules live in one place. Source: the Universe Meaning and twin-paradox blackboard episodes, plus the user's line-by-line corrections on the carbon-based life episode of 2026-12-24. Rules already in `SKILL.md` and `research-and-formula-detail.md` (hook first, guess-measure-explain chapters, live counters and formulas, MAI_03 voice, no music, subtitle timing, upload checklist) are not repeated here.
+General blackboard format detail. The separate `blackboard-explainer/` skill in this repository is retained as-is, including its carbon-episode specific rules, and is not merged into this file (user, 2026-12-26). Source: the Universe Meaning and twin-paradox blackboard episodes, plus the user's line-by-line corrections on the carbon-based life episode of 2026-12-24. Rules already in `SKILL.md` and `research-and-formula-detail.md` (hook first, guess-measure-explain chapters, live counters and formulas, MAI_03 voice, no music, subtitle timing, upload checklist) are not repeated here.
 
 ## Analyse first, build after (user 2026-12-24)
 
@@ -11,24 +11,12 @@ Merged 2026-12-25 from the former `blackboard-explainer/` skill in this reposito
 - When referencing an earlier episode, first check this skill and the repository for what actually exists. If only method rules exist and not that episode's script, say the reference is the rules; never pretend to have watched the original film.
 - Do not re-ask what is already decided. For what is undecided, offer concrete options once. An unanswered proposal is not executed and not re-urged.
 
-## Narration as a causal chain (user 2026-12-24)
+## Narration rules: see `narration-writing/`
 
-- Write every chapter and paragraph as a chain: the previous sentence's conclusion is the source of the next sentence's question. Start from what the audience already knows, show where the problem comes from, introduce the new concept, create the suspense, reveal later. Never open by dropping a concept, a number or a conclusion with no origin; the audience must not have to guess why this is being discussed now.
-- Each chapter opens by taking up the previous chapter's question and ends by leaving a new one. Chapter shape: audience question, scientific explanation, picture proof, new suspense.
-- Every sentence has a clear subject and cause. When a pronoun's referent is unclear, repeat the name. Never repeat what the previous sentence already said.
-- Write like a person telling the audience a story from the audience's seat, not in camera-direction AI voice, and never turn the user's own question into a narration sentence. Narration the user wrote and settled stays verbatim; fill only explicit placeholders or missing characters, and say what was filled.
+Narration writing for blackboard films follows the shared `narration-writing/` skill in this repository in full: causal chain, complete grammar, plain-word terms, metaphor boundaries, explicit connectives and layered questions. Those rules are not restated here; open that skill before writing a blackboard script. Two blackboard-specific notes are kept here because they belong to this format's episodes:
 
-## Terms in plain words (user 2026-12-24)
-
-- Delete any jargon metaphor the audience cannot follow. Example: not "four hands" for carbon, but "one atom can join four other atoms at once".
-- At a term's first appearance, say in one plain sentence what it does; the term itself may never need to appear. A word the audience cannot follow is cheaper to delete than to explain.
 - Standing plain-word equivalents from the carbon episode, reuse the pattern: backbone, the main chain things join into; capping, joining the chain's ends shut; polarity, one end slightly positive and the other slightly negative so it dissolves in water; base, a letter that stores order; catalysis, makes a reaction faster without being used up; compartment, a small walled-off room; solvent, the liquid things are soaked and move in; co-crystal, two kinds of molecule locked into one crystal; redox, electrons changing hands and releasing energy; energy drop, energy flowing from high to low like water downhill.
-- Short sentences, one thing per sentence, then a beat. Split long sentences; never pack four layers into one.
-- Numbers: plain concept first, then the number, then a familiar comparison, bound to a concrete object with its conditions stated (for example a temperature quoted with its pressure, and exact values not rounded into wrong ones). Size words must be exact, diameter, span, thickness, distance, never a vague "wide". Avoid homophone ambiguity in Chinese narration; when a word could be misheard, use the unambiguous form.
-- Mechanism, not slogans. Each chapter explains how it works, why it is possible and why it is hard, without labels. Explain systems at the system level: if the picture is a crowd of molecules, talk about the molecule group and its division of labour before any single molecule.
-- Separate known from proved. Finding only one case does not prove only one case can exist; hook on the core puzzle and keep conclusions restrained.
-- Grade the evidence and keep the picture consistent with the grade: confirmed, made in a laboratory, simulation proposing an experimental test, pure simulation theory, pure conjecture. Never present a simulation as a discovery.
-- Named examples carry their year and source framing, one sentence each, no stacking. State the exact scope of a result, including where it was not observed.
+- Grade the evidence and keep the picture consistent with the grade: confirmed, made in a laboratory, simulation proposing an experimental test, pure simulation theory, pure conjecture. Never present a simulation as a discovery. Named examples carry their year and source framing, one sentence each, no stacking. State the exact scope of a result, including where it was not observed.
 
 ## Ordering: one condition changes at a time
 

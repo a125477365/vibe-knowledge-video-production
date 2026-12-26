@@ -38,7 +38,7 @@ When a topic could fit two formats, propose both with the trade-off and let the 
 
 - Keep narration in Chinese when the user asked for Chinese narration and keep one voice through the whole video unless the user approved a change and set length by story completeness.
 
-- Guide the audience through the reasoning, never drop them into a concept, test or conclusion without its context (user 2026-12-25). Before every new idea, say in plain words why we are looking at it, how it connects to what came before, and what question to listen with; give the reason for a method before using it, for example why changing the situation distinguishes memorised answers from real understanding. Write narration the way a person explains to a friend: concrete example first, conclusion after, no AI-sounding parallel summaries or stacked abstract nouns. Audit every chapter opening for this before recording.
+- Narration writing rules live in the shared `narration-writing/` skill in this repository (complete grammar, causal chain, plain words, metaphor boundaries, connectives, layered questions). Open it in full before writing any script; this file does not restate them.
 
 - Keep narration to verifiable time, place, parties, movements and outcomes and leave out political evaluation.
 
@@ -74,7 +74,7 @@ When a topic could fit two formats, propose both with the trade-off and let the 
 
 - Write every number and decimal in the narration out in Chinese characters, not digits, as the TTS misreads digits and decimals. On-screen text stays as digits for readability; only the TTS input uses Chinese characters.
 
-- Give every technical number a plain anchor the audience can feel, never drop a bare number or unit and assume everyone knows it. Lead with the plain concept or term, then the number, then one familiar comparison that makes the magnitude concrete. Choose the comparison that fits that specific number and context, it is a judgement call each time, not a fixed sentence to reuse. Apply this awareness to every number in every episode, not just the one the user pointed at.
+- Plain anchors for numbers follow `narration-writing/` (plain concept first, then the number, then a familiar comparison); not restated here.
 
 - No background music (user 2026-12-13): narration only, no music bed, no sine pad, no ambient drone under the voice. The user heard the pad and rejected it. Keep narration pauses short so the film never feels dead, but do not fill them with music.
 
@@ -138,6 +138,6 @@ When a topic could fit two formats, propose both with the trade-off and let the 
 
 - `skill-maintenance-detail.md`: identity, divergence and push read-back. Open before updating this skill.
 
-- `blackboard-detail.md`: causal-chain narration, plain-word terms, evidence grades, ordering, visual layers and chalk texture. Open before writing a blackboard script or rendering a blackboard film. This repository holds two skills only: this one at the root, and the observable universe flight skill in its own folder.
+- `blackboard-detail.md`: blackboard ordering, visual layers and chalk texture; narration rules are in `narration-writing/`, not restated there. Open before writing a blackboard script or rendering a blackboard film. This repository holds four skills: this one at the root, `narration-writing/` (shared narration), `blackboard-explainer/` (kept separate, carbon-episode specific rules retained), and `observable-universe-flight/` (separate flight production). Identify each by name, title and path before updating or installing; never overwrite one with another.
 
 - `teardown-3d-detail.md`: machine-teardown 3D animation format, cutaway model from published dimensions, colour-coded fluids, annotation layer, dismantle-then-run structure, adopted 2026-12-26. Open before designing a machine, vehicle or engineered-system explainer.
