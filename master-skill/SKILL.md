@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | 物理、数学、概念、推理、智慧与意识 | 黑板粉笔，横屏 16:9 | 根目录 `SKILL.md` + `blackboard-detail.md` |
 | 碳基生命一集及同线黑板片 | 黑板（专属规则） | `blackboard-explainer/SKILL.md`（原样保留，不与 `blackboard-detail.md` 合并） |
-| 历史、疆域、地理随时间变化 | 地图 + 时间轴 | 根目录 `SKILL.md` + `production-lessons-detail.md` 的 Map and timeline checks |
+| 历史、疆域、地理随时间变化 | 地图 + 时间轴 | 根目录 `SKILL.md` + `production-lessons-detail.md` 的 Map and timeline checks；无声地图时间轴（中国五千年那种）另读独立 skill `map_timeline_history_video`（本地 `~/workspace/custom-skills/map_timeline_history_video/SKILL.md`，仓库 a125477365/map-timeline-history-video），有解说的历史片仍走根目录 |
 | 太空旅程、路线飞行、回望天体 | 3D 飞行片 | `flight-films-detail.md` |
 | 可观测宇宙一镜到底飞行 | SpaceEngine 独立制作 | `observable-universe-flight/SKILL.md`（独立 skill，规则不与根目录互套、不互相覆盖） |
 | 机器、车辆、工程系统、内部结构 | 拆解 3D 动画（明示动画，不追照片级） | `teardown-3d-detail.md` |
@@ -31,6 +31,7 @@
 | 查证、数字、公式、主题与系列钩子、剧本先行 | `research-and-formula-detail.md` |
 | 渲染、配音合成、字幕、拼接、编码、制作教训 | `production-lessons-detail.md` |
 | 标题、封面、合集、定时、多平台发布、上传清单 | `publishing-detail.md` |
+| 章节/集数标注（横屏第几章或横屏全集、竖屏第几集含标题封面）与竖屏安全区（刘海、抖音按钮、底部文案） | `blackboard-explainer/SKILL.md`「章节/集数标注与竖屏安全区」节，科普通用，所有格式渲染与验收前读 |
 | 学习好视频、更新同步本 skill、推送读回 | `skill-maintenance-detail.md` |
 | 黑板底图样式 | `assets/`（纯黑板背景纹理，无图线无文字，不是封面不是成片帧） |
 
