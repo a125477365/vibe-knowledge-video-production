@@ -31,7 +31,7 @@
 | 查证、数字、公式、主题与系列钩子、剧本先行 | `research-and-formula-detail.md` |
 | 渲染、配音合成、字幕、拼接、编码、制作教训 | `production-lessons-detail.md` |
 | 标题、封面、合集、定时、多平台发布、上传清单 | `publishing-detail.md` |
-| 章节/集数标注（横屏第几章或横屏全集、竖屏第几集含标题封面）与竖屏安全区（刘海、抖音按钮、底部文案） | `blackboard-explainer/SKILL.md`「章节/集数标注与竖屏安全区」节，科普通用，所有格式渲染与验收前读 |
+| 章节/集数标注（长版完整横屏全集、长版拆分横屏第 N 集/共 M 集、短版竖屏第 N 集/共 M 集，四处一致）与竖屏安全区（刘海、抖音按钮、底部文案） | `blackboard-explainer/SKILL.md`「章节/集数标注与竖屏安全区」节，科普通用，所有格式渲染与验收前读 |
 | 学习好视频、更新同步本 skill、推送读回 | `skill-maintenance-detail.md` |
 | 黑板底图样式 | `assets/`（纯黑板背景纹理，无图线无文字，不是封面不是成片帧） |
 
