@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | 物理、数学、概念、推理、智慧与意识 | 黑板粉笔，横屏 16:9 | 根目录 `SKILL.md` + `blackboard-detail.md` |
 | 碳基生命一集及同线黑板片 | 黑板（专属规则） | `blackboard-explainer/SKILL.md`（原样保留，不与 `blackboard-detail.md` 合并） |
-| 历史、疆域、地理随时间变化 | 地图 + 时间轴 | 根目录 `SKILL.md` + `production-lessons-detail.md` 的 Map and timeline checks；无声地图时间轴（中国五千年那种）另读独立 skill `map_timeline_history_video`（本地 `~/workspace/custom-skills/map_timeline_history_video/SKILL.md`，仓库 a125477365/map-timeline-history-video），有解说的历史片仍走根目录 |
+| 历史、疆域、地理随时间变化 | 地图 + 时间轴 | 根目录 `SKILL.md` + `production-lessons-detail.md` 的 Map and timeline checks |
 | 太空旅程、路线飞行、回望天体 | 3D 飞行片 | `flight-films-detail.md` |
 | 可观测宇宙一镜到底飞行 | SpaceEngine 独立制作 | `observable-universe-flight/SKILL.md`（独立 skill，规则不与根目录互套、不互相覆盖） |
 | 机器、车辆、工程系统、内部结构 | 拆解 3D 动画（明示动画，不追照片级） | `teardown-3d-detail.md` |

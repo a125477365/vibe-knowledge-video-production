@@ -1,6 +1,7 @@
 # Publishing Detail
 
 > 总入口 `master-skill/SKILL.md`：先读它按题材路由，再全文读 `narration-writing/`（共用解说，宇宙意义范本标准），然后读本文件。本文件只管本格式，不复述解说条文。
+> 章节/集数标注（横屏第几章或横屏全集、竖屏第几集含标题封面）与竖屏安全区见 `blackboard-explainer/SKILL.md`「章节/集数标注与竖屏安全区」节，发布核对标题、封面、章节时按该节逐项对，不在此复述。
 
 - Douyin publish rules (user 2026-11-18/19): the title must not use book-title marks and must fit the 30-character limit; the cover must be manually chosen and must carry text explanation, a plain picture frame is not acceptable; topics must be selected via the # picker so they become linked topics, not just typed as plain text. When editing a scheduled post, keep its identity and scheduled time unless the user asks to change them.
 

@@ -3,6 +3,7 @@
 > 总入口 `master-skill/SKILL.md`：先读它按题材路由，再全文读 `narration-writing/`（共用解说，宇宙意义范本标准），然后读本文件。本文件只管本格式，不复述解说条文。
 
 > 解说规则共用 `narration-writing/`（通用解说 skill，所有格式共用，范本为宇宙意义视频解说稿）：解说句子怎么写以它为准，本文件只管本格式的画面与制作，不复述解说条文；冲突时以 `narration-writing/` 为准。
+> 章节/集数标注（横屏第几章或横屏全集、竖屏第几集）与竖屏安全区（刘海、抖音按钮、底部文案）见 `blackboard-explainer/SKILL.md`「章节/集数标注与竖屏安全区」节，渲染与抽帧验收按该节，不在此复述。
 
 ## Motion, counters, subtitles and assembly - production lessons
 
