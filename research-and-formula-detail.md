@@ -26,7 +26,7 @@
 
 - Opening: make the viewer bet first. Before stating a counter-intuitive result, pose it as a two-way choice and leave a beat for the viewer to pick a side, then reveal. Adapt to narrated video: ask the question out loud, hold the picture still for one beat, then reveal.
 
-- Length calibration for about 5-minute episodes. A 3-5 minute Chinese explainer runs 1100-1400 characters of narration across 40-50 shots in 3-4 chapters of at least 60 s each. Target about 1400-1500 characters for a 5-minute episode. Sentences inside a paragraph are separated by about 10 frames, paragraph ends by about 30 frames, and the finished video runs 5-8 percent longer than the raw speech by design, budget the storyboard to the finished length, not the speech length.
+- Length calibration by completeness, not a fixed minute count: estimate narration characters from target duration at roughly 4.5-5 Chinese characters per second, and size chapters and shots to the argument. The numbers in any worked example are that episode only, not a general target. Sentences inside a paragraph are separated by about 10 frames, paragraph ends by about 30 frames, and the finished video runs 5-8 percent longer than the raw speech by design, budget the storyboard to the finished length, not the speech length.
 
 - First-shot-first, then parallel build. Build the full skeleton with placeholders, render only the first shot group, a about 30 s pilot, or the about 10-15 s trial clip for this series, and get the user approval on the look before building the rest.
 

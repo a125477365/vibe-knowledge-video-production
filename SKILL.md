@@ -34,7 +34,7 @@ When a topic could fit two formats, propose both with the trade-off and let the 
 
 - Restate the user's theme and intent in one sentence before writing, and keep that theme running through the whole film and every episode (user 2026-12-25). Several angles on the theme are welcome, but examples and tests serve the theme and never turn the film into a set of exam questions or drift to a neighbouring topic. Audit the hook, every chapter and the close against that sentence before recording. Full series rules in `research-and-formula-detail.md`, section "Theme, series hooks and script first". Open it before writing a series or a long-plus-short set.
 
-- Cover a systematic topic per video, such as mechanics, and cover all of its knowledge; keep each blackboard or map video around 5 to 6 minutes, while a flight film runs as long as its complete route and narration need. When one topic holds too much for one video, split it into several episodes, but each episode must finish its own knowledge points: never leave a point half said across two episodes. A user-approved same-theme series is continuous by design, each episode handing its open question to the next and only the final episode assembling the complete answer, which is a hand-off of the theme question, not a split knowledge point.
+- Cover a systematic topic per video, such as mechanics, and cover all of its knowledge; set each blackboard, map or flight film length by completeness of its argument or route, never by a fixed minute count. When one topic holds too much for one video, split it into several episodes, but each episode must finish its own knowledge points: never leave a point half said across two episodes. A user-approved same-theme series is continuous by design, each episode handing its open question to the next and only the final episode assembling the complete answer, which is a hand-off of the theme question, not a split knowledge point.
 
 - Keep narration in Chinese when the user asked for Chinese narration and keep one voice through the whole video unless the user approved a change and set length by story completeness.
 
@@ -54,7 +54,7 @@ When a topic could fit two formats, propose both with the trade-off and let the 
 
 - Voice. MAI_03 at speed 95 is the standing voice for tech and science videos (user 2026-12-12, replacing the cloned voice, which the user said does not sound good). Synthesize locally with the tts tool, language zh, speed 95; narration needs no GPU and no server. Strip any ID3 header from the output before ffmpeg reads it and verify PCM 16-bit mono 24 kHz. One voice through the whole video.
 
-- Cadence (user 2026-11-22): every video publishes only on Monday, Wednesday or Friday at 18:00, short and long, series and one-off alike.
+- Cadence: long films publish on Monday, Wednesday or Friday at 18:00 Beijing time; series shorts publish one per day by actual episode count. Episode count is set per series in its full-series list, never fixed by this skill.
 
 ## Keep this skill separate when updating it
 

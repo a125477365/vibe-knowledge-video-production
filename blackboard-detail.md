@@ -23,7 +23,7 @@ Narration writing for blackboard films follows the shared `narration-writing/` s
 ## Ordering: one condition changes at a time
 
 - For exploration topics, order by acts and axes instead of a flat hypothesis list crossed off item by item. Worked example from the carbon episode: three acts, known life, change the conditions, beyond conventional life; five axes, chemical basis, reaction medium, physical state, energy source, living environment. Different dimensions are never mixed into one list.
-- Change only one main condition per step, and put weaker evidence later. Merge chapters where the mechanism belongs together; match chapter count to length, about 5 to 7 minutes for this shape, without fragmentation.
+- Change only one main condition per step, and put weaker evidence later. Merge chapters where the mechanism belongs together; match chapter count to length set by completeness, without fragmentation or a fixed minute count.
 - A classification axis is an exploration tool, not an authority. At each stop on the axis, cover the medium, the system, the mechanism and the evidence grade, and return to the same checklist questions so stops stay comparable.
 
 ## Picture: blackboard method, not chalk styling
