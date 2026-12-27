@@ -1,0 +1,5 @@
+name: "real_walk_short_video"
+title: "真实行走感短视频"
+description: "以NASA/官方探测器真实照片为基础，用AI生成或真实延时素材制作10-15秒竖屏真实行走感短视频：探测器正常行走不停、倍速播放、实际形状、身临其境机位、机械声混音、安全区文字、四平台发布与验收。"
+category: "Media"
+include_in_prompt: true
