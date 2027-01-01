@@ -21,6 +21,7 @@
 | 可观测宇宙一镜到底飞行 | SpaceEngine 独立制作 | `observable-universe-flight/SKILL.md`（独立 skill，规则不与根目录互套、不互相覆盖） |
 | 机器、车辆、工程系统、内部结构 | 拆解 3D 动画（明示动画，不追照片级） | `teardown-3d-detail.md` |
 | 发射、回收等真实事件 | 真实源视频主线 + 公式数据叠加 | `real-event-detail.md` |
+| 概念、机制、书本与研究解读、工具方法讲解 | 米纸编辑信息图（纸底卡片、图表大数字、真实素材大卡） | `editorial-infographic-explainer/SKILL.md` |
 
 格式之间互不套用（用户 2026-12-13）：黑板规则只用于黑板片，飞行规则只用于飞行片，拆解与真实事件同理。共享的只有解说（`narration-writing/`）、声音、无背景音乐、字幕、封面与上传清单。
 
